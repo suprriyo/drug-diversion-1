@@ -1,14 +1,4 @@
-#!/usr/bin/env python3
-"""
-Visualization and output generation system for diversion pattern detection.
-Implements Requirements 5.1, 5.2, 5.3, 5.4 from the specification.
 
-This module provides comprehensive visualization capabilities including:
-- Anomaly detection result plots
-- Feature contribution analysis for flagged providers
-- Final CSV export with provider risk assessments
-- Interactive visualizations showing provider behavior patterns
-"""
 
 import pandas as pd
 import numpy as np
@@ -22,9 +12,7 @@ import warnings
 warnings.filterwarnings('ignore')
 
 class VisualizationSystem:
-    """
-    Comprehensive visualization and output generation system for diversion detection.
-    """
+   
     
     def __init__(self, output_dir: str = "."):
         """Initialize the visualization system."""
@@ -37,23 +25,13 @@ class VisualizationSystem:
         
     def create_anomaly_detection_plots(self, assessments: List[ProviderRiskAssessment],
                                      features_file: str = "provider_diversion_features.csv") -> List[str]:
-        """
-        Create comprehensive plots showing anomaly detection results.
-        Implements Requirement 5.1: Create visualizations showing anomaly score distributions and provider rankings.
         
-        Args:
-            assessments: List of ProviderRiskAssessment objects
-            features_file: Path to the features CSV file
-            
-        Returns:
-            List of created visualization file paths
-        """
         self.logger.info("Creating anomaly detection result plots...")
         
         created_files = []
         
         try:
-            # Load features and merge with assessments
+           
             features_df = pd.read_csv(features_file)
             assessments_df = pd.DataFrame([{
                 'provider_id': a.provider_id,
@@ -64,10 +42,10 @@ class VisualizationSystem:
             
             merged_df = pd.merge(features_df, assessments_df, on='provider_id')
             
-            # 1. Risk Score Distribution and Rankings
+           
             fig, axes = plt.subplots(2, 2, figsize=(15, 12))
             
-            # Risk score distribution
+         
             axes[0, 0].hist(merged_df[merged_df['anomaly_flag'] == False]['risk_score'], 
                            bins=30, alpha=0.7, label='Normal Providers', color='lightblue', edgecolor='blue')
             axes[0, 0].hist(merged_df[merged_df['anomaly_flag'] == True]['risk_score'], 
@@ -89,7 +67,7 @@ class VisualizationSystem:
             axes[0, 1].legend()
             axes[0, 1].grid(True, alpha=0.3)
             
-            # Top 20 highest risk providers
+           
             top_risk = merged_df.nlargest(20, 'risk_score')
             colors = ['red' if flag else 'blue' for flag in top_risk['anomaly_flag']]
             axes[1, 0].barh(range(len(top_risk)), top_risk['risk_score'], color=colors, alpha=0.7)
@@ -431,17 +409,7 @@ class VisualizationSystem:
 
     def export_final_csv(self, assessments: List[ProviderRiskAssessment],
                         output_file: str = "final_provider_risk_assessment.csv") -> str:
-        """
-        Export final CSV file containing provider_id, risk_score, and model_score for each provider.
-        Implements Requirement 5.3: Export a final CSV file containing provider_id, risk_score, and model_score.
-        
-        Args:
-            assessments: List of ProviderRiskAssessment objects
-            output_file: Output CSV file path
-            
-        Returns:
-            Path to the created CSV file
-        """
+       
         self.logger.info(f"Exporting final CSV with {len(assessments)} provider assessments...")
         
         try:
@@ -485,17 +453,7 @@ class VisualizationSystem:
     def generate_comprehensive_report(self, assessments: List[ProviderRiskAssessment],
                                     features_file: str = "provider_diversion_features.csv",
                                     output_file: str = "diversion_detection_report.txt") -> str:
-        """
-        Generate a comprehensive text report summarizing the diversion detection results.
         
-        Args:
-            assessments: List of ProviderRiskAssessment objects
-            features_file: Path to the features CSV file
-            output_file: Output report file path
-            
-        Returns:
-            Path to the created report file
-        """
         self.logger.info("Generating comprehensive diversion detection report...")
         
         try:
@@ -625,16 +583,7 @@ class VisualizationSystem:
     
     def create_all_visualizations(self, assessments: List[ProviderRiskAssessment],
                                 features_file: str = "provider_diversion_features.csv") -> Dict[str, List[str]]:
-        """
-        Create all visualization outputs for the diversion detection system.
         
-        Args:
-            assessments: List of ProviderRiskAssessment objects
-            features_file: Path to the features CSV file
-            
-        Returns:
-            Dictionary mapping visualization types to lists of created file paths
-        """
         self.logger.info("Creating all visualization outputs...")
         
         all_files = {}
@@ -672,7 +621,7 @@ class VisualizationSystem:
 
 
 if __name__ == "__main__":
-    # Test the visualization system
+   
     logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
     
     print("Visualization System - Test Mode")

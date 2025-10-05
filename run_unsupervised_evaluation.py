@@ -1,11 +1,4 @@
-#!/usr/bin/env python3
-"""
-Run unsupervised evaluation of diversion pattern detection.
-This script evaluates the anomaly detection system using only unsupervised metrics
-that don't require ground truth labels.
 
-Usage: python run_unsupervised_evaluation.py
-"""
 
 import logging
 import sys
@@ -13,12 +6,12 @@ import pandas as pd
 from pathlib import Path
 from typing import List
 
-# Import our modules
+
 from anomaly_detector import DiversionDetector, ProviderRiskAssessment
 from unsupervised_evaluation import UnsupervisedEvaluationSystem, UnsupervisedEvaluationResults
 
 def setup_logging():
-    """Set up logging configuration."""
+  
     logging.basicConfig(
         level=logging.INFO,
         format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
@@ -30,7 +23,7 @@ def setup_logging():
     return logging.getLogger(__name__)
 
 def load_risk_assessments(filepath: str = "provider_diversion_risk_scores.csv") -> List[ProviderRiskAssessment]:
-    """Load existing risk assessment results from CSV file."""
+  
     logger = logging.getLogger(__name__)
     logger.info(f"Loading risk assessments from {filepath}")
     
@@ -38,11 +31,11 @@ def load_risk_assessments(filepath: str = "provider_diversion_risk_scores.csv") 
     
     assessments = []
     for _, row in df.iterrows():
-        # Determine anomaly flag
+      
         if 'anomaly_flag' in df.columns:
             anomaly_flag = bool(row['anomaly_flag'])
         else:
-            # Use risk score threshold
+            
             anomaly_flag = row['risk_score'] > 50.0
         
         assessment = ProviderRiskAssessment(
@@ -57,7 +50,7 @@ def load_risk_assessments(filepath: str = "provider_diversion_risk_scores.csv") 
     return assessments
 
 def load_trained_detector() -> DiversionDetector:
-    """Load the trained detector if available."""
+ 
     logger = logging.getLogger(__name__)
     
     try:
@@ -70,13 +63,13 @@ def load_trained_detector() -> DiversionDetector:
         return None
 
 def run_unsupervised_evaluation():
-    """Run comprehensive unsupervised evaluation."""
+    
     logger = setup_logging()
     logger.info("=" * 60)
     logger.info("STARTING UNSUPERVISED ANOMALY DETECTION EVALUATION")
     logger.info("=" * 60)
     
-    # Check required files
+  
     required_files = ["provider_diversion_risk_scores.csv", "provider_diversion_features.csv"]
     missing_files = [f for f in required_files if not Path(f).exists()]
     
@@ -88,19 +81,19 @@ def run_unsupervised_evaluation():
         return False
     
     try:
-        # Step 1: Load risk assessments
+      
         logger.info("STEP 1: Loading risk assessments...")
         assessments = load_risk_assessments("provider_diversion_risk_scores.csv")
         
-        # Step 2: Load trained detector (optional)
+        
         logger.info("STEP 2: Loading trained detector...")
         detector = load_trained_detector()
         
-        # Step 3: Initialize unsupervised evaluation system
+        
         logger.info("STEP 3: Initializing unsupervised evaluation system...")
         evaluator = UnsupervisedEvaluationSystem()
         
-        # Step 4: Run comprehensive unsupervised evaluation
+       
         logger.info("STEP 4: Running unsupervised evaluation...")
         results = evaluator.evaluate_anomaly_detection(
             assessments=assessments,
@@ -108,7 +101,7 @@ def run_unsupervised_evaluation():
             detector=detector
         )
         
-        # Step 5: Create visualizations
+       
         logger.info("STEP 5: Creating unsupervised visualizations...")
         visualization_files = evaluator.create_unsupervised_visualizations(
             results=results,
@@ -117,14 +110,14 @@ def run_unsupervised_evaluation():
             output_dir="."
         )
         
-        # Step 6: Export comprehensive report
+    
         logger.info("STEP 6: Exporting unsupervised evaluation report...")
         report_file = evaluator.export_unsupervised_report(
             results=results,
             output_file="unsupervised_evaluation_report.txt"
         )
         
-        # Step 7: Generate summary and recommendations
+       
         logger.info("STEP 7: Generating summary and recommendations...")
         generate_unsupervised_summary(results, logger)
         
@@ -143,13 +136,13 @@ def run_unsupervised_evaluation():
         raise
 
 def generate_unsupervised_summary(results: UnsupervisedEvaluationResults, logger: logging.Logger):
-    """Generate summary and recommendations based on unsupervised evaluation."""
+    
     
     logger.info("=" * 40)
     logger.info("UNSUPERVISED EVALUATION SUMMARY")
     logger.info("=" * 40)
     
-    # Performance assessment based on unsupervised metrics
+    
     silhouette = results.silhouette_score
     separation = results.anomaly_separation_score
     stability = results.stability_score
@@ -157,7 +150,7 @@ def generate_unsupervised_summary(results: UnsupervisedEvaluationResults, logger
     
     logger.info("PERFORMANCE ASSESSMENT:")
     
-    # Silhouette Score Assessment
+
     if silhouette >= 0.7:
         logger.info("✓ EXCELLENT: Silhouette score indicates very good cluster separation")
     elif silhouette >= 0.5:
@@ -167,7 +160,7 @@ def generate_unsupervised_summary(results: UnsupervisedEvaluationResults, logger
     else:
         logger.info("✗ POOR: Silhouette score indicates poor cluster separation")
     
-    # Separation Score Assessment
+  
     if separation >= 2.0:
         logger.info("✓ EXCELLENT: Anomalies are well-separated from normal points")
     elif separation >= 1.5:
@@ -177,7 +170,7 @@ def generate_unsupervised_summary(results: UnsupervisedEvaluationResults, logger
     else:
         logger.info("✗ POOR: Anomalies are not well-separated from normal points")
     
-    # Stability Assessment
+   
     if stability >= 0.8:
         logger.info("✓ EXCELLENT: Model shows high stability across runs")
     elif stability >= 0.6:
@@ -187,7 +180,7 @@ def generate_unsupervised_summary(results: UnsupervisedEvaluationResults, logger
     else:
         logger.info("✗ POOR: Model shows poor stability")
     
-    # Score Quality Assessment
+    
     if score_quality >= 2.0:
         logger.info("✓ EXCELLENT: Risk scores show excellent separation quality")
     elif score_quality >= 1.0:
@@ -197,10 +190,10 @@ def generate_unsupervised_summary(results: UnsupervisedEvaluationResults, logger
     else:
         logger.info("✗ POOR: Risk scores show poor separation quality")
     
-    # Overall Assessment
+    
     logger.info("\nOVERALL ASSESSMENT:")
     
-    # Calculate overall score
+    
     metrics = [silhouette, min(separation/2.0, 1.0), stability, min(score_quality/2.0, 1.0)]
     valid_metrics = [m for m in metrics if m > 0]
     
@@ -218,7 +211,7 @@ def generate_unsupervised_summary(results: UnsupervisedEvaluationResults, logger
         
         logger.info(f"Overall Performance Score: {overall_score:.3f}")
     
-    # Recommendations
+
     logger.info("\nRECOMMENDations:")
     
     if silhouette < 0.5:
@@ -237,7 +230,7 @@ def generate_unsupervised_summary(results: UnsupervisedEvaluationResults, logger
         logger.info("• Review risk score calculation methodology")
         logger.info("• Consider alternative anomaly scoring approaches")
     
-    # Feature Analysis
+
     if results.feature_importance:
         logger.info("\nTOP CONTRIBUTING FEATURES:")
         top_features = list(results.feature_importance.items())[:5]
@@ -254,7 +247,7 @@ def generate_unsupervised_summary(results: UnsupervisedEvaluationResults, logger
 if __name__ == "__main__":
     """Main execution when run as script."""
     
-    # Check if required files exist
+
     required_files = ["provider_diversion_risk_scores.csv", "provider_diversion_features.csv"]
     missing_files = [f for f in required_files if not Path(f).exists()]
     
@@ -266,7 +259,7 @@ if __name__ == "__main__":
         sys.exit(1)
     
     try:
-        # Run unsupervised evaluation
+   
         results = run_unsupervised_evaluation()
         
         print("\n" + "="*60)

@@ -1,19 +1,4 @@
-#!/usr/bin/env python3
-"""
-End-to-end diversion pattern detection pipeline.
-Integrates all components into a complete executable system.
 
-This pipeline implements the complete workflow:
-1. Data loading and validation
-2. Feature engineering (12 diversion patterns)
-3. Data preprocessing and scaling
-4. Isolation Forest anomaly detection
-5. Evaluation and validation
-6. Visualization and reporting
-7. Final output generation
-
-Implements all requirements from the specification.
-"""
 
 import pandas as pd
 import numpy as np

@@ -1,11 +1,3 @@
-#!/usr/bin/env python3
-"""
-Clean Isolation Forest anomaly detection pipeline for provider diversion patterns.
-Uses ONLY the 11 legitimate behavioral features (no injection flags).
-
-This script implements Task 4: Develop Isolation Forest anomaly detection
-Requirements: 3.1, 3.2, 3.3, 3.4
-"""
 
 import pandas as pd
 import numpy as np
@@ -13,14 +5,14 @@ import logging
 import sys
 from pathlib import Path
 
-# Import our custom modules
+
 from data_loader import HealthcareDataLoader, ProviderAggregator
 from feature_engineering import DiversionFeatureEngineer
 from data_preprocessor import DataPreprocessor
 from anomaly_detector import DiversionDetector
 
 def setup_logging():
-    """Configure logging for the pipeline."""
+    
     logging.basicConfig(
         level=logging.INFO,
         format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
@@ -31,11 +23,11 @@ def setup_logging():
     )
 
 def load_and_prepare_data():
-    """Load healthcare data and compute provider-level features (11 legitimate features only)."""
+   
     logger = logging.getLogger(__name__)
     logger.info("=== STEP 1: Loading and preparing data (11 FEATURES ONLY) ===")
     
-    # Load healthcare datasets
+    
     loader = HealthcareDataLoader()
     datasets = loader.load_healthcare_data()
     
@@ -46,14 +38,14 @@ def load_and_prepare_data():
     for name, df in datasets.items():
         logger.info(f"  - {name}: {len(df)} records, {len(df.columns)} columns")
     
-    # Compute provider-level features using feature engineering
+  
     feature_engineer = DiversionFeatureEngineer()
     provider_features_all = feature_engineer.compute_provider_features(datasets)
     
     if provider_features_all.empty:
         raise ValueError("No provider features computed")
     
-    # *** KEY CHANGE: Remove injection flags to get only 11 legitimate features ***
+   
     legitimate_features = [
         'provider_id',
         'cs_total_admins',           # Feature 1: Controlled substance usage
@@ -70,14 +62,14 @@ def load_and_prepare_data():
         'waste_volume_total'         # Feature 12: Total waste volume
     ]
     
-    # Filter to only legitimate features (removes injection flags)
+ 
     provider_features = provider_features_all[legitimate_features].copy()
     
     logger.info(f"*** USING ONLY 11 LEGITIMATE BEHAVIORAL FEATURES ***")
     logger.info(f"Computed features for {len(provider_features)} providers")
     logger.info(f"Feature columns: {list(provider_features.columns)}")
     
-    # Save clean features for reference
+   
     clean_features_file = "provider_diversion_features_11_clean.csv"
     provider_features.to_csv(clean_features_file, index=False)
     logger.info(f"Saved clean 11-feature dataset to {clean_features_file}")
@@ -89,10 +81,10 @@ def preprocess_features(provider_features):
     logger = logging.getLogger(__name__)
     logger.info("=== STEP 2: Preprocessing features (11 FEATURES ONLY) ===")
     
-    # Initialize preprocessor
+  
     preprocessor = DataPreprocessor()
     
-    # Run complete preprocessing pipeline
+ 
     preprocessing_results = preprocessor.preprocess_for_isolation_forest(provider_features)
     
     logger.info(f"Preprocessing completed:")
@@ -101,7 +93,7 @@ def preprocess_features(provider_features):
     logger.info(f"  - Scaled features shape: {preprocessing_results['scaled_features'].shape}")
     logger.info(f"  - Feature names: {preprocessing_results['feature_columns']}")
     
-    # Verify we have 11 or fewer features (some might be removed as constants)
+ 
     if preprocessing_results['n_features'] > 11:
         logger.warning(f"WARNING: Expected ≤11 features, got {preprocessing_results['n_features']}")
         logger.warning("This might indicate injection flags are still present!")
@@ -115,12 +107,12 @@ def run_anomaly_detection(preprocessing_results, contamination=0.1):
     logger = logging.getLogger(__name__)
     logger.info("=== STEP 3: Running Isolation Forest anomaly detection (11 FEATURES) ===")
     
-    # Extract preprocessed data
+  
     scaled_features = preprocessing_results['scaled_features']
     provider_ids = preprocessing_results['provider_ids']
     feature_names = preprocessing_results['feature_columns']
     
-    # Initialize detector with specified contamination rate
+  
     detector = DiversionDetector(
         contamination=contamination,
         n_estimators=100,
@@ -142,7 +134,7 @@ def analyze_results(assessments, detector, preprocessing_results):
     logger = logging.getLogger(__name__)
     logger.info("=== STEP 4: Analyzing results ===")
     
-    # Basic statistics
+   
     risk_scores = [a.risk_score for a in assessments]
     anomaly_flags = [a.anomaly_flag for a in assessments]
     
@@ -204,21 +196,21 @@ def analyze_results(assessments, detector, preprocessing_results):
     }
 
 def export_results(assessments, detector, analysis_results):
-    """Export results to files."""
+
     logger = logging.getLogger(__name__)
     logger.info("=== STEP 5: Exporting results ===")
     
-    # Export provider risk assessments to CSV
+   
     output_csv = 'provider_diversion_risk_scores_11_features.csv'
     detector.export_results_to_csv(assessments, output_csv)
     logger.info(f"Exported provider risk scores to {output_csv}")
     
-    # Save the trained model
+   
     model_file = 'diversion_isolation_forest_model_11_features.pkl'
     detector.save_model(model_file)
     logger.info(f"*** SAVED 11-FEATURE MODEL to {model_file} ***")
     
-    # Create summary report
+   
     summary_file = 'anomaly_detection_summary_11_features.txt'
     with open(summary_file, 'w') as f:
         f.write("Provider Diversion Anomaly Detection Summary (11 LEGITIMATE FEATURES)\n")
@@ -273,19 +265,19 @@ def main():
         logger.info("*** USING ONLY 11 LEGITIMATE BEHAVIORAL FEATURES ***")
         logger.info("=" * 80)
         
-        # Step 1: Load and prepare data (11 features only)
+       
         provider_features = load_and_prepare_data()
         
-        # Step 2: Preprocess features
+      
         preprocessing_results = preprocess_features(provider_features)
         
-        # Step 3: Run anomaly detection
+    
         detector, assessments = run_anomaly_detection(preprocessing_results)
         
-        # Step 4: Analyze results
+        
         analysis_results = analyze_results(assessments, detector, preprocessing_results)
         
-        # Step 5: Export results
+       
         output_files = export_results(assessments, detector, analysis_results)
         
         logger.info("=" * 80)
@@ -302,5 +294,5 @@ def main():
         raise
 
 if __name__ == "__main__":
-    # Run the complete clean pipeline
+   
     assessments, detector, results = main()

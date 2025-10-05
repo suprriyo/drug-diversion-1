@@ -1,4 +1,4 @@
-butprovider_id,risk_score,risk_rank,model_score,anomaly_flag
+provider_id,risk_score,risk_rank,model_score,anomaly_flag
 10372,100.0,1,-0.7064,True
 10060,97.9,2,-0.6987,True
 10123,92.56,3,-0.6791,True

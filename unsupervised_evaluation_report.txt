@@ -3,34 +3,34 @@ UNSUPERVISED ANOMALY DETECTION EVALUATION REPORT
 
 CORE EVALUATION METRICS
 -------------------------
-Silhouette Score:           0.419
-Anomaly Separation Score:   1.932
-Stability Score:            0.970
-Outlier Factor Agreement:   0.918
+Silhouette Score:           0.485
+Anomaly Separation Score:   2.226
+Stability Score:            0.989
+Outlier Factor Agreement:   0.912
 
 SCORE DISTRIBUTION ANALYSIS
 ----------------------------
-Risk Score Mean: 19.767
-Risk Score Std: 17.165
+Risk Score Mean: 19.925
+Risk Score Std: 18.543
 Risk Score Range: 100.000
-Model Score Mean: -0.414
-Model Score Std: 0.062
-Model Score Range: 0.362
-Risk Score Separation: 43.936
-Model Score Separation: -0.159
-Score Quality: 2.560
+Model Score Mean: -0.412
+Model Score Std: 0.068
+Model Score Range: 0.367
+Risk Score Separation: 50.244
+Model Score Separation: -0.185
+Score Quality: 2.710
 
 CLUSTERING ANALYSIS
 -------------------
-Kmeans 2: 0.627
-Kmeans 3: 0.252
-Kmeans 4: 0.228
-Kmeans 5: 0.242
-Best Clustering: 0.627
+Kmeans 2: 0.699
+Kmeans 3: 0.554
+Kmeans 4: 0.298
+Kmeans 5: 0.268
+Best Clustering: 0.699
 
 ANOMALY CHARACTERISTICS
 -----------------------
-Avg Feature Distinctiveness: 2.348
+Avg Feature Distinctiveness: 7.130
 Anomaly Concentration: 0.000
 
 INTERPRETATION GUIDE

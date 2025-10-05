@@ -1,14 +1,3 @@
-#!/usr/bin/env python3
-"""
-Main script to run visualization and output generation for diversion pattern detection.
-This script integrates with the existing anomaly detection pipeline to create comprehensive
-visualizations and export final results.
-
-Implements task 6 from the implementation plan:
-- Create plots showing anomaly detection results
-- Export final CSV with provider_id, risk_score, model_score
-- Requirements: 5.1, 5.2, 5.3, 5.4
-"""
 
 import logging
 import sys
@@ -18,15 +7,7 @@ from anomaly_detector import ProviderRiskAssessment
 from visualization_system import VisualizationSystem
 
 def load_existing_results(results_file: str = "final_comprehensive_provider_results.csv") -> List[ProviderRiskAssessment]:
-    """
-    Load existing provider risk assessment results from CSV file.
     
-    Args:
-        results_file: Path to the results CSV file
-        
-    Returns:
-        List of ProviderRiskAssessment objects
-    """
     logger = logging.getLogger(__name__)
     logger.info(f"Loading existing results from {results_file}")
     
@@ -55,7 +36,7 @@ def load_existing_results(results_file: str = "final_comprehensive_provider_resu
 def main():
     """Main function to run visualization and output generation."""
     
-    # Set up logging
+  
     logging.basicConfig(
         level=logging.INFO,
         format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
@@ -69,25 +50,25 @@ def main():
     logger.info("=== DIVERSION DETECTION VISUALIZATION GENERATION ===")
     
     try:
-        # 1. Load existing provider risk assessments
+     
         logger.info("Step 1: Loading provider risk assessments...")
         assessments = load_existing_results("final_comprehensive_provider_results.csv")
         
-        # 2. Initialize visualization system
+   
         logger.info("Step 2: Initializing visualization system...")
         viz_system = VisualizationSystem(output_dir=".")
         
-        # 3. Create all visualizations and outputs
+       
         logger.info("Step 3: Creating comprehensive visualizations...")
         
-        # Check if provider features file exists
+      
         features_file = "provider_diversion_features.csv"
         try:
             pd.read_csv(features_file)
             logger.info(f"Using features file: {features_file}")
         except FileNotFoundError:
             logger.warning(f"Features file {features_file} not found, checking for alternatives...")
-            # Try to find alternative features file
+         
             import glob
             feature_files = glob.glob("*features*.csv")
             if feature_files:
@@ -97,10 +78,10 @@ def main():
                 logger.error("No features file found. Cannot create feature-based visualizations.")
                 return
         
-        # Create all visualizations
+       
         all_outputs = viz_system.create_all_visualizations(assessments, features_file)
         
-        # 4. Summary of created outputs
+       
         logger.info("=== VISUALIZATION GENERATION COMPLETE ===")
         logger.info("Created outputs:")
         
@@ -112,10 +93,10 @@ def main():
         total_files = sum(len(files) for files in all_outputs.values())
         logger.info(f"\nTotal files created: {total_files}")
         
-        # 5. Verification
+       
         logger.info("\n=== VERIFICATION ===")
         
-        # Verify CSV export meets requirements
+       
         if 'csv_export' in all_outputs and all_outputs['csv_export']:
             csv_file = all_outputs['csv_export'][0]
             df = pd.read_csv(csv_file)
@@ -127,7 +108,7 @@ def main():
             else:
                 logger.warning(f"✗ CSV missing required columns. Found: {list(df.columns)}")
         
-        # Verify visualization files exist
+       
         viz_categories = ['anomaly_plots', 'feature_analysis', 'behavior_patterns']
         for category in viz_categories:
             if category in all_outputs and all_outputs[category]:

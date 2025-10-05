@@ -114,3 +114,119 @@ NEXT STEPS:
 2025-10-05 14:00:14,595 - __main__ - INFO -   - Evaluation report: unsupervised_evaluation_report.txt
 2025-10-05 14:00:14,596 - __main__ - INFO -   - Visualizations: ./unsupervised_score_distributions.png, ./unsupervised_evaluation_metrics.png
 2025-10-05 14:00:14,596 - __main__ - INFO -   - Log file: unsupervised_evaluation.log
+2025-10-06 00:50:18,818 - __main__ - INFO - ============================================================
+2025-10-06 00:50:18,820 - __main__ - INFO - STARTING UNSUPERVISED ANOMALY DETECTION EVALUATION
+2025-10-06 00:50:18,820 - __main__ - INFO - ============================================================
+2025-10-06 00:50:18,821 - __main__ - INFO - STEP 1: Loading risk assessments...
+2025-10-06 00:50:18,821 - __main__ - INFO - Loading risk assessments from provider_diversion_risk_scores.csv
+2025-10-06 00:50:18,866 - __main__ - INFO - Loaded 500 risk assessments
+2025-10-06 00:50:18,867 - __main__ - INFO - STEP 2: Loading trained detector...
+2025-10-06 00:50:18,867 - anomaly_detector - INFO - Initialized DiversionDetector with contamination=0.1, n_estimators=100, random_state=42
+2025-10-06 00:50:18,899 - anomaly_detector - INFO - Model loaded from diversion_isolation_forest_model.pkl
+2025-10-06 00:50:18,900 - __main__ - INFO - Loaded trained detector model
+2025-10-06 00:50:18,900 - __main__ - INFO - STEP 3: Initializing unsupervised evaluation system...
+2025-10-06 00:50:18,901 - __main__ - INFO - STEP 4: Running unsupervised evaluation...
+2025-10-06 00:50:18,901 - unsupervised_evaluation - INFO - === UNSUPERVISED ANOMALY DETECTION EVALUATION ===
+2025-10-06 00:50:18,930 - unsupervised_evaluation - INFO - Evaluating 500 providers with 16 features
+2025-10-06 00:50:18,930 - unsupervised_evaluation - INFO - Calculating silhouette score...
+2025-10-06 00:50:18,945 - unsupervised_evaluation - INFO - Silhouette score: 0.485
+2025-10-06 00:50:18,946 - unsupervised_evaluation - INFO - Calculating anomaly separation score...
+2025-10-06 00:50:19,253 - unsupervised_evaluation - INFO - Anomaly separation score: 2.226
+2025-10-06 00:50:19,254 - unsupervised_evaluation - INFO - Calculating feature importance...
+2025-10-06 00:50:19,254 - anomaly_detector - INFO - Calculating feature importance...
+2025-10-06 00:50:19,255 - unsupervised_evaluation - WARNING - Could not calculate feature importance: X has 16 features, but IsolationForest is expecting 13 features as input.
+2025-10-06 00:50:19,255 - unsupervised_evaluation - INFO - Analyzing score distributions...
+2025-10-06 00:50:19,257 - unsupervised_evaluation - INFO - Score distribution quality: 2.710
+2025-10-06 00:50:19,257 - unsupervised_evaluation - INFO - Calculating stability score...
+2025-10-06 00:50:19,257 - anomaly_detector - INFO - Initialized DiversionDetector with contamination=0.1, n_estimators=100, random_state=0
+2025-10-06 00:50:19,257 - anomaly_detector - INFO - Training Isolation Forest model...
+2025-10-06 00:50:19,410 - anomaly_detector - INFO - Successfully trained Isolation Forest on 500 providers with 16 features
+2025-10-06 00:50:19,410 - anomaly_detector - INFO - Generating anomaly predictions for 500 providers...
+2025-10-06 00:50:19,419 - anomaly_detector - INFO - Anomaly detection results:
+2025-10-06 00:50:19,419 - anomaly_detector - INFO -   - Total providers: 500
+2025-10-06 00:50:19,419 - anomaly_detector - INFO -   - Detected anomalies: 50
+2025-10-06 00:50:19,419 - anomaly_detector - INFO -   - Anomaly rate: 10.0%
+2025-10-06 00:50:19,419 - anomaly_detector - INFO -   - Score range: [-0.731, -0.333]
+2025-10-06 00:50:19,420 - anomaly_detector - INFO - Initialized DiversionDetector with contamination=0.1, n_estimators=100, random_state=1
+2025-10-06 00:50:19,420 - anomaly_detector - INFO - Training Isolation Forest model...
+2025-10-06 00:50:19,555 - anomaly_detector - INFO - Successfully trained Isolation Forest on 500 providers with 16 features
+2025-10-06 00:50:19,555 - anomaly_detector - INFO - Generating anomaly predictions for 500 providers...
+2025-10-06 00:50:19,563 - anomaly_detector - INFO - Anomaly detection results:
+2025-10-06 00:50:19,563 - anomaly_detector - INFO -   - Total providers: 500
+2025-10-06 00:50:19,563 - anomaly_detector - INFO -   - Detected anomalies: 50
+2025-10-06 00:50:19,565 - anomaly_detector - INFO -   - Anomaly rate: 10.0%
+2025-10-06 00:50:19,565 - anomaly_detector - INFO -   - Score range: [-0.725, -0.340]
+2025-10-06 00:50:19,565 - anomaly_detector - INFO - Initialized DiversionDetector with contamination=0.1, n_estimators=100, random_state=2
+2025-10-06 00:50:19,565 - anomaly_detector - INFO - Training Isolation Forest model...
+2025-10-06 00:50:19,741 - anomaly_detector - INFO - Successfully trained Isolation Forest on 500 providers with 16 features
+2025-10-06 00:50:19,742 - anomaly_detector - INFO - Generating anomaly predictions for 500 providers...
+2025-10-06 00:50:19,761 - anomaly_detector - INFO - Anomaly detection results:
+2025-10-06 00:50:19,761 - anomaly_detector - INFO -   - Total providers: 500
+2025-10-06 00:50:19,762 - anomaly_detector - INFO -   - Detected anomalies: 50
+2025-10-06 00:50:19,762 - anomaly_detector - INFO -   - Anomaly rate: 10.0%
+2025-10-06 00:50:19,763 - anomaly_detector - INFO -   - Score range: [-0.709, -0.338]
+2025-10-06 00:50:19,763 - anomaly_detector - INFO - Initialized DiversionDetector with contamination=0.1, n_estimators=100, random_state=3
+2025-10-06 00:50:19,765 - anomaly_detector - INFO - Training Isolation Forest model...
+2025-10-06 00:50:19,916 - anomaly_detector - INFO - Successfully trained Isolation Forest on 500 providers with 16 features
+2025-10-06 00:50:19,917 - anomaly_detector - INFO - Generating anomaly predictions for 500 providers...
+2025-10-06 00:50:19,926 - anomaly_detector - INFO - Anomaly detection results:
+2025-10-06 00:50:19,926 - anomaly_detector - INFO -   - Total providers: 500
+2025-10-06 00:50:19,926 - anomaly_detector - INFO -   - Detected anomalies: 50
+2025-10-06 00:50:19,927 - anomaly_detector - INFO -   - Anomaly rate: 10.0%
+2025-10-06 00:50:19,927 - anomaly_detector - INFO -   - Score range: [-0.721, -0.341]
+2025-10-06 00:50:19,927 - anomaly_detector - INFO - Initialized DiversionDetector with contamination=0.1, n_estimators=100, random_state=4
+2025-10-06 00:50:19,927 - anomaly_detector - INFO - Training Isolation Forest model...
+2025-10-06 00:50:20,075 - anomaly_detector - INFO - Successfully trained Isolation Forest on 500 providers with 16 features
+2025-10-06 00:50:20,085 - anomaly_detector - INFO - Generating anomaly predictions for 500 providers...
+2025-10-06 00:50:20,093 - anomaly_detector - INFO - Anomaly detection results:
+2025-10-06 00:50:20,093 - anomaly_detector - INFO -   - Total providers: 500
+2025-10-06 00:50:20,093 - anomaly_detector - INFO -   - Detected anomalies: 50
+2025-10-06 00:50:20,093 - anomaly_detector - INFO -   - Anomaly rate: 10.0%
+2025-10-06 00:50:20,094 - anomaly_detector - INFO -   - Score range: [-0.721, -0.337]
+2025-10-06 00:50:20,094 - unsupervised_evaluation - INFO - Stability score: 0.989
+2025-10-06 00:50:20,095 - unsupervised_evaluation - INFO - Calculating outlier factor...
+2025-10-06 00:50:20,266 - unsupervised_evaluation - INFO - LOF agreement score: 0.912
+2025-10-06 00:50:20,266 - unsupervised_evaluation - INFO - Analyzing cluster quality...
+2025-10-06 00:50:20,487 - unsupervised_evaluation - INFO - Best clustering score: 0.699
+2025-10-06 00:50:20,487 - unsupervised_evaluation - INFO - Analyzing anomaly characteristics...
+2025-10-06 00:50:20,498 - unsupervised_evaluation - INFO - Average feature distinctiveness: 7.130
+2025-10-06 00:50:20,498 - unsupervised_evaluation - INFO - === UNSUPERVISED EVALUATION RESULTS ===
+2025-10-06 00:50:20,498 - unsupervised_evaluation - INFO - Silhouette Score: 0.485
+2025-10-06 00:50:20,498 - unsupervised_evaluation - INFO - Anomaly Separation Score: 2.226
+2025-10-06 00:50:20,499 - unsupervised_evaluation - INFO - Stability Score: 0.989
+2025-10-06 00:50:20,499 - unsupervised_evaluation - INFO - Outlier Factor Agreement: 0.912
+2025-10-06 00:50:20,499 - unsupervised_evaluation - INFO - Score Quality: 2.710
+2025-10-06 00:50:20,499 - unsupervised_evaluation - INFO - Best Clustering Score: 0.699
+2025-10-06 00:50:20,499 - unsupervised_evaluation - INFO - Feature Distinctiveness: 7.130
+2025-10-06 00:50:20,501 - __main__ - INFO - STEP 5: Creating unsupervised visualizations...
+2025-10-06 00:50:20,501 - unsupervised_evaluation - INFO - Creating unsupervised evaluation visualizations...
+2025-10-06 00:50:21,979 - unsupervised_evaluation - INFO - Created 2 visualization files
+2025-10-06 00:50:21,979 - __main__ - INFO - STEP 6: Exporting unsupervised evaluation report...
+2025-10-06 00:50:21,980 - unsupervised_evaluation - INFO - Exporting unsupervised evaluation report to unsupervised_evaluation_report.txt
+2025-10-06 00:50:21,981 - unsupervised_evaluation - INFO - Unsupervised evaluation report exported to unsupervised_evaluation_report.txt
+2025-10-06 00:50:21,981 - __main__ - INFO - STEP 7: Generating summary and recommendations...
+2025-10-06 00:50:21,981 - __main__ - INFO - ========================================
+2025-10-06 00:50:21,981 - __main__ - INFO - UNSUPERVISED EVALUATION SUMMARY
+2025-10-06 00:50:21,981 - __main__ - INFO - ========================================
+2025-10-06 00:50:21,982 - __main__ - INFO - PERFORMANCE ASSESSMENT:
+2025-10-06 00:50:21,991 - __main__ - INFO - 
+OVERALL ASSESSMENT:
+2025-10-06 00:50:21,995 - __main__ - INFO - Overall Performance Score: 0.868
+2025-10-06 00:50:21,996 - __main__ - INFO - 
+RECOMMENDations:
+2025-10-06 00:50:21,996 - __main__ - INFO - • Consider adjusting contamination parameter to improve cluster separation
+2025-10-06 00:50:21,997 - __main__ - INFO - • Review feature engineering to enhance discriminative power
+2025-10-06 00:50:21,997 - __main__ - INFO - 
+NEXT STEPS:
+2025-10-06 00:50:21,997 - __main__ - INFO - 1. Review unsupervised evaluation report for detailed analysis
+2025-10-06 00:50:21,997 - __main__ - INFO - 2. Examine visualization plots for pattern insights
+2025-10-06 00:50:21,997 - __main__ - INFO - 3. Consider model parameter tuning based on metrics
+2025-10-06 00:50:21,998 - __main__ - INFO - 4. Validate high-risk providers through domain expert review
+2025-10-06 00:50:21,998 - __main__ - INFO - 5. Monitor model performance in production environment
+2025-10-06 00:50:21,998 - __main__ - INFO - ============================================================
+2025-10-06 00:50:21,998 - __main__ - INFO - UNSUPERVISED EVALUATION COMPLETED SUCCESSFULLY
+2025-10-06 00:50:21,998 - __main__ - INFO - ============================================================
+2025-10-06 00:50:21,999 - __main__ - INFO - Generated files:
+2025-10-06 00:50:21,999 - __main__ - INFO -   - Evaluation report: unsupervised_evaluation_report.txt
+2025-10-06 00:50:21,999 - __main__ - INFO -   - Visualizations: ./unsupervised_score_distributions.png, ./unsupervised_evaluation_metrics.png
+2025-10-06 00:50:21,999 - __main__ - INFO -   - Log file: unsupervised_evaluation.log

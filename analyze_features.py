@@ -1,7 +1,7 @@
 import pandas as pd
 import numpy as np
 
-# Load the features
+
 df = pd.read_csv('provider_diversion_features.csv')
 
 print('Feature Distribution Analysis:')
@@ -19,7 +19,7 @@ for col in df.columns:
         print(f'  Non-zero count: {(values > 0).sum()}/{len(values)}')
         print()
 
-# Check my suspicious thresholds
+
 print('Threshold Analysis:')
 print('=' * 30)
 print(f'Late night ratio > 0.3: {(df["late_night_ratio"] > 0.3).sum()} providers')

@@ -16,22 +16,11 @@ class ProviderRiskAssessment:
     anomaly_flag: bool  # Binary classification result
 
 class DiversionDetector:
-    """
-    Isolation Forest-based anomaly detection for provider diversion patterns.
-    Implements Requirements 3.1, 3.2, 3.3, 3.4 from the specification.
-    """
+   
     
     def __init__(self, contamination: float = 0.1, n_estimators: int = 100, 
                  max_samples: str = 'auto', random_state: int = 42):
-        """
-        Initialize the Diversion Detector.
         
-        Args:
-            contamination: Expected proportion of anomalies (default: 0.1)
-            n_estimators: Number of isolation trees (default: 100)
-            max_samples: Number of samples to draw for each tree (default: 'auto')
-            random_state: Random seed for reproducibility (default: 42)
-        """
         self.contamination = contamination
         self.n_estimators = n_estimators
         self.max_samples = max_samples
@@ -47,23 +36,11 @@ class DiversionDetector:
     
     def fit_isolation_forest(self, scaled_features: np.ndarray, 
                            feature_names: Optional[List[str]] = None) -> IsolationForest:
-        """
-        Train Isolation Forest model on scaled provider features.
-        Implements Requirement 3.1: Train Isolation Forest on scaled provider feature matrix.
-        
-        Args:
-            scaled_features: Scaled feature matrix (n_providers x n_features)
-            feature_names: Optional list of feature names for interpretation
-            
-        Returns:
-            Fitted IsolationForest model
-            
-        Raises:
-            ValueError: If insufficient data for training
-        """
+      
+       
         self.logger.info("Training Isolation Forest model...")
         
-        # Validate input data
+       
         if scaled_features.shape[0] < 10:
             raise ValueError(f"Insufficient providers for training: {scaled_features.shape[0]} "
                            f"(minimum: 10)")
@@ -71,20 +48,20 @@ class DiversionDetector:
         if scaled_features.shape[1] == 0:
             raise ValueError("No features provided for training")
         
-        # Check for invalid values
+       
         if np.any(np.isnan(scaled_features)):
             raise ValueError("NaN values found in scaled features")
         
         if np.any(np.isinf(scaled_features)):
             raise ValueError("Infinite values found in scaled features")
         
-        # Initialize and fit the model
+      
         self.model = IsolationForest(
             contamination=self.contamination,
             n_estimators=self.n_estimators,
             max_samples=self.max_samples,
             random_state=self.random_state,
-            n_jobs=-1  # Use all available cores
+            n_jobs=-1  
         )
         
         # Fit the model
@@ -104,7 +81,7 @@ class DiversionDetector:
         
         self.logger.info(f"Generating anomaly predictions for {scaled_features.shape[0]} providers...")
         
-        # Validate input
+       
         if np.any(np.isnan(scaled_features)):
             raise ValueError("NaN values found in input features")
         
@@ -131,25 +108,21 @@ class DiversionDetector:
         
         self.logger.info("Converting anomaly scores to risk scores...")
         
-        # Isolation Forest scores are typically in range [-0.5, 0.5]
-        # Lower scores indicate more anomalous behavior
-        
-        # Invert scores so higher values indicate higher risk
         inverted_scores = -anomaly_scores
         
-        # Normalize to 0-100 range using min-max scaling
+       
         min_score = inverted_scores.min()
         max_score = inverted_scores.max()
         
         if max_score == min_score:
-            # All scores are the same - assign medium risk
+           
             risk_scores = np.full_like(inverted_scores, 50.0)
             self.logger.warning("All anomaly scores are identical - assigning medium risk (50)")
         else:
             # Scale to 0-100 range
             risk_scores = 100 * (inverted_scores - min_score) / (max_score - min_score)
         
-        # Ensure scores are in valid range
+       
         risk_scores = np.clip(risk_scores, 0.0, 100.0)
         
         self.logger.info(f"Risk score statistics:")
@@ -165,7 +138,7 @@ class DiversionDetector:
        
         self.logger.info("Starting complete anomaly detection pipeline...")
         
-        # Validate inputs
+       
         if len(scaled_features) != len(provider_ids):
             raise ValueError("Mismatch between features and provider IDs")
         
@@ -189,7 +162,7 @@ class DiversionDetector:
             )
             assessments.append(assessment)
         
-        # Sort by risk score (highest first)
+        
         assessments.sort(key=lambda x: x.risk_score, reverse=True)
         
         self.logger.info(f"Completed anomaly detection for {len(assessments)} providers")
@@ -210,16 +183,16 @@ class DiversionDetector:
         
         self.logger.info("Calculating feature importance...")
         
-        # Sample data for efficiency
+     
         n_samples = min(n_samples, scaled_features.shape[0])
         sample_indices = np.random.choice(scaled_features.shape[0], n_samples, replace=False)
         sample_features = scaled_features[sample_indices]
         
-        # Get baseline scores
+       
         baseline_scores = self.model.score_samples(sample_features)
         baseline_mean = baseline_scores.mean()
         
-        # Calculate importance by permuting each feature
+      
         importance_scores = {}
         
         for i, feature_name in enumerate(feature_names):
@@ -251,12 +224,7 @@ class DiversionDetector:
         return importance_scores
     
     def save_model(self, filepath: str) -> None:
-        """
-        Save the trained model to disk.
         
-        Args:
-            filepath: Path to save the model
-        """
         if not self.is_fitted or self.model is None:
             raise ValueError("No trained model to save")
         
@@ -274,12 +242,7 @@ class DiversionDetector:
         self.logger.info(f"Model saved to {filepath}")
     
     def load_model(self, filepath: str) -> None:
-        """
-        Load a trained model from disk.
         
-        Args:
-            filepath: Path to the saved model
-        """
         model_data = joblib.load(filepath)
         
         self.model = model_data['model']
@@ -294,14 +257,7 @@ class DiversionDetector:
     
     def export_results_to_csv(self, assessments: List[ProviderRiskAssessment], 
                              filepath: str) -> None:
-        """
-        Export provider risk assessments to CSV file.
         
-        Args:
-            assessments: List of ProviderRiskAssessment objects
-            filepath: Output CSV file path
-        """
-        # Convert to DataFrame
         results_data = []
         for assessment in assessments:
             results_data.append({
@@ -316,7 +272,7 @@ class DiversionDetector:
         
         self.logger.info(f"Exported {len(results_data)} provider assessments to {filepath}")
         
-        # Log summary statistics
+      
         high_risk_count = len([a for a in assessments if a.risk_score >= 80])
         medium_risk_count = len([a for a in assessments if 50 <= a.risk_score < 80])
         low_risk_count = len([a for a in assessments if a.risk_score < 50])
@@ -357,15 +313,15 @@ if __name__ == "__main__":
     print(f"Testing with {n_providers} providers and {n_features} features")
     print(f"Expected anomalies: {int(n_providers * 0.1)}")
     
-    # Initialize detector
+   
     detector = DiversionDetector(contamination=0.1, random_state=42)
     
-    # Run complete detection pipeline
+   
     assessments = detector.detect_provider_anomalies(
         all_features, provider_ids, feature_names
     )
     
-    # Show results
+  
     print(f"\nTop 10 highest risk providers:")
     for i, assessment in enumerate(assessments[:10]):
         print(f"{i+1:2d}. Provider {assessment.provider_id}: "
@@ -373,7 +329,7 @@ if __name__ == "__main__":
               f"Score={assessment.model_score:.3f}, "
               f"Anomaly={assessment.anomaly_flag}")
     
-    # Calculate feature importance
+  
     importance = detector.get_feature_importance(all_features)
     print(f"\nFeature importance:")
     for feature, imp in list(importance.items())[:5]:

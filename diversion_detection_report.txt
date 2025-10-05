@@ -66,4 +66,4 @@ Model: Isolation Forest Anomaly Detection
 Features: 12 diversion pattern indicators
 Normalization: StandardScaler (z-score)
 Risk Scoring: Normalized 0-100 scale
-Analysis Date: 2025-10-05 14:18:41
+Analysis Date: 2025-10-06 00:42:29
