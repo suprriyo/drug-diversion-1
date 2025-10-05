@@ -1,0 +1,1180 @@
+encounter_id,person_id,fin,encounter_type,encounter_class,encounter_type_class,encounter_status,registration_dt_tm,discharge_dt_tm,admit_type,admit_source,medical_service
+200009,3644,MGH00200000,Emergency,Emergency,Emergency,Left Without Being Seen,2022-12-05 19:47:37,2022-12-05 21:47:37,Emergency,Emergency Room,Emergency Medicine
+200015,3841,MGH00200001,Inpatient,Inpatient,Inpatient,Discharged,2024-11-29 21:40:22,2024-12-01 08:40:22,Elective,Physician Referral,Pulmonology
+200018,429,MGH00200002,Inpatient,Inpatient,Inpatient,Discharged,2025-01-05 02:55:16,2025-01-06 22:55:16,Elective,Physician Referral,Urology
+200024,616,MGH00200003,Inpatient,Inpatient,Inpatient,Discharged,2025-03-04 03:54:25,2025-03-06 18:54:25,Elective,Physician Referral,Urology
+200034,2326,MGH00200004,Inpatient,Inpatient,Inpatient,Discharged,2022-01-14 05:59:46,2022-01-16 10:59:46,Emergency,Emergency Room,Urology
+200046,4106,MGH00200005,Inpatient,Inpatient,Inpatient,Discharged,2021-10-10 13:15:03,2021-10-11 03:15:03,Urgent,Emergency Room,Neurology
+200052,4328,MGH00200006,Inpatient,Inpatient,Inpatient,Active,2023-06-14 01:42:01,2023-06-14 09:42:01,Elective,Physician Referral,Internal Medicine
+200062,2051,MGH00200007,Inpatient,Inpatient,Inpatient,Discharged,2024-02-15 09:06:23,2024-02-15 15:06:23,Urgent,Emergency Room,Cardiology
+200070,4345,MGH00200008,Inpatient,Inpatient,Inpatient,Discharged,2022-02-19 08:38:53,2022-02-19 23:38:53,Emergency,Emergency Room,Internal Medicine
+200071,4176,MGH00200009,Inpatient,Inpatient,Inpatient,Discharged,2022-02-26 20:29:56,2022-03-05 06:29:56,Elective,Transfer from SNF,Internal Medicine
+200081,318,MGH00200010,Inpatient,Inpatient,Inpatient,Discharged,2021-02-15 20:58:45,2021-02-17 09:58:45,Elective,Physician Referral,Neurology
+200085,4640,MGH00200011,Inpatient,Inpatient,Inpatient,Discharged,2020-09-16 22:24:01,2020-09-17 00:24:01,Elective,Physician Referral,Internal Medicine
+200094,2460,MGH00200012,Inpatient,Inpatient,Inpatient,Discharged,2021-01-27 01:38:00,2021-01-27 06:38:00,Elective,Physician Referral,Cardiology
+200097,934,MGH00200013,Emergency,Emergency,Emergency,Active,2023-10-10 04:13:34,2023-10-10 12:13:34,Emergency,Emergency Room,Neurology
+200110,1016,MGH00200014,Emergency,Emergency,Emergency,Discharged,2022-02-10 20:36:05,2022-02-11 22:36:05,Emergency,Emergency Room,Neurology
+200122,4366,MGH00200015,Inpatient,Inpatient,Inpatient,Discharged,2020-08-07 17:11:33,2020-08-10 16:11:33,Emergency,Emergency Room,Cardiology
+200135,1065,MGH00200016,Emergency,Emergency,Emergency,Left Without Being Seen,2021-11-30 17:05:14,2021-11-30 19:05:14,Emergency,Emergency Room,Emergency Medicine
+200137,2130,MGH00200017,Inpatient,Inpatient,Inpatient,Discharged,2025-02-12 10:50:20,2025-02-16 07:50:20,Elective,Transfer from SNF,Cardiology
+200147,314,MGH00200018,Inpatient,Inpatient,Inpatient,Discharged,2024-05-07 09:16:25,2024-05-13 23:16:25,Elective,Transfer from SNF,Urology
+200152,4626,MGH00200019,Emergency,Emergency,Emergency,Discharged,2022-11-01 11:43:45,2022-11-01 18:43:45,Elective,Physician Referral,Pulmonology
+200153,3473,MGH00200020,Inpatient,Inpatient,Inpatient,Active,2024-05-12 17:49:56,2024-05-13 01:49:56,Elective,Physician Referral,Neurology
+200154,1742,MGH00200021,Inpatient,Inpatient,Inpatient,Discharged,2023-06-23 00:45:04,2023-06-23 05:45:04,Elective,Physician Referral,Internal Medicine
+200155,481,MGH00200022,Inpatient,Inpatient,Inpatient,Discharged,2022-02-14 13:04:04,2022-02-17 10:04:04,Emergency,Emergency Room,Pulmonology
+200161,369,MGH00200023,Inpatient,Inpatient,Inpatient,Discharged,2021-06-16 02:59:31,2021-06-17 03:59:31,Elective,Physician Referral,Neurology
+200170,1450,MGH00200024,Inpatient,Inpatient,Inpatient,Active,2022-06-14 03:07:18,2022-06-14 11:07:18,Urgent,Transfer from SNF,Neurology
+200179,2642,MGH00200025,Inpatient,Inpatient,Inpatient,Discharged,2020-10-27 04:34:01,2020-10-27 08:34:01,Elective,Physician Referral,Neurology
+200183,1232,MGH00200026,Inpatient,Inpatient,Inpatient,Discharged,2024-02-13 17:47:48,2024-02-13 21:47:48,Elective,Physician Referral,Pulmonology
+200188,2472,MGH00200027,Inpatient,Inpatient,Inpatient,Active,2021-09-22 08:28:11,2021-09-22 16:28:11,Emergency,Emergency Room,Internal Medicine
+200192,774,MGH00200028,Emergency,Emergency,Emergency,Left Without Being Seen,2020-08-19 01:02:25,2020-08-19 03:02:25,Emergency,Emergency Room,Emergency Medicine
+200197,611,MGH00200029,Inpatient,Inpatient,Inpatient,Active,2023-03-06 20:30:37,2023-03-07 04:30:37,Elective,Transfer from SNF,Pulmonology
+200199,2472,MGH00200030,Inpatient,Inpatient,Inpatient,Discharged,2024-03-08 19:47:06,2024-03-09 02:47:06,Urgent,Transfer from SNF,Urology
+200202,2639,MGH00200031,Inpatient,Inpatient,Inpatient,Discharged,2020-11-05 10:44:06,2020-11-05 19:44:06,Urgent,Transfer from SNF,Neurology
+200211,3390,MGH00200032,Inpatient,Inpatient,Inpatient,Discharged,2020-02-24 17:15:04,2020-02-26 18:15:04,Elective,Transfer from SNF,Cardiology
+200218,2579,MGH00200033,Inpatient,Inpatient,Inpatient,Discharged,2023-06-24 01:37:15,2023-06-24 07:37:15,Elective,Physician Referral,Internal Medicine
+200227,3500,MGH00200034,Emergency,Emergency,Emergency,Active,2023-03-03 23:41:57,2023-03-04 07:41:57,Elective,Physician Referral,Internal Medicine
+200246,3061,MGH00200035,Emergency,Emergency,Emergency,Left Without Being Seen,2021-02-11 15:44:17,2021-02-11 17:44:17,Emergency,Emergency Room,Emergency Medicine
+200247,2185,MGH00200036,Inpatient,Inpatient,Inpatient,Active,2024-08-04 04:57:40,2024-08-04 12:57:40,Elective,Physician Referral,Neurology
+200263,2183,MGH00200037,Inpatient,Inpatient,Inpatient,Active,2021-03-06 08:56:56,2021-03-06 16:56:56,Elective,Transfer from SNF,Neurology
+200279,4999,MGH00200038,Inpatient,Inpatient,Inpatient,Discharged,2024-08-15 02:23:02,2024-08-16 06:23:02,Urgent,Emergency Room,Pulmonology
+200284,2885,MGH00200039,Inpatient,Inpatient,Inpatient,Discharged,2023-10-07 17:50:33,2023-10-08 04:50:33,Elective,Physician Referral,Urology
+200297,2896,MGH00200040,Inpatient,Inpatient,Inpatient,Active,2022-01-06 17:32:47,2022-01-07 01:32:47,Emergency,Emergency Room,Pulmonology
+200300,3722,MGH00200041,Inpatient,Inpatient,Inpatient,Discharged,2025-01-02 12:19:03,2025-01-05 04:19:03,Emergency,Emergency Room,Cardiology
+200306,2833,MGH00200042,Inpatient,Inpatient,Inpatient,Discharged,2023-11-21 01:11:16,2023-11-22 08:11:16,Emergency,Emergency Room,Pulmonology
+200307,4179,MGH00200043,Inpatient,Inpatient,Inpatient,Active,2025-03-20 21:17:43,2025-03-21 05:17:43,Elective,Physician Referral,Internal Medicine
+200308,1253,MGH00200044,Inpatient,Inpatient,Inpatient,Discharged,2022-12-07 19:44:58,2022-12-08 11:44:58,Emergency,Emergency Room,Pulmonology
+200315,2833,MGH00200045,Inpatient,Inpatient,Inpatient,Active,2023-09-26 17:17:26,2023-09-27 01:17:26,Elective,Physician Referral,Cardiology
+200316,4692,MGH00200046,Inpatient,Inpatient,Inpatient,Active,2020-04-03 01:33:21,2020-04-03 09:33:21,Elective,Transfer from SNF,Cardiology
+200321,376,MGH00200047,Inpatient,Inpatient,Inpatient,Active,2023-05-29 03:53:35,2023-05-29 11:53:35,Emergency,Emergency Room,Cardiology
+200322,1075,MGH00200048,Inpatient,Inpatient,Inpatient,Discharged,2021-05-18 04:00:18,2021-05-23 09:00:18,Elective,Transfer from SNF,Neurology
+200327,4475,MGH00200049,Inpatient,Inpatient,Inpatient,Active,2020-03-10 02:41:28,2020-03-10 10:41:28,Elective,Physician Referral,Cardiology
+200328,433,MGH00200050,Inpatient,Inpatient,Inpatient,Discharged,2023-02-28 05:56:42,2023-03-02 00:56:42,Elective,Physician Referral,Neurology
+200331,2468,MGH00200051,Inpatient,Inpatient,Inpatient,Discharged,2021-07-06 05:15:15,2021-07-06 08:15:15,Emergency,Emergency Room,Neurology
+200345,2290,MGH00200052,Inpatient,Inpatient,Inpatient,Discharged,2024-05-26 12:24:14,2024-05-26 16:24:14,Urgent,Emergency Room,Neurology
+200365,2298,MGH00200053,Inpatient,Inpatient,Inpatient,Discharged,2020-04-06 03:14:05,2020-04-06 07:14:05,Elective,Physician Referral,Pulmonology
+200375,728,MGH00200054,Emergency,Emergency,Emergency,Left Without Being Seen,2020-10-10 07:42:53,2020-10-10 09:42:53,Emergency,Emergency Room,Emergency Medicine
+200381,811,MGH00200055,Inpatient,Inpatient,Inpatient,Discharged,2025-03-28 23:36:45,2025-03-31 08:36:45,Urgent,Emergency Room,Internal Medicine
+200386,4479,MGH00200056,Inpatient,Inpatient,Inpatient,Discharged,2023-08-26 20:54:46,2023-08-29 05:54:46,Emergency,Emergency Room,Internal Medicine
+200392,3768,MGH00200057,Emergency,Emergency,Emergency,Left Without Being Seen,2023-07-01 11:09:01,2023-07-01 13:09:01,Urgent,Emergency Room,Emergency Medicine
+200411,2185,MGH00200058,Inpatient,Inpatient,Inpatient,Discharged,2021-01-24 21:51:40,2021-01-26 14:51:40,Emergency,Emergency Room,Pulmonology
+200430,1623,MGH00200059,Inpatient,Inpatient,Inpatient,Active,2022-12-08 08:01:17,2022-12-08 16:01:17,Elective,Transfer from SNF,Cardiology
+200434,2037,MGH00200060,Outpatient,Outpatient,Outpatient,Active,2020-02-03 15:32:04,2020-02-03 23:32:04,Elective,Physician Referral,Pulmonology
+200446,2450,MGH00200061,Inpatient,Inpatient,Inpatient,Discharged,2023-02-10 20:01:37,2023-02-11 23:01:37,Urgent,Emergency Room,Urology
+200453,4036,MGH00200062,Inpatient,Inpatient,Inpatient,Active,2022-12-14 17:19:51,2022-12-15 01:19:51,Elective,Physician Referral,Cardiology
+200459,4941,MGH00200063,Inpatient,Inpatient,Inpatient,Discharged,2022-12-08 05:36:59,2022-12-08 11:36:59,Elective,Physician Referral,Internal Medicine
+200465,1711,MGH00200064,Inpatient,Inpatient,Inpatient,Discharged,2021-01-13 20:09:06,2021-01-14 01:09:06,Elective,Physician Referral,Urology
+200479,2886,MGH00200065,Inpatient,Inpatient,Inpatient,Discharged,2021-07-12 16:26:00,2021-07-12 17:26:00,Elective,Physician Referral,Internal Medicine
+200483,2682,MGH00200066,Inpatient,Inpatient,Inpatient,Discharged,2022-05-06 01:20:01,2022-05-08 23:20:01,Emergency,Emergency Room,Urology
+200485,2579,MGH00200067,Inpatient,Inpatient,Inpatient,Discharged,2024-08-11 21:11:33,2024-08-12 07:11:33,Emergency,Emergency Room,Internal Medicine
+200486,3612,MGH00200068,Inpatient,Inpatient,Inpatient,Discharged,2020-10-07 18:17:42,2020-10-10 12:17:42,Elective,Physician Referral,Cardiology
+200491,2034,MGH00200069,Inpatient,Inpatient,Inpatient,Discharged,2024-01-14 12:47:28,2024-01-15 05:47:28,Emergency,Emergency Room,Internal Medicine
+200495,266,MGH00200070,Inpatient,Inpatient,Inpatient,Discharged,2022-04-28 16:29:37,2022-04-29 18:29:37,Urgent,Transfer from SNF,Cardiology
+200502,2113,MGH00200071,Inpatient,Inpatient,Inpatient,Discharged,2021-06-09 08:08:09,2021-06-12 05:08:09,Emergency,Emergency Room,Urology
+200505,2034,MGH00200072,Inpatient,Inpatient,Inpatient,Active,2022-05-31 04:41:28,2022-05-31 12:41:28,Elective,Physician Referral,Urology
+200521,3893,MGH00200073,Inpatient,Inpatient,Inpatient,Discharged,2023-04-11 01:43:46,2023-04-11 06:43:46,Elective,Physician Referral,Urology
+200524,2584,MGH00200074,Emergency,Emergency,Emergency,Discharged,2025-03-16 14:42:39,2025-03-17 00:42:39,Emergency,Emergency Room,Cardiology
+200532,4921,MGH00200075,Inpatient,Inpatient,Inpatient,Discharged,2024-05-07 04:06:39,2024-05-07 06:06:39,Elective,Physician Referral,Pulmonology
+200539,2094,MGH00200076,Emergency,Emergency,Emergency,Discharged,2024-10-04 13:15:45,2024-10-04 16:15:45,Emergency,Emergency Room,Internal Medicine
+200560,4258,MGH00200077,Inpatient,Inpatient,Inpatient,Active,2022-12-10 05:28:53,2022-12-10 13:28:53,Elective,Physician Referral,Pulmonology
+200569,341,MGH00200078,Emergency,Emergency,Emergency,Left Without Being Seen,2024-01-18 09:47:54,2024-01-18 11:47:54,Emergency,Emergency Room,Emergency Medicine
+200577,838,MGH00200079,Inpatient,Inpatient,Inpatient,Discharged,2022-07-27 06:52:43,2022-07-30 23:52:43,Urgent,Transfer from SNF,Urology
+200586,2744,MGH00200080,Inpatient,Inpatient,Inpatient,Discharged,2022-03-02 08:50:09,2022-03-02 09:50:09,Elective,Physician Referral,Urology
+200590,1405,MGH00200081,Emergency,Emergency,Emergency,Left Without Being Seen,2020-11-05 00:04:13,2020-11-05 02:04:13,Urgent,Emergency Room,Emergency Medicine
+200597,4611,MGH00200082,Inpatient,Inpatient,Inpatient,Discharged,2021-04-09 11:07:28,2021-04-11 05:07:28,Emergency,Emergency Room,Pulmonology
+200601,2326,MGH00200083,Inpatient,Inpatient,Inpatient,Discharged,2020-06-22 01:47:40,2020-06-22 10:47:40,Emergency,Emergency Room,Pulmonology
+200606,951,MGH00200084,Inpatient,Inpatient,Inpatient,Discharged,2022-05-18 16:20:54,2022-05-19 04:20:54,Emergency,Emergency Room,Cardiology
+200623,1734,MGH00200085,Inpatient,Inpatient,Inpatient,Active,2023-07-26 00:09:41,2023-07-26 08:09:41,Elective,Transfer from SNF,Pulmonology
+200628,3141,MGH00200086,Inpatient,Inpatient,Inpatient,Discharged,2021-05-24 21:14:33,2021-05-25 02:14:33,Elective,Physician Referral,Internal Medicine
+200634,3096,MGH00200087,Inpatient,Inpatient,Inpatient,Discharged,2024-04-16 13:06:07,2024-04-17 20:06:07,Elective,Physician Referral,Cardiology
+200636,1304,MGH00200088,Inpatient,Inpatient,Inpatient,Active,2023-05-09 23:55:33,2023-05-10 07:55:33,Elective,Physician Referral,Pulmonology
+200638,4914,MGH00200089,Emergency,Emergency,Emergency,Left Without Being Seen,2021-03-19 23:07:00,2021-03-20 01:07:00,Emergency,Emergency Room,Emergency Medicine
+200641,2037,MGH00200090,Inpatient,Inpatient,Inpatient,Discharged,2022-11-20 04:14:11,2022-11-20 17:14:11,Emergency,Emergency Room,Neurology
+200658,2584,MGH00200091,Emergency,Emergency,Emergency,Discharged,2024-05-20 02:41:11,2024-05-21 00:41:11,Emergency,Emergency Room,Neurology
+200663,1983,MGH00200092,Inpatient,Inpatient,Inpatient,Discharged,2021-12-26 02:57:53,2021-12-31 22:57:53,Elective,Transfer from SNF,Pulmonology
+200669,1448,MGH00200093,Inpatient,Inpatient,Inpatient,Active,2021-02-09 11:35:25,2021-02-09 19:35:25,Elective,Transfer from SNF,Internal Medicine
+200687,4833,MGH00200094,Inpatient,Inpatient,Inpatient,Discharged,2021-08-01 05:29:32,2021-08-06 06:29:32,Elective,Transfer from SNF,Internal Medicine
+200715,2163,MGH00200095,Emergency,Emergency,Emergency,Left Without Being Seen,2022-08-27 12:03:58,2022-08-27 14:03:58,Urgent,Emergency Room,Emergency Medicine
+200730,1513,MGH00200096,Inpatient,Inpatient,Inpatient,Active,2021-11-20 21:28:09,2021-11-21 05:28:09,Elective,Physician Referral,Internal Medicine
+200743,156,MGH00200097,Inpatient,Inpatient,Inpatient,Active,2023-02-28 18:58:24,2023-03-01 02:58:24,Elective,Physician Referral,Neurology
+200745,2949,MGH00200098,Inpatient,Inpatient,Inpatient,Discharged,2021-06-21 01:59:57,2021-06-22 00:59:57,Urgent,Transfer from SNF,Urology
+200759,838,MGH00200099,Inpatient,Inpatient,Inpatient,Discharged,2024-11-15 17:43:50,2024-11-18 09:43:50,Urgent,Transfer from SNF,Neurology
+200775,4051,MGH00200100,Inpatient,Inpatient,Inpatient,Discharged,2020-02-19 06:28:36,2020-02-24 14:28:36,Elective,Transfer from SNF,Internal Medicine
+200787,951,MGH00200101,Inpatient,Inpatient,Inpatient,Discharged,2023-05-01 00:25:31,2023-05-01 08:25:31,Elective,Transfer from SNF,Pulmonology
+200805,3734,MGH00200102,Inpatient,Inpatient,Inpatient,Active,2024-01-02 03:50:09,2024-01-02 11:50:09,Elective,Transfer from SNF,Neurology
+200809,322,MGH00200103,Emergency,Emergency,Emergency,Discharged,2024-08-04 11:57:01,2024-08-04 17:57:01,Elective,Physician Referral,Pulmonology
+200820,4486,MGH00200104,Inpatient,Inpatient,Inpatient,Active,2023-12-15 07:42:03,2023-12-15 15:42:03,Emergency,Emergency Room,Pulmonology
+200852,3111,MGH00200105,Emergency,Emergency,Emergency,Left Without Being Seen,2021-01-08 17:44:25,2021-01-08 19:44:25,Emergency,Emergency Room,Emergency Medicine
+200861,2424,MGH00200106,Emergency,Emergency,Emergency,Discharged,2023-09-30 03:52:01,2023-10-02 12:52:01,Elective,Physician Referral,Pulmonology
+200867,1232,MGH00200107,Inpatient,Inpatient,Inpatient,Discharged,2024-11-14 21:53:54,2024-11-15 01:53:54,Emergency,Emergency Room,Neurology
+200871,1017,MGH00200108,Inpatient,Inpatient,Inpatient,Discharged,2022-04-12 17:40:05,2022-04-14 14:40:05,Elective,Physician Referral,Internal Medicine
+200873,2438,MGH00200109,Inpatient,Inpatient,Inpatient,Active,2024-02-26 17:53:47,2024-02-27 01:53:47,Elective,Transfer from SNF,Pulmonology
+200875,2221,MGH00200110,Inpatient,Inpatient,Inpatient,Discharged,2020-02-03 10:20:24,2020-02-03 14:20:24,Elective,Physician Referral,Neurology
+200880,838,MGH00200111,Inpatient,Inpatient,Inpatient,Active,2022-10-06 04:32:08,2022-10-06 12:32:08,Elective,Physician Referral,Urology
+200881,606,MGH00200112,Inpatient,Inpatient,Inpatient,Discharged,2024-05-19 00:47:13,2024-05-20 05:47:13,Elective,Physician Referral,Neurology
+200887,2428,MGH00200113,Inpatient,Inpatient,Inpatient,Discharged,2020-03-10 15:22:01,2020-03-11 10:22:01,Urgent,Emergency Room,Neurology
+200893,1075,MGH00200114,Inpatient,Inpatient,Inpatient,Discharged,2021-02-21 14:07:44,2021-02-23 15:07:44,Elective,Transfer from SNF,Pulmonology
+200910,4496,MGH00200115,Inpatient,Inpatient,Inpatient,Discharged,2022-08-18 00:25:23,2022-08-18 09:25:23,Emergency,Emergency Room,Neurology
+200925,4501,MGH00200116,Inpatient,Inpatient,Inpatient,Discharged,2021-04-05 04:25:25,2021-04-08 07:25:25,Elective,Transfer from SNF,Internal Medicine
+200926,4515,MGH00200117,Inpatient,Inpatient,Inpatient,Discharged,2023-04-15 16:54:24,2023-04-15 21:54:24,Elective,Physician Referral,Cardiology
+200935,1450,MGH00200118,Inpatient,Inpatient,Inpatient,Active,2025-01-15 11:13:09,2025-01-15 19:13:09,Elective,Transfer from SNF,Internal Medicine
+200940,3303,MGH00200119,Inpatient,Inpatient,Inpatient,Discharged,2020-04-06 12:01:38,2020-04-09 01:01:38,Elective,Transfer from SNF,Neurology
+200941,2428,MGH00200120,Inpatient,Inpatient,Inpatient,Discharged,2020-06-29 19:30:30,2020-07-02 01:30:30,Emergency,Emergency Room,Neurology
+200942,2490,MGH00200121,Inpatient,Inpatient,Inpatient,Discharged,2023-11-25 00:26:17,2023-11-25 08:26:17,Emergency,Emergency Room,Pulmonology
+200948,4009,MGH00200122,Inpatient,Inpatient,Inpatient,Discharged,2021-11-05 19:23:06,2021-11-06 23:23:06,Urgent,Transfer from SNF,Cardiology
+200955,1256,MGH00200123,Emergency,Emergency,Emergency,Left Without Being Seen,2023-04-24 03:18:56,2023-04-24 05:18:56,Emergency,Emergency Room,Emergency Medicine
+200957,1951,MGH00200124,Inpatient,Inpatient,Inpatient,Discharged,2022-09-22 07:06:27,2022-09-22 13:06:27,Urgent,Emergency Room,Neurology
+200976,2498,MGH00200125,Inpatient,Inpatient,Inpatient,Discharged,2024-12-24 21:50:57,2024-12-31 09:50:57,Emergency,Emergency Room,Urology
+200977,3956,MGH00200126,Inpatient,Inpatient,Inpatient,Active,2025-03-05 21:02:53,2025-03-06 05:02:53,Elective,Physician Referral,Neurology
+200986,2146,MGH00200127,Inpatient,Inpatient,Inpatient,Active,2021-09-01 20:46:06,2021-09-02 04:46:06,Elective,Physician Referral,Cardiology
+200996,1717,MGH00200128,Emergency,Emergency,Emergency,Active,2023-12-28 15:49:33,2023-12-28 23:49:33,Elective,Physician Referral,Internal Medicine
+201059,2744,MGH00200129,Inpatient,Inpatient,Inpatient,Active,2023-08-30 15:26:22,2023-08-30 23:26:22,Emergency,Emergency Room,Pulmonology
+201086,1093,MGH00200130,Inpatient,Inpatient,Inpatient,Discharged,2021-02-28 15:50:32,2021-03-01 04:50:32,Emergency,Emergency Room,Pulmonology
+201103,4901,MGH00200131,Inpatient,Inpatient,Inpatient,Discharged,2020-04-08 09:07:04,2020-04-08 19:07:04,Emergency,Emergency Room,Pulmonology
+201119,4430,MGH00200132,Inpatient,Inpatient,Inpatient,Discharged,2020-04-26 09:21:28,2020-05-01 20:21:28,Elective,Transfer from SNF,Pulmonology
+201137,4011,MGH00200133,Emergency,Emergency,Emergency,Discharged,2020-07-31 03:41:38,2020-07-31 22:41:38,Emergency,Emergency Room,Pulmonology
+201140,2353,MGH00200134,Emergency,Emergency,Emergency,Left Without Being Seen,2024-05-02 01:02:37,2024-05-02 03:02:37,Emergency,Emergency Room,Emergency Medicine
+201143,1520,MGH00200135,Inpatient,Inpatient,Inpatient,Discharged,2021-01-16 05:38:38,2021-01-16 12:38:38,Emergency,Emergency Room,Urology
+201159,2366,MGH00200136,Inpatient,Inpatient,Inpatient,Discharged,2024-05-23 17:10:54,2024-05-25 14:10:54,Urgent,Transfer from SNF,Pulmonology
+201168,3994,MGH00200137,Inpatient,Inpatient,Inpatient,Active,2021-10-19 02:29:19,2021-10-19 10:29:19,Elective,Physician Referral,Internal Medicine
+201171,1596,MGH00200138,Emergency,Emergency,Emergency,Discharged,2020-10-14 05:34:26,2020-10-14 22:34:26,Emergency,Emergency Room,Pulmonology
+201175,4753,MGH00200139,Inpatient,Inpatient,Inpatient,Active,2021-06-01 18:59:33,2021-06-02 02:59:33,Elective,Transfer from SNF,Internal Medicine
+201179,2298,MGH00200140,Inpatient,Inpatient,Inpatient,Discharged,2023-12-15 17:28:48,2023-12-16 22:28:48,Urgent,Transfer from SNF,Pulmonology
+201182,2781,MGH00200141,Inpatient,Inpatient,Inpatient,Discharged,2024-04-08 03:27:13,2024-04-09 14:27:13,Urgent,Transfer from SNF,Neurology
+201185,1373,MGH00200142,Inpatient,Inpatient,Inpatient,Discharged,2022-07-19 06:19:15,2022-07-22 02:19:15,Emergency,Emergency Room,Neurology
+201187,4387,MGH00200143,Inpatient,Inpatient,Inpatient,Discharged,2025-03-03 02:24:14,2025-03-07 06:24:14,Emergency,Emergency Room,Neurology
+201193,1623,MGH00200144,Inpatient,Inpatient,Inpatient,Discharged,2020-11-26 14:16:09,2020-11-27 02:16:09,Emergency,Emergency Room,Cardiology
+201200,539,MGH00200145,Inpatient,Inpatient,Inpatient,Active,2020-02-17 04:23:20,2020-02-17 12:23:20,Elective,Physician Referral,Cardiology
+201204,2894,MGH00200146,Inpatient,Inpatient,Inpatient,Discharged,2021-06-13 23:22:15,2021-06-16 16:22:15,Elective,Physician Referral,Cardiology
+201218,143,MGH00200147,Emergency,Emergency,Emergency,Discharged,2024-05-29 09:39:57,2024-05-30 17:39:57,Emergency,Emergency Room,Neurology
+201233,1304,MGH00200148,Inpatient,Inpatient,Inpatient,Discharged,2022-09-09 03:18:10,2022-09-09 21:18:10,Emergency,Emergency Room,Pulmonology
+201238,3141,MGH00200149,Inpatient,Inpatient,Inpatient,Discharged,2023-04-08 22:41:10,2023-04-09 05:41:10,Elective,Physician Referral,Urology
+201249,4312,MGH00200150,Inpatient,Inpatient,Inpatient,Discharged,2023-04-03 01:29:47,2023-04-03 05:29:47,Emergency,Emergency Room,Internal Medicine
+201252,854,MGH00200151,Inpatient,Inpatient,Inpatient,Discharged,2024-09-23 07:10:54,2024-09-23 13:10:54,Elective,Physician Referral,Urology
+201258,1698,MGH00200152,Inpatient,Inpatient,Inpatient,Active,2023-07-20 23:13:51,2023-07-21 07:13:51,Elective,Physician Referral,Neurology
+201268,3734,MGH00200153,Inpatient,Inpatient,Inpatient,Discharged,2025-03-16 11:16:40,2025-03-19 07:16:40,Emergency,Emergency Room,Pulmonology
+201275,2744,MGH00200154,Inpatient,Inpatient,Inpatient,Discharged,2022-05-31 16:01:55,2022-06-01 08:01:55,Urgent,Transfer from SNF,Neurology
+201279,1764,MGH00200155,Inpatient,Inpatient,Inpatient,Discharged,2023-07-09 00:36:47,2023-07-09 07:36:47,Emergency,Emergency Room,Internal Medicine
+201299,1642,MGH00200156,Inpatient,Inpatient,Inpatient,Discharged,2020-05-19 19:15:22,2020-05-20 03:15:22,Emergency,Emergency Room,Internal Medicine
+201302,3908,MGH00200157,Emergency,Emergency,Emergency,Left Without Being Seen,2021-12-13 13:20:14,2021-12-13 15:20:14,Emergency,Emergency Room,Emergency Medicine
+201308,4328,MGH00200158,Inpatient,Inpatient,Inpatient,Discharged,2024-01-09 18:29:00,2024-01-09 20:29:00,Elective,Physician Referral,Cardiology
+201317,1514,MGH00200159,Inpatient,Inpatient,Inpatient,Discharged,2025-06-09 06:04:43,2025-06-09 12:04:43,Elective,Physician Referral,Internal Medicine
+201319,1164,MGH00200160,Inpatient,Inpatient,Inpatient,Discharged,2025-06-10 23:38:56,2025-06-12 15:38:56,Emergency,Emergency Room,Internal Medicine
+201320,3901,MGH00200161,Emergency,Emergency,Emergency,Discharged,2020-01-31 12:40:51,2020-01-31 18:40:51,Elective,Physician Referral,Pulmonology
+201329,2563,MGH00200162,Inpatient,Inpatient,Inpatient,Discharged,2021-07-21 23:24:38,2021-07-22 03:24:38,Emergency,Emergency Room,Pulmonology
+201332,783,MGH00200163,Emergency,Emergency,Emergency,Left Without Being Seen,2020-04-22 15:24:02,2020-04-22 17:24:02,Urgent,Emergency Room,Cardiology
+201336,3944,MGH00200164,Inpatient,Inpatient,Inpatient,Active,2023-09-25 08:57:22,2023-09-25 16:57:22,Elective,Physician Referral,Pulmonology
+201337,4479,MGH00200165,Inpatient,Inpatient,Inpatient,Discharged,2022-07-05 06:19:26,2022-07-05 08:19:26,Elective,Physician Referral,Pulmonology
+201347,3584,MGH00200166,Inpatient,Inpatient,Inpatient,Active,2025-03-12 14:49:28,2025-03-12 22:49:28,Elective,Physician Referral,Cardiology
+201364,201,MGH00200167,Inpatient,Inpatient,Inpatient,Discharged,2021-06-14 04:19:47,2021-06-14 08:19:47,Urgent,Emergency Room,Pulmonology
+201370,2260,MGH00200168,Inpatient,Inpatient,Inpatient,Discharged,2023-02-20 17:51:08,2023-02-20 22:51:08,Emergency,Emergency Room,Urology
+201382,4895,MGH00200169,Inpatient,Inpatient,Inpatient,Active,2022-07-10 06:28:22,2022-07-10 14:28:22,Elective,Physician Referral,Urology
+201386,4438,MGH00200170,Emergency,Emergency,Emergency,Left Without Being Seen,2020-05-17 05:02:14,2020-05-17 07:02:14,Urgent,Emergency Room,Emergency Medicine
+201391,4641,MGH00200171,Outpatient,Outpatient,Outpatient,Discharged,2024-07-16 08:55:56,2024-07-18 08:55:56,Elective,Transfer from SNF,Cardiology
+201412,3235,MGH00200172,Inpatient,Inpatient,Inpatient,Discharged,2021-10-10 19:23:41,2021-10-11 06:23:41,Emergency,Emergency Room,Cardiology
+201417,2430,MGH00200173,Inpatient,Inpatient,Inpatient,Discharged,2020-04-02 10:52:44,2020-04-02 19:52:44,Emergency,Emergency Room,Internal Medicine
+201439,1017,MGH00200174,Emergency,Emergency,Emergency,Left Without Being Seen,2023-11-07 13:48:58,2023-11-07 15:48:58,Emergency,Emergency Room,Emergency Medicine
+201445,2770,MGH00200175,Inpatient,Inpatient,Inpatient,Discharged,2021-10-25 07:19:31,2021-10-25 20:19:31,Emergency,Emergency Room,Cardiology
+201446,1538,MGH00200176,Emergency,Emergency,Emergency,Left Without Being Seen,2023-12-27 03:33:59,2023-12-27 05:33:59,Urgent,Emergency Room,Emergency Medicine
+201449,1714,MGH00200177,Inpatient,Inpatient,Inpatient,Discharged,2025-01-10 11:09:49,2025-01-15 06:09:49,Elective,Transfer from SNF,Neurology
+201450,3526,MGH00200178,Inpatient,Inpatient,Inpatient,Discharged,2025-06-25 22:52:23,2025-06-26 00:52:23,Urgent,Transfer from SNF,Internal Medicine
+201461,1764,MGH00200179,Inpatient,Inpatient,Inpatient,Discharged,2020-12-11 16:48:28,2020-12-13 17:48:28,Elective,Physician Referral,Neurology
+201466,2894,MGH00200180,Inpatient,Inpatient,Inpatient,Active,2024-12-18 19:26:42,2024-12-19 03:26:42,Emergency,Emergency Room,Cardiology
+201469,3124,MGH00200181,Emergency,Emergency,Emergency,Left Without Being Seen,2024-05-25 15:55:02,2024-05-25 17:55:02,Emergency,Emergency Room,Emergency Medicine
+201477,2017,MGH00200182,Emergency,Emergency,Emergency,Left Without Being Seen,2025-03-22 16:36:15,2025-03-22 18:36:15,Emergency,Emergency Room,Emergency Medicine
+201491,1296,MGH00200183,Inpatient,Inpatient,Inpatient,Discharged,2020-02-20 11:42:52,2020-02-21 17:42:52,Emergency,Emergency Room,Internal Medicine
+201496,4762,MGH00200184,Inpatient,Inpatient,Inpatient,Discharged,2020-01-03 13:42:26,2020-01-04 15:42:26,Urgent,Emergency Room,Internal Medicine
+201507,2441,MGH00200185,Inpatient,Inpatient,Inpatient,Active,2021-12-24 00:31:40,2021-12-24 08:31:40,Elective,Physician Referral,Pulmonology
+201522,707,MGH00200186,Inpatient,Inpatient,Inpatient,Discharged,2020-04-19 04:58:31,2020-04-19 06:58:31,Elective,Physician Referral,Urology
+201539,2996,MGH00200187,Outpatient,Outpatient,Outpatient,Discharged,2025-07-05 02:25:23,2025-07-06 03:25:23,Elective,Physician Referral,Urology
+201544,2225,MGH00200188,Emergency,Emergency,Emergency,Left Without Being Seen,2021-07-18 17:49:19,2021-07-18 19:49:19,Emergency,Emergency Room,Emergency Medicine
+201551,4396,MGH00200189,Inpatient,Inpatient,Inpatient,Discharged,2021-10-25 16:26:57,2021-10-25 23:26:57,Elective,Physician Referral,Pulmonology
+201574,3730,MGH00200190,Emergency,Emergency,Emergency,Left Without Being Seen,2020-11-16 23:55:06,2020-11-17 01:55:06,Emergency,Emergency Room,Emergency Medicine
+201588,1712,MGH00200191,Inpatient,Inpatient,Inpatient,Discharged,2021-10-02 09:01:36,2021-10-04 21:01:36,Elective,Physician Referral,Urology
+201591,2438,MGH00200192,Inpatient,Inpatient,Inpatient,Discharged,2022-10-16 16:51:41,2022-10-17 01:51:41,Emergency,Emergency Room,Urology
+201594,1858,MGH00200193,Emergency,Emergency,Emergency,Left Without Being Seen,2023-12-09 02:31:42,2023-12-09 04:31:42,Emergency,Emergency Room,Emergency Medicine
+201622,3855,MGH00200194,Inpatient,Inpatient,Inpatient,Active,2022-05-22 02:27:10,2022-05-22 10:27:10,Elective,Physician Referral,Internal Medicine
+201632,1476,MGH00200195,Inpatient,Inpatient,Inpatient,Discharged,2024-01-30 21:58:51,2024-01-31 16:58:51,Urgent,Transfer from SNF,Pulmonology
+201641,2523,MGH00200196,Inpatient,Inpatient,Inpatient,Discharged,2021-08-05 10:24:23,2021-08-06 00:24:23,Emergency,Emergency Room,Internal Medicine
+201643,4850,MGH00200197,Inpatient,Inpatient,Inpatient,Active,2025-02-04 09:21:43,2025-02-04 17:21:43,Emergency,Emergency Room,Internal Medicine
+201659,3463,MGH00200198,Emergency,Emergency,Emergency,Left Without Being Seen,2020-05-15 22:37:20,2020-05-16 00:37:20,Emergency,Emergency Room,Emergency Medicine
+201664,3281,MGH00200199,Emergency,Emergency,Emergency,Left Without Being Seen,2022-07-04 10:14:45,2022-07-04 12:14:45,Emergency,Emergency Room,Emergency Medicine
+201666,895,MGH00200200,Inpatient,Inpatient,Inpatient,Discharged,2021-10-21 06:19:58,2021-10-23 23:19:58,Elective,Physician Referral,Cardiology
+201670,3588,MGH00200201,Inpatient,Inpatient,Inpatient,Discharged,2024-08-16 19:44:33,2024-08-17 02:44:33,Elective,Transfer from SNF,Urology
+201675,2986,MGH00200202,Inpatient,Inpatient,Inpatient,Active,2021-02-16 11:11:42,2021-02-16 19:11:42,Elective,Physician Referral,Urology
+201678,1520,MGH00200203,Emergency,Emergency,Emergency,Left Without Being Seen,2022-08-27 22:58:05,2022-08-28 00:58:05,Emergency,Emergency Room,Emergency Medicine
+201680,2185,MGH00200204,Inpatient,Inpatient,Inpatient,Discharged,2020-12-19 16:03:47,2020-12-19 23:03:47,Emergency,Emergency Room,Urology
+201681,2949,MGH00200205,Emergency,Emergency,Emergency,Discharged,2021-03-07 22:07:55,2021-03-08 01:07:55,Elective,Physician Referral,Neurology
+201684,3907,MGH00200206,Inpatient,Inpatient,Inpatient,Discharged,2020-03-27 14:06:06,2020-03-27 20:06:06,Elective,Physician Referral,Pulmonology
+201685,316,MGH00200207,Inpatient,Inpatient,Inpatient,Discharged,2022-10-20 11:41:47,2022-10-20 14:41:47,Elective,Physician Referral,Urology
+201692,2949,MGH00200208,Inpatient,Inpatient,Inpatient,Active,2023-04-01 01:58:07,2023-04-01 09:58:07,Urgent,Transfer from SNF,Urology
+201712,4735,MGH00200209,Inpatient,Inpatient,Inpatient,Discharged,2021-07-08 00:10:36,2021-07-08 01:10:36,Elective,Physician Referral,Urology
+201721,611,MGH00200210,Inpatient,Inpatient,Inpatient,Active,2020-06-09 00:16:58,2020-06-09 08:16:58,Elective,Physician Referral,Neurology
+201728,2050,MGH00200211,Inpatient,Inpatient,Inpatient,Discharged,2021-04-19 03:05:43,2021-04-19 05:05:43,Elective,Physician Referral,Neurology
+201737,2290,MGH00200212,Inpatient,Inpatient,Inpatient,Discharged,2024-04-26 04:20:47,2024-04-28 10:20:47,Elective,Physician Referral,Internal Medicine
+201749,2225,MGH00200213,Inpatient,Inpatient,Inpatient,Discharged,2024-01-28 04:42:59,2024-01-28 06:42:59,Elective,Physician Referral,Internal Medicine
+201752,860,MGH00200214,Inpatient,Inpatient,Inpatient,Active,2022-06-06 08:03:58,2022-06-06 16:03:58,Elective,Transfer from SNF,Urology
+201756,4106,MGH00200215,Inpatient,Inpatient,Inpatient,Discharged,2024-10-27 09:30:34,2024-10-27 22:30:34,Emergency,Emergency Room,Neurology
+201760,1430,MGH00200216,Inpatient,Inpatient,Inpatient,Discharged,2023-11-13 06:15:54,2023-11-18 04:15:54,Elective,Transfer from SNF,Internal Medicine
+201764,3473,MGH00200217,Inpatient,Inpatient,Inpatient,Active,2022-07-24 05:09:19,2022-07-24 13:09:19,Elective,Transfer from SNF,Pulmonology
+201774,1024,MGH00200218,Inpatient,Inpatient,Inpatient,Active,2024-08-19 21:38:12,2024-08-20 05:38:12,Elective,Transfer from SNF,Neurology
+201777,3141,MGH00200219,Inpatient,Inpatient,Inpatient,Discharged,2022-03-09 22:35:17,2022-03-10 01:35:17,Elective,Physician Referral,Neurology
+201779,746,MGH00200220,Inpatient,Inpatient,Inpatient,Discharged,2021-04-09 06:24:37,2021-04-10 05:24:37,Elective,Physician Referral,Urology
+201784,195,MGH00200221,Emergency,Emergency,Emergency,Left Without Being Seen,2022-09-09 02:54:51,2022-09-09 04:54:51,Emergency,Emergency Room,Emergency Medicine
+201787,2258,MGH00200222,Inpatient,Inpatient,Inpatient,Discharged,2024-07-27 00:53:22,2024-07-27 04:53:22,Elective,Physician Referral,Pulmonology
+201790,3124,MGH00200223,Inpatient,Inpatient,Inpatient,Active,2022-03-02 05:45:52,2022-03-02 13:45:52,Elective,Physician Referral,Pulmonology
+201794,2949,MGH00200224,Inpatient,Inpatient,Inpatient,Discharged,2024-08-14 14:39:43,2024-08-15 20:39:43,Elective,Transfer from SNF,Internal Medicine
+201811,1717,MGH00200225,Inpatient,Inpatient,Inpatient,Discharged,2021-11-07 09:29:37,2021-11-11 06:29:37,Elective,Transfer from SNF,Pulmonology
+201817,2290,MGH00200226,Inpatient,Inpatient,Inpatient,Discharged,2024-03-21 20:42:36,2024-03-22 06:42:36,Emergency,Emergency Room,Cardiology
+201821,2051,MGH00200227,Inpatient,Inpatient,Inpatient,Active,2025-02-09 00:20:23,2025-02-09 08:20:23,Urgent,Transfer from SNF,Neurology
+201848,1885,MGH00200228,Emergency,Emergency,Emergency,Active,2022-05-14 12:23:13,2022-05-14 20:23:13,Emergency,Emergency Room,Internal Medicine
+201853,2113,MGH00200229,Emergency,Emergency,Emergency,Left Without Being Seen,2021-06-08 01:03:15,2021-06-08 03:03:15,Urgent,Emergency Room,Emergency Medicine
+201862,4798,MGH00200230,Inpatient,Inpatient,Inpatient,Discharged,2021-02-18 11:55:51,2021-02-18 13:55:51,Emergency,Emergency Room,Internal Medicine
+201863,369,MGH00200231,Emergency,Emergency,Emergency,Left Without Being Seen,2021-11-19 19:21:37,2021-11-19 21:21:37,Emergency,Emergency Room,Emergency Medicine
+201867,373,MGH00200232,Inpatient,Inpatient,Inpatient,Discharged,2020-09-24 03:32:33,2020-09-26 13:32:33,Elective,Physician Referral,Internal Medicine
+201868,2352,MGH00200233,Inpatient,Inpatient,Inpatient,Discharged,2020-07-12 20:13:34,2020-07-13 04:13:34,Emergency,Emergency Room,Cardiology
+201869,4906,MGH00200234,Inpatient,Inpatient,Inpatient,Discharged,2020-11-15 11:15:01,2020-11-15 13:15:01,Elective,Physician Referral,Pulmonology
+201875,481,MGH00200235,Inpatient,Inpatient,Inpatient,Discharged,2021-10-24 21:58:48,2021-10-28 09:58:48,Urgent,Transfer from SNF,Cardiology
+201883,2462,MGH00200236,Emergency,Emergency,Emergency,Left Without Being Seen,2024-08-30 18:28:24,2024-08-30 20:28:24,Emergency,Emergency Room,Emergency Medicine
+201891,4396,MGH00200237,Inpatient,Inpatient,Inpatient,Discharged,2020-02-06 01:34:38,2020-02-09 04:34:38,Urgent,Transfer from SNF,Pulmonology
+201905,1647,MGH00200238,Inpatient,Inpatient,Inpatient,Active,2025-05-23 10:23:23,2025-05-23 18:23:23,Elective,Physician Referral,Neurology
+201907,2654,MGH00200239,Inpatient,Inpatient,Inpatient,Discharged,2020-02-17 12:39:01,2020-02-19 14:39:01,Emergency,Emergency Room,Cardiology
+201909,2996,MGH00200240,Inpatient,Inpatient,Inpatient,Discharged,2023-07-30 23:08:11,2023-08-02 18:08:11,Elective,Physician Referral,Cardiology
+201914,65,MGH00200241,Inpatient,Inpatient,Inpatient,Discharged,2021-09-21 17:19:12,2021-09-22 01:19:12,Emergency,Emergency Room,Internal Medicine
+201915,785,MGH00200242,Inpatient,Inpatient,Inpatient,Active,2024-08-12 09:27:02,2024-08-12 17:27:02,Elective,Physician Referral,Internal Medicine
+201919,3286,MGH00200243,Inpatient,Inpatient,Inpatient,Discharged,2021-02-15 23:02:40,2021-02-16 11:02:40,Emergency,Emergency Room,Pulmonology
+201920,1343,MGH00200244,Inpatient,Inpatient,Inpatient,Discharged,2020-05-07 10:01:09,2020-05-07 12:01:09,Urgent,Emergency Room,Neurology
+201924,1712,MGH00200245,Inpatient,Inpatient,Inpatient,Active,2023-08-03 18:19:36,2023-08-04 02:19:36,Emergency,Emergency Room,Internal Medicine
+201925,4312,MGH00200246,Inpatient,Inpatient,Inpatient,Active,2021-02-25 04:57:50,2021-02-25 12:57:50,Elective,Transfer from SNF,Cardiology
+201943,3658,MGH00200247,Inpatient,Inpatient,Inpatient,Discharged,2020-05-06 17:00:09,2020-05-06 22:00:09,Urgent,Emergency Room,Cardiology
+201950,384,MGH00200248,Inpatient,Inpatient,Inpatient,Active,2022-02-02 19:00:05,2022-02-03 03:00:05,Elective,Transfer from SNF,Cardiology
+201969,1304,MGH00200249,Inpatient,Inpatient,Inpatient,Discharged,2023-12-30 23:36:37,2024-01-05 18:36:37,Emergency,Emergency Room,Neurology
+201973,4850,MGH00200250,Outpatient,Outpatient,Outpatient,Discharged,2022-03-05 09:31:56,2022-03-05 13:31:56,Emergency,Emergency Room,Neurology
+201980,4279,MGH00200251,Emergency,Emergency,Emergency,Left Without Being Seen,2022-01-22 22:23:18,2022-01-23 00:23:18,Urgent,Emergency Room,Emergency Medicine
+201991,1706,MGH00200252,Inpatient,Inpatient,Inpatient,Active,2025-04-14 22:26:41,2025-04-15 06:26:41,Urgent,Transfer from SNF,Urology
+201998,1385,MGH00200253,Inpatient,Inpatient,Inpatient,Active,2021-01-02 18:49:50,2021-01-03 02:49:50,Elective,Physician Referral,Internal Medicine
+202001,1520,MGH00200254,Inpatient,Inpatient,Inpatient,Discharged,2025-04-15 05:12:08,2025-04-15 12:12:08,Emergency,Emergency Room,Urology
+202008,1232,MGH00200255,Inpatient,Inpatient,Inpatient,Discharged,2022-12-11 00:20:12,2022-12-11 07:20:12,Emergency,Emergency Room,Internal Medicine
+202009,3161,MGH00200256,Inpatient,Inpatient,Inpatient,Discharged,2022-01-09 08:53:20,2022-01-10 21:53:20,Elective,Physician Referral,Urology
+202018,2310,MGH00200257,Inpatient,Inpatient,Inpatient,Discharged,2024-06-01 09:24:10,2024-06-01 11:24:10,Urgent,Emergency Room,Internal Medicine
+202019,1373,MGH00200258,Inpatient,Inpatient,Inpatient,Active,2021-06-28 03:14:56,2021-06-28 11:14:56,Elective,Physician Referral,Pulmonology
+202044,3584,MGH00200259,Inpatient,Inpatient,Inpatient,Discharged,2021-01-13 03:56:46,2021-01-13 23:56:46,Elective,Physician Referral,Cardiology
+202063,121,MGH00200260,Emergency,Emergency,Emergency,Discharged,2025-03-09 22:04:08,2025-03-11 14:04:08,Elective,Transfer from SNF,Neurology
+202066,2949,MGH00200261,Inpatient,Inpatient,Inpatient,Discharged,2024-04-02 01:31:00,2024-04-03 04:31:00,Emergency,Emergency Room,Cardiology
+202068,405,MGH00200262,Inpatient,Inpatient,Inpatient,Discharged,2021-11-21 06:05:47,2021-11-21 19:05:47,Elective,Transfer from SNF,Neurology
+202079,433,MGH00200263,Emergency,Emergency,Emergency,Left Without Being Seen,2020-02-17 18:54:22,2020-02-17 20:54:22,Emergency,Emergency Room,Emergency Medicine
+202082,581,MGH00200264,Inpatient,Inpatient,Inpatient,Discharged,2024-09-22 18:24:23,2024-09-22 19:24:23,Elective,Physician Referral,Internal Medicine
+202089,4430,MGH00200265,Inpatient,Inpatient,Inpatient,Discharged,2020-05-02 22:43:13,2020-05-03 02:43:13,Elective,Physician Referral,Urology
+202110,3483,MGH00200266,Inpatient,Inpatient,Inpatient,Active,2022-11-28 09:44:41,2022-11-28 17:44:41,Elective,Physician Referral,Cardiology
+202123,2353,MGH00200267,Inpatient,Inpatient,Inpatient,Discharged,2025-05-22 20:44:29,2025-05-23 03:44:29,Elective,Physician Referral,Pulmonology
+202128,2457,MGH00200268,Inpatient,Inpatient,Inpatient,Discharged,2025-06-18 22:02:33,2025-06-25 03:02:33,Elective,Transfer from SNF,Urology
+202129,4312,MGH00200269,Emergency,Emergency,Emergency,Left Without Being Seen,2021-12-04 18:25:43,2021-12-04 20:25:43,Emergency,Emergency Room,Emergency Medicine
+202131,4964,MGH00200270,Inpatient,Inpatient,Inpatient,Discharged,2022-03-05 04:50:36,2022-03-05 09:50:36,Elective,Physician Referral,Cardiology
+202137,4753,MGH00200271,Inpatient,Inpatient,Inpatient,Active,2024-10-02 05:08:54,2024-10-02 13:08:54,Urgent,Transfer from SNF,Cardiology
+202142,4100,MGH00200272,Inpatient,Inpatient,Inpatient,Discharged,2020-06-01 18:25:19,2020-06-03 07:25:19,Elective,Physician Referral,Cardiology
+202150,2009,MGH00200273,Inpatient,Inpatient,Inpatient,Discharged,2022-05-10 14:35:55,2022-05-12 15:35:55,Emergency,Emergency Room,Neurology
+202154,4891,MGH00200274,Inpatient,Inpatient,Inpatient,Discharged,2021-02-06 07:25:42,2021-02-09 03:25:42,Emergency,Emergency Room,Pulmonology
+202167,38,MGH00200275,Inpatient,Inpatient,Inpatient,Discharged,2024-07-08 01:50:53,2024-07-09 09:50:53,Elective,Transfer from SNF,Neurology
+202169,574,MGH00200276,Inpatient,Inpatient,Inpatient,Active,2024-01-03 15:41:14,2024-01-03 23:41:14,Elective,Transfer from SNF,Neurology
+202199,3359,MGH00200277,Inpatient,Inpatient,Inpatient,Discharged,2025-04-27 10:25:02,2025-04-27 11:25:02,Elective,Transfer from SNF,Urology
+202200,244,MGH00200278,Inpatient,Inpatient,Inpatient,Active,2022-09-18 21:40:51,2022-09-19 05:40:51,Elective,Physician Referral,Cardiology
+202209,2835,MGH00200279,Emergency,Emergency,Emergency,Left Without Being Seen,2021-08-23 11:10:16,2021-08-23 13:10:16,Urgent,Emergency Room,Emergency Medicine
+202225,838,MGH00200280,Inpatient,Inpatient,Inpatient,Discharged,2022-02-15 08:00:58,2022-02-15 15:00:58,Urgent,Transfer from SNF,Neurology
+202229,4995,MGH00200281,Emergency,Emergency,Emergency,Discharged,2021-04-05 13:36:49,2021-04-05 21:36:49,Emergency,Emergency Room,Internal Medicine
+202231,2654,MGH00200282,Inpatient,Inpatient,Inpatient,Active,2020-10-18 05:44:27,2020-10-18 13:44:27,Urgent,Transfer from SNF,Internal Medicine
+202265,1971,MGH00200283,Inpatient,Inpatient,Inpatient,Discharged,2022-07-14 22:44:07,2022-07-16 13:44:07,Emergency,Emergency Room,Internal Medicine
+202269,2059,MGH00200284,Inpatient,Inpatient,Inpatient,Active,2020-01-15 22:03:11,2020-01-16 06:03:11,Urgent,Transfer from SNF,Pulmonology
+202273,3992,MGH00200285,Inpatient,Inpatient,Inpatient,Discharged,2022-03-21 08:14:25,2022-03-21 13:14:25,Elective,Physician Referral,Pulmonology
+202281,811,MGH00200286,Inpatient,Inpatient,Inpatient,Discharged,2025-07-18 02:02:44,2025-07-19 12:02:44,Elective,Physician Referral,Cardiology
+202283,4501,MGH00200287,Inpatient,Inpatient,Inpatient,Discharged,2025-01-20 03:02:54,2025-01-21 09:02:54,Elective,Physician Referral,Urology
+202291,4640,MGH00200288,Emergency,Emergency,Emergency,Left Without Being Seen,2025-07-18 03:30:25,2025-07-18 05:30:25,Urgent,Emergency Room,Emergency Medicine
+202299,1892,MGH00200289,Inpatient,Inpatient,Inpatient,Discharged,2020-02-10 00:26:53,2020-02-10 15:26:53,Emergency,Emergency Room,Internal Medicine
+202301,4553,MGH00200290,Inpatient,Inpatient,Inpatient,Discharged,2024-01-14 00:52:37,2024-01-14 12:52:37,Urgent,Emergency Room,Urology
+202305,4995,MGH00200291,Inpatient,Inpatient,Inpatient,Discharged,2024-07-02 17:36:59,2024-07-02 23:36:59,Elective,Physician Referral,Neurology
+202309,2037,MGH00200292,Emergency,Emergency,Emergency,Discharged,2022-03-09 12:40:23,2022-03-11 02:40:23,Elective,Physician Referral,Pulmonology
+202311,2305,MGH00200293,Inpatient,Inpatient,Inpatient,Discharged,2023-01-01 07:23:35,2023-01-01 11:23:35,Elective,Physician Referral,Urology
+202317,3855,MGH00200294,Emergency,Emergency,Emergency,Discharged,2024-09-20 22:10:35,2024-09-24 18:10:35,Urgent,Transfer from SNF,Cardiology
+202321,481,MGH00200295,Inpatient,Inpatient,Inpatient,Active,2025-06-03 11:23:58,2025-06-03 19:23:58,Urgent,Transfer from SNF,Pulmonology
+202328,2744,MGH00200296,Inpatient,Inpatient,Inpatient,Discharged,2025-02-09 13:48:28,2025-02-10 00:48:28,Emergency,Emergency Room,Pulmonology
+202332,2654,MGH00200297,Inpatient,Inpatient,Inpatient,Discharged,2021-12-28 08:17:12,2022-01-03 17:17:12,Emergency,Emergency Room,Neurology
+202346,1730,MGH00200298,Emergency,Emergency,Emergency,Left Without Being Seen,2025-02-03 17:15:04,2025-02-03 19:15:04,Emergency,Emergency Room,Emergency Medicine
+202364,3734,MGH00200299,Inpatient,Inpatient,Inpatient,Discharged,2020-05-30 10:40:25,2020-06-01 17:40:25,Urgent,Transfer from SNF,Cardiology
+202387,3504,MGH00200300,Emergency,Emergency,Emergency,Discharged,2023-11-25 16:21:44,2023-11-27 22:21:44,Elective,Physician Referral,Urology
+202388,4258,MGH00200301,Inpatient,Inpatient,Inpatient,Discharged,2021-03-08 19:14:40,2021-03-11 10:14:40,Elective,Physician Referral,Internal Medicine
+202402,4640,MGH00200302,Inpatient,Inpatient,Inpatient,Discharged,2020-07-19 01:10:23,2020-07-23 00:10:23,Elective,Transfer from SNF,Neurology
+202424,351,MGH00200303,Inpatient,Inpatient,Inpatient,Active,2021-09-10 02:47:32,2021-09-10 10:47:32,Elective,Physician Referral,Internal Medicine
+202429,4393,MGH00200304,Inpatient,Inpatient,Inpatient,Discharged,2023-07-20 05:51:46,2023-07-22 22:51:46,Emergency,Emergency Room,Cardiology
+202456,3248,MGH00200305,Inpatient,Inpatient,Inpatient,Discharged,2020-07-11 21:19:52,2020-07-12 13:19:52,Urgent,Emergency Room,Neurology
+202468,2412,MGH00200306,Outpatient,Outpatient,Outpatient,Discharged,2023-12-24 23:02:13,2023-12-27 22:02:13,Emergency,Emergency Room,Urology
+202478,1642,MGH00200307,Inpatient,Inpatient,Inpatient,Active,2024-07-06 19:39:07,2024-07-07 03:39:07,Elective,Physician Referral,Pulmonology
+202490,3650,MGH00200308,Inpatient,Inpatient,Inpatient,Discharged,2020-11-15 12:40:07,2020-11-15 16:40:07,Elective,Physician Referral,Neurology
+202497,941,MGH00200309,Inpatient,Inpatient,Inpatient,Discharged,2020-01-07 00:17:13,2020-01-07 22:17:13,Elective,Physician Referral,Urology
+202510,4738,MGH00200310,Inpatient,Inpatient,Inpatient,Discharged,2023-09-29 07:58:02,2023-09-29 08:58:02,Elective,Transfer from SNF,Cardiology
+202516,3318,MGH00200311,Emergency,Emergency,Emergency,Discharged,2020-10-03 07:50:54,2020-10-03 16:50:54,Emergency,Emergency Room,Cardiology
+202525,3473,MGH00200312,Inpatient,Inpatient,Inpatient,Discharged,2024-11-02 10:11:04,2024-11-04 00:11:04,Elective,Transfer from SNF,Urology
+202527,574,MGH00200313,Inpatient,Inpatient,Inpatient,Discharged,2024-05-13 22:45:52,2024-05-15 18:45:52,Elective,Physician Referral,Cardiology
+202548,4482,MGH00200314,Inpatient,Inpatient,Inpatient,Active,2023-12-21 18:32:38,2023-12-22 02:32:38,Elective,Transfer from SNF,Urology
+202554,3303,MGH00200315,Inpatient,Inpatient,Inpatient,Discharged,2023-09-04 06:50:45,2023-09-04 12:50:45,Elective,Physician Referral,Neurology
+202570,4482,MGH00200316,Inpatient,Inpatient,Inpatient,Discharged,2021-10-13 07:32:31,2021-10-14 13:32:31,Urgent,Emergency Room,Cardiology
+202593,4302,MGH00200317,Inpatient,Inpatient,Inpatient,Discharged,2024-05-09 16:23:46,2024-05-09 21:23:46,Elective,Physician Referral,Cardiology
+202595,2698,MGH00200318,Emergency,Emergency,Emergency,Left Without Being Seen,2021-01-12 13:34:51,2021-01-12 15:34:51,Emergency,Emergency Room,Emergency Medicine
+202597,2403,MGH00200319,Inpatient,Inpatient,Inpatient,Discharged,2022-04-26 20:52:00,2022-04-28 18:52:00,Urgent,Transfer from SNF,Internal Medicine
+202603,649,MGH00200320,Outpatient,Outpatient,Outpatient,Active,2023-10-17 04:21:43,2023-10-17 12:21:43,Elective,Physician Referral,Urology
+202624,4964,MGH00200321,Inpatient,Inpatient,Inpatient,Discharged,2025-04-05 02:04:38,2025-04-05 03:04:38,Elective,Physician Referral,Neurology
+202641,3709,MGH00200322,Inpatient,Inpatient,Inpatient,Discharged,2022-04-11 22:24:29,2022-04-16 13:24:29,Urgent,Transfer from SNF,Cardiology
+202643,1448,MGH00200323,Inpatient,Inpatient,Inpatient,Discharged,2020-09-14 10:57:41,2020-09-15 14:57:41,Elective,Physician Referral,Neurology
+202660,3084,MGH00200324,Emergency,Emergency,Emergency,Left Without Being Seen,2022-09-22 13:45:04,2022-09-22 15:45:04,Emergency,Emergency Room,Emergency Medicine
+202672,1712,MGH00200325,Inpatient,Inpatient,Inpatient,Discharged,2022-10-26 15:07:15,2022-10-26 18:07:15,Emergency,Emergency Room,Cardiology
+202677,396,MGH00200326,Inpatient,Inpatient,Inpatient,Discharged,2021-07-22 02:55:32,2021-07-24 14:55:32,Elective,Physician Referral,Neurology
+202686,3620,MGH00200327,Emergency,Emergency,Emergency,Left Without Being Seen,2020-10-16 16:38:37,2020-10-16 18:38:37,Emergency,Emergency Room,Emergency Medicine
+202687,616,MGH00200328,Inpatient,Inpatient,Inpatient,Discharged,2025-06-26 02:45:54,2025-06-26 03:45:54,Urgent,Emergency Room,Neurology
+202695,3677,MGH00200329,Emergency,Emergency,Emergency,Left Without Being Seen,2021-07-01 11:20:05,2021-07-01 13:20:05,Emergency,Emergency Room,Emergency Medicine
+202703,3248,MGH00200330,Inpatient,Inpatient,Inpatient,Active,2021-02-05 17:35:47,2021-02-06 01:35:47,Elective,Physician Referral,Cardiology
+202710,4981,MGH00200331,Outpatient,Outpatient,Outpatient,Active,2022-06-28 07:29:28,2022-06-28 15:29:28,Elective,Physician Referral,Cardiology
+202716,1715,MGH00200332,Emergency,Emergency,Emergency,Left Without Being Seen,2024-12-10 06:30:36,2024-12-10 08:30:36,Emergency,Emergency Room,Emergency Medicine
+202717,4009,MGH00200333,Inpatient,Inpatient,Inpatient,Discharged,2025-03-15 14:55:05,2025-03-16 07:55:05,Urgent,Emergency Room,Cardiology
+202719,3709,MGH00200334,Emergency,Emergency,Emergency,Discharged,2020-02-09 04:10:12,2020-02-11 12:10:12,Emergency,Emergency Room,Cardiology
+202721,3115,MGH00200335,Inpatient,Inpatient,Inpatient,Discharged,2021-09-09 01:58:01,2021-09-09 05:58:01,Elective,Physician Referral,Neurology
+202728,1888,MGH00200336,Inpatient,Inpatient,Inpatient,Discharged,2021-06-22 00:40:11,2021-06-23 17:40:11,Urgent,Transfer from SNF,Pulmonology
+202754,4992,MGH00200337,Inpatient,Inpatient,Inpatient,Discharged,2024-07-21 21:10:46,2024-07-24 16:10:46,Emergency,Emergency Room,Internal Medicine
+202755,3186,MGH00200338,Inpatient,Inpatient,Inpatient,Discharged,2022-10-06 05:47:26,2022-10-08 22:47:26,Elective,Transfer from SNF,Internal Medicine
+202758,1693,MGH00200339,Emergency,Emergency,Emergency,Left Without Being Seen,2024-08-23 09:47:59,2024-08-23 11:47:59,Emergency,Emergency Room,Emergency Medicine
+202769,3330,MGH00200340,Inpatient,Inpatient,Inpatient,Discharged,2023-12-21 04:52:58,2023-12-21 07:52:58,Elective,Physician Referral,Urology
+202771,1892,MGH00200341,Inpatient,Inpatient,Inpatient,Discharged,2024-10-18 05:21:32,2024-10-18 07:21:32,Emergency,Emergency Room,Pulmonology
+202792,2021,MGH00200342,Inpatient,Inpatient,Inpatient,Discharged,2024-08-28 14:28:47,2024-08-30 20:28:47,Elective,Transfer from SNF,Pulmonology
+202794,351,MGH00200343,Inpatient,Inpatient,Inpatient,Discharged,2020-10-22 05:17:07,2020-10-22 08:17:07,Elective,Physician Referral,Cardiology
+202806,3363,MGH00200344,Inpatient,Inpatient,Inpatient,Discharged,2022-11-16 19:54:10,2022-11-16 21:54:10,Urgent,Emergency Room,Internal Medicine
+202818,4896,MGH00200345,Inpatient,Inpatient,Inpatient,Discharged,2020-06-14 09:44:26,2020-06-15 02:44:26,Urgent,Emergency Room,Cardiology
+202826,611,MGH00200346,Inpatient,Inpatient,Inpatient,Discharged,2021-08-23 00:09:43,2021-08-23 06:09:43,Elective,Physician Referral,Pulmonology
+202845,4906,MGH00200347,Inpatient,Inpatient,Inpatient,Discharged,2020-01-27 03:58:25,2020-01-27 05:58:25,Urgent,Emergency Room,Cardiology
+202856,4034,MGH00200348,Inpatient,Inpatient,Inpatient,Discharged,2022-04-20 11:47:54,2022-04-20 22:47:54,Emergency,Emergency Room,Internal Medicine
+202859,906,MGH00200349,Inpatient,Inpatient,Inpatient,Active,2024-01-09 07:10:33,2024-01-09 15:10:33,Elective,Transfer from SNF,Urology
+202862,3344,MGH00200350,Inpatient,Inpatient,Inpatient,Discharged,2023-01-20 08:09:14,2023-01-24 09:09:14,Urgent,Transfer from SNF,Internal Medicine
+202866,2428,MGH00200351,Inpatient,Inpatient,Inpatient,Active,2022-10-23 11:24:11,2022-10-23 19:24:11,Urgent,Transfer from SNF,Urology
+202871,3092,MGH00200352,Inpatient,Inpatient,Inpatient,Discharged,2021-10-29 12:31:11,2021-10-29 15:31:11,Urgent,Emergency Room,Neurology
+202882,156,MGH00200353,Inpatient,Inpatient,Inpatient,Discharged,2024-02-17 13:50:27,2024-02-17 15:50:27,Elective,Physician Referral,Neurology
+202884,4525,MGH00200354,Emergency,Emergency,Emergency,Left Without Being Seen,2024-05-06 14:39:58,2024-05-06 16:39:58,Urgent,Emergency Room,Emergency Medicine
+202886,1367,MGH00200355,Emergency,Emergency,Emergency,Discharged,2024-07-22 03:01:41,2024-07-22 04:01:41,Emergency,Emergency Room,Pulmonology
+202887,4302,MGH00200356,Emergency,Emergency,Emergency,Left Without Being Seen,2025-02-11 00:12:39,2025-02-11 02:12:39,Emergency,Emergency Room,Emergency Medicine
+202894,1647,MGH00200357,Inpatient,Inpatient,Inpatient,Discharged,2024-10-24 22:42:21,2024-10-25 01:42:21,Emergency,Emergency Room,Pulmonology
+202908,4762,MGH00200358,Inpatient,Inpatient,Inpatient,Discharged,2022-08-30 07:29:05,2022-09-04 19:29:05,Elective,Transfer from SNF,Pulmonology
+202919,3708,MGH00200359,Outpatient,Outpatient,Outpatient,Discharged,2024-08-30 17:17:59,2024-08-30 21:17:59,Elective,Physician Referral,Cardiology
+202922,4475,MGH00200360,Inpatient,Inpatient,Inpatient,Discharged,2022-06-20 05:02:30,2022-06-21 00:02:30,Elective,Transfer from SNF,Neurology
+202940,2695,MGH00200361,Inpatient,Inpatient,Inpatient,Discharged,2024-07-18 10:03:21,2024-07-18 11:03:21,Elective,Physician Referral,Urology
+202941,1036,MGH00200362,Inpatient,Inpatient,Inpatient,Discharged,2020-02-27 05:01:32,2020-02-27 08:01:32,Elective,Transfer from SNF,Neurology
+202956,4160,MGH00200363,Inpatient,Inpatient,Inpatient,Discharged,2023-05-07 01:12:51,2023-05-13 11:12:51,Urgent,Transfer from SNF,Internal Medicine
+202963,1938,MGH00200364,Emergency,Emergency,Emergency,Left Without Being Seen,2021-08-17 04:01:19,2021-08-17 06:01:19,Urgent,Emergency Room,Internal Medicine
+202970,3186,MGH00200365,Emergency,Emergency,Emergency,Left Without Being Seen,2020-02-22 00:13:54,2020-02-22 02:13:54,Emergency,Emergency Room,Emergency Medicine
+202974,3944,MGH00200366,Inpatient,Inpatient,Inpatient,Discharged,2022-04-21 12:08:49,2022-04-27 19:08:49,Elective,Transfer from SNF,Pulmonology
+202980,3235,MGH00200367,Emergency,Emergency,Emergency,Left Without Being Seen,2020-07-25 18:22:46,2020-07-25 20:22:46,Emergency,Emergency Room,Emergency Medicine
+202981,3272,MGH00200368,Emergency,Emergency,Emergency,Active,2025-06-11 17:02:42,2025-06-12 01:02:42,Elective,Physician Referral,Urology
+202982,1883,MGH00200369,Inpatient,Inpatient,Inpatient,Discharged,2020-03-27 14:25:15,2020-03-28 04:25:15,Emergency,Emergency Room,Internal Medicine
+202986,3816,MGH00200370,Inpatient,Inpatient,Inpatient,Discharged,2021-12-10 12:35:50,2021-12-10 21:35:50,Elective,Physician Referral,Internal Medicine
+203000,2949,MGH00200371,Inpatient,Inpatient,Inpatient,Discharged,2024-04-21 18:31:55,2024-04-24 05:31:55,Elective,Transfer from SNF,Neurology
+203010,426,MGH00200372,Inpatient,Inpatient,Inpatient,Active,2024-01-18 09:00:27,2024-01-18 17:00:27,Elective,Transfer from SNF,Urology
+203017,4914,MGH00200373,Inpatient,Inpatient,Inpatient,Discharged,2020-09-04 07:49:02,2020-09-04 17:49:02,Emergency,Emergency Room,Neurology
+203035,1343,MGH00200374,Emergency,Emergency,Emergency,Discharged,2020-05-20 13:06:36,2020-05-20 14:06:36,Elective,Physician Referral,Cardiology
+203046,1950,MGH00200375,Inpatient,Inpatient,Inpatient,Discharged,2025-05-10 22:58:35,2025-05-16 17:58:35,Elective,Transfer from SNF,Cardiology
+203048,1140,MGH00200376,Inpatient,Inpatient,Inpatient,Active,2023-04-25 13:17:28,2023-04-25 21:17:28,Elective,Transfer from SNF,Cardiology
+203055,1025,MGH00200377,Inpatient,Inpatient,Inpatient,Discharged,2025-07-03 10:45:11,2025-07-05 18:45:11,Urgent,Transfer from SNF,Urology
+203062,1201,MGH00200378,Inpatient,Inpatient,Inpatient,Discharged,2020-02-22 14:26:37,2020-02-23 19:26:37,Elective,Physician Referral,Neurology
+203090,1140,MGH00200379,Emergency,Emergency,Emergency,Discharged,2020-08-30 08:28:40,2020-08-31 14:28:40,Elective,Transfer from SNF,Urology
+203094,1405,MGH00200380,Inpatient,Inpatient,Inpatient,Discharged,2022-01-20 00:01:25,2022-01-20 15:01:25,Emergency,Emergency Room,Pulmonology
+203102,3474,MGH00200381,Inpatient,Inpatient,Inpatient,Discharged,2024-09-29 05:14:55,2024-09-29 09:14:55,Emergency,Emergency Room,Urology
+203109,4337,MGH00200382,Inpatient,Inpatient,Inpatient,Discharged,2023-09-23 19:23:56,2023-09-24 02:23:56,Elective,Physician Referral,Cardiology
+203114,3084,MGH00200383,Inpatient,Inpatient,Inpatient,Discharged,2025-06-13 04:55:09,2025-06-14 11:55:09,Elective,Physician Referral,Neurology
+203122,3259,MGH00200384,Emergency,Emergency,Emergency,Left Without Being Seen,2022-08-20 22:49:44,2022-08-21 00:49:44,Urgent,Emergency Room,Emergency Medicine
+203130,1369,MGH00200385,Inpatient,Inpatient,Inpatient,Active,2021-08-01 18:20:38,2021-08-02 02:20:38,Urgent,Transfer from SNF,Pulmonology
+203139,3259,MGH00200386,Inpatient,Inpatient,Inpatient,Discharged,2023-08-23 08:59:42,2023-08-24 07:59:42,Emergency,Emergency Room,Pulmonology
+203150,531,MGH00200387,Inpatient,Inpatient,Inpatient,Active,2022-09-21 12:39:46,2022-09-21 20:39:46,Elective,Physician Referral,Urology
+203164,1822,MGH00200388,Inpatient,Inpatient,Inpatient,Discharged,2020-09-16 09:15:46,2020-09-18 16:15:46,Elective,Transfer from SNF,Neurology
+203194,2131,MGH00200389,Inpatient,Inpatient,Inpatient,Discharged,2024-10-15 08:06:51,2024-10-17 22:06:51,Elective,Transfer from SNF,Internal Medicine
+203207,1445,MGH00200390,Inpatient,Inpatient,Inpatient,Active,2022-11-20 16:43:14,2022-11-21 00:43:14,Elective,Transfer from SNF,Internal Medicine
+203208,4158,MGH00200391,Inpatient,Inpatient,Inpatient,Discharged,2022-05-11 13:56:58,2022-05-11 18:56:58,Elective,Transfer from SNF,Cardiology
+203226,347,MGH00200392,Inpatient,Inpatient,Inpatient,Active,2024-11-13 00:53:54,2024-11-13 08:53:54,Elective,Physician Referral,Internal Medicine
+203237,1063,MGH00200393,Inpatient,Inpatient,Inpatient,Discharged,2024-10-07 22:15:36,2024-10-08 00:15:36,Elective,Physician Referral,Pulmonology
+203238,322,MGH00200394,Inpatient,Inpatient,Inpatient,Discharged,2022-02-03 19:04:13,2022-02-05 05:04:13,Elective,Transfer from SNF,Internal Medicine
+203245,951,MGH00200395,Outpatient,Outpatient,Outpatient,Discharged,2024-05-29 02:46:48,2024-05-30 13:46:48,Elective,Transfer from SNF,Cardiology
+203259,4692,MGH00200396,Inpatient,Inpatient,Inpatient,Discharged,2020-09-08 07:44:49,2020-09-09 00:44:49,Elective,Transfer from SNF,Internal Medicine
+203266,2584,MGH00200397,Outpatient,Outpatient,Outpatient,Discharged,2020-10-04 17:40:09,2020-10-09 00:40:09,Urgent,Transfer from SNF,Neurology
+203280,2833,MGH00200398,Inpatient,Inpatient,Inpatient,Discharged,2024-06-07 22:12:35,2024-06-11 23:12:35,Urgent,Transfer from SNF,Urology
+203289,3388,MGH00200399,Inpatient,Inpatient,Inpatient,Discharged,2023-08-11 23:20:04,2023-08-14 07:20:04,Emergency,Emergency Room,Internal Medicine
+203303,3092,MGH00200400,Inpatient,Inpatient,Inpatient,Discharged,2020-01-26 06:59:12,2020-01-27 22:59:12,Emergency,Emergency Room,Urology
+203322,2113,MGH00200401,Inpatient,Inpatient,Inpatient,Active,2023-08-03 03:29:00,2023-08-03 11:29:00,Elective,Transfer from SNF,Pulmonology
+203335,1118,MGH00200402,Inpatient,Inpatient,Inpatient,Discharged,2023-06-16 04:22:52,2023-06-18 06:22:52,Emergency,Emergency Room,Neurology
+203348,3497,MGH00200403,Inpatient,Inpatient,Inpatient,Discharged,2025-07-12 10:08:32,2025-07-14 19:08:32,Elective,Physician Referral,Neurology
+203354,3380,MGH00200404,Emergency,Emergency,Emergency,Left Without Being Seen,2024-02-25 16:43:02,2024-02-25 18:43:02,Emergency,Emergency Room,Emergency Medicine
+203356,2835,MGH00200405,Inpatient,Inpatient,Inpatient,Discharged,2020-08-18 19:56:53,2020-08-20 11:56:53,Elective,Physician Referral,Cardiology
+203362,4893,MGH00200406,Emergency,Emergency,Emergency,Discharged,2025-02-04 20:26:13,2025-02-04 21:26:13,Elective,Physician Referral,Urology
+203364,2103,MGH00200407,Emergency,Emergency,Emergency,Active,2024-07-01 02:58:17,2024-07-01 10:58:17,Elective,Physician Referral,Internal Medicine
+203368,3670,MGH00200408,Inpatient,Inpatient,Inpatient,Discharged,2025-07-01 04:15:32,2025-07-01 06:15:32,Emergency,Emergency Room,Urology
+203372,1164,MGH00200409,Emergency,Emergency,Emergency,Discharged,2023-01-05 23:55:20,2023-01-06 17:55:20,Elective,Physician Referral,Cardiology
+203377,2956,MGH00200410,Inpatient,Inpatient,Inpatient,Active,2022-12-01 23:49:44,2022-12-02 07:49:44,Urgent,Transfer from SNF,Pulmonology
+203383,1899,MGH00200411,Emergency,Emergency,Emergency,Left Without Being Seen,2025-06-27 19:09:06,2025-06-27 21:09:06,Emergency,Emergency Room,Pulmonology
+203391,931,MGH00200412,Inpatient,Inpatient,Inpatient,Discharged,2020-10-12 09:01:05,2020-10-14 22:01:05,Elective,Physician Referral,Urology
+203394,2221,MGH00200413,Emergency,Emergency,Emergency,Discharged,2021-10-20 21:30:21,2021-10-21 18:30:21,Elective,Physician Referral,Pulmonology
+203397,4615,MGH00200414,Inpatient,Inpatient,Inpatient,Discharged,2021-08-29 12:35:31,2021-08-30 06:35:31,Elective,Transfer from SNF,Internal Medicine
+203415,895,MGH00200415,Inpatient,Inpatient,Inpatient,Discharged,2024-06-13 22:57:14,2024-06-14 15:57:14,Emergency,Emergency Room,Cardiology
+203417,2366,MGH00200416,Inpatient,Inpatient,Inpatient,Discharged,2021-05-30 11:44:13,2021-05-30 14:44:13,Elective,Physician Referral,Internal Medicine
+203427,4578,MGH00200417,Inpatient,Inpatient,Inpatient,Active,2022-03-19 07:54:36,2022-03-19 15:54:36,Urgent,Transfer from SNF,Internal Medicine
+203436,2009,MGH00200418,Emergency,Emergency,Emergency,Left Without Being Seen,2022-05-28 19:19:33,2022-05-28 21:19:33,Emergency,Emergency Room,Pulmonology
+203457,2584,MGH00200419,Inpatient,Inpatient,Inpatient,Discharged,2023-10-28 06:56:13,2023-10-28 08:56:13,Elective,Physician Referral,Neurology
+203468,265,MGH00200420,Emergency,Emergency,Emergency,Discharged,2024-08-23 03:20:13,2024-08-23 06:20:13,Elective,Transfer from SNF,Urology
+203476,3194,MGH00200421,Inpatient,Inpatient,Inpatient,Discharged,2022-04-22 05:29:30,2022-04-23 23:29:30,Urgent,Transfer from SNF,Internal Medicine
+203483,860,MGH00200422,Inpatient,Inpatient,Inpatient,Discharged,2021-12-25 21:45:18,2021-12-26 20:45:18,Elective,Physician Referral,Urology
+203486,318,MGH00200423,Inpatient,Inpatient,Inpatient,Active,2025-06-05 02:45:27,2025-06-05 10:45:27,Elective,Physician Referral,Internal Medicine
+203490,2398,MGH00200424,Inpatient,Inpatient,Inpatient,Discharged,2020-07-18 23:25:49,2020-07-21 01:25:49,Elective,Transfer from SNF,Cardiology
+203510,2366,MGH00200425,Inpatient,Inpatient,Inpatient,Discharged,2025-01-27 15:21:22,2025-01-27 23:21:22,Emergency,Emergency Room,Neurology
+203524,4684,MGH00200426,Inpatient,Inpatient,Inpatient,Discharged,2020-07-30 20:34:00,2020-08-02 23:34:00,Emergency,Emergency Room,Cardiology
+203544,890,MGH00200427,Inpatient,Inpatient,Inpatient,Discharged,2023-10-30 18:11:26,2023-11-02 14:11:26,Urgent,Emergency Room,Cardiology
+203548,3621,MGH00200428,Inpatient,Inpatient,Inpatient,Discharged,2020-12-06 09:59:57,2020-12-07 00:59:57,Urgent,Emergency Room,Urology
+203552,4689,MGH00200429,Inpatient,Inpatient,Inpatient,Discharged,2023-10-02 16:57:07,2023-10-08 19:57:07,Elective,Transfer from SNF,Urology
+203553,784,MGH00200430,Inpatient,Inpatient,Inpatient,Discharged,2024-05-09 04:58:17,2024-05-13 15:58:17,Urgent,Transfer from SNF,Internal Medicine
+203555,4264,MGH00200431,Emergency,Emergency,Emergency,Left Without Being Seen,2024-09-22 19:13:15,2024-09-22 21:13:15,Emergency,Emergency Room,Emergency Medicine
+203562,3620,MGH00200432,Inpatient,Inpatient,Inpatient,Discharged,2025-05-18 13:34:07,2025-05-18 18:34:07,Elective,Physician Referral,Internal Medicine
+203563,316,MGH00200433,Inpatient,Inpatient,Inpatient,Discharged,2024-10-01 10:12:46,2024-10-07 13:12:46,Urgent,Transfer from SNF,Internal Medicine
+203568,3248,MGH00200434,Inpatient,Inpatient,Inpatient,Active,2022-10-21 23:52:30,2022-10-22 07:52:30,Urgent,Transfer from SNF,Internal Medicine
+203573,2918,MGH00200435,Inpatient,Inpatient,Inpatient,Active,2020-01-22 06:34:36,2020-01-22 14:34:36,Elective,Transfer from SNF,Internal Medicine
+203574,3734,MGH00200436,Inpatient,Inpatient,Inpatient,Discharged,2021-09-29 21:23:12,2021-10-04 19:23:12,Emergency,Emergency Room,Internal Medicine
+203601,265,MGH00200437,Inpatient,Inpatient,Inpatient,Discharged,2022-12-09 09:52:29,2022-12-09 15:52:29,Emergency,Emergency Room,Pulmonology
+203603,4615,MGH00200438,Inpatient,Inpatient,Inpatient,Discharged,2020-04-13 15:31:23,2020-04-15 13:31:23,Emergency,Emergency Room,Pulmonology
+203606,2323,MGH00200439,Inpatient,Inpatient,Inpatient,Discharged,2020-08-11 00:07:40,2020-08-11 01:07:40,Emergency,Emergency Room,Cardiology
+203609,1329,MGH00200440,Inpatient,Inpatient,Inpatient,Active,2021-02-17 17:14:50,2021-02-18 01:14:50,Elective,Transfer from SNF,Cardiology
+203616,1201,MGH00200441,Inpatient,Inpatient,Inpatient,Discharged,2021-10-26 17:37:53,2021-10-28 01:37:53,Elective,Physician Referral,Cardiology
+203619,1492,MGH00200442,Inpatient,Inpatient,Inpatient,Discharged,2024-07-10 22:39:18,2024-07-16 11:39:18,Urgent,Transfer from SNF,Internal Medicine
+203625,2305,MGH00200443,Inpatient,Inpatient,Inpatient,Discharged,2020-02-08 10:38:24,2020-02-08 17:38:24,Elective,Physician Referral,Neurology
+203649,1513,MGH00200444,Inpatient,Inpatient,Inpatient,Active,2024-01-24 13:37:07,2024-01-24 21:37:07,Elective,Transfer from SNF,Cardiology
+203655,3504,MGH00200445,Inpatient,Inpatient,Inpatient,Discharged,2022-06-25 21:26:11,2022-06-26 17:26:11,Elective,Physician Referral,Pulmonology
+203660,836,MGH00200446,Inpatient,Inpatient,Inpatient,Active,2020-09-23 21:55:54,2020-09-24 05:55:54,Elective,Physician Referral,Pulmonology
+203664,1858,MGH00200447,Inpatient,Inpatient,Inpatient,Active,2024-05-11 03:12:12,2024-05-11 11:12:12,Elective,Physician Referral,Cardiology
+203667,2225,MGH00200448,Inpatient,Inpatient,Inpatient,Discharged,2022-11-12 04:57:47,2022-11-12 15:57:47,Urgent,Emergency Room,Cardiology
+203672,3650,MGH00200449,Inpatient,Inpatient,Inpatient,Discharged,2024-10-23 00:06:50,2024-10-23 02:06:50,Elective,Physician Referral,Pulmonology
+203685,1533,MGH00200450,Inpatient,Inpatient,Inpatient,Active,2022-11-11 12:38:38,2022-11-11 20:38:38,Urgent,Transfer from SNF,Cardiology
+203702,376,MGH00200451,Inpatient,Inpatient,Inpatient,Discharged,2022-10-12 10:25:19,2022-10-17 20:25:19,Emergency,Emergency Room,Internal Medicine
+203703,4896,MGH00200452,Emergency,Emergency,Emergency,Discharged,2022-11-11 21:12:09,2022-11-14 13:12:09,Emergency,Emergency Room,Internal Medicine
+203713,4803,MGH00200453,Inpatient,Inpatient,Inpatient,Active,2024-06-01 09:23:42,2024-06-01 17:23:42,Elective,Transfer from SNF,Urology
+203722,2011,MGH00200454,Inpatient,Inpatient,Inpatient,Discharged,2023-09-25 12:31:02,2023-09-26 05:31:02,Emergency,Emergency Room,Cardiology
+203726,3809,MGH00200455,Inpatient,Inpatient,Inpatient,Discharged,2024-01-18 21:38:55,2024-01-21 12:38:55,Urgent,Emergency Room,Internal Medicine
+203730,2290,MGH00200456,Inpatient,Inpatient,Inpatient,Discharged,2023-05-08 10:52:10,2023-05-08 20:52:10,Urgent,Emergency Room,Pulmonology
+203736,3775,MGH00200457,Outpatient,Outpatient,Outpatient,Discharged,2020-01-04 17:00:40,2020-01-07 15:00:40,Emergency,Emergency Room,Pulmonology
+203739,3051,MGH00200458,Inpatient,Inpatient,Inpatient,Discharged,2021-02-24 21:21:50,2021-02-24 23:21:50,Elective,Physician Referral,Cardiology
+203740,1634,MGH00200459,Inpatient,Inpatient,Inpatient,Active,2023-06-02 09:06:25,2023-06-02 17:06:25,Urgent,Transfer from SNF,Internal Medicine
+203742,1623,MGH00200460,Inpatient,Inpatient,Inpatient,Discharged,2022-11-13 03:45:10,2022-11-16 00:45:10,Emergency,Emergency Room,Neurology
+203765,2472,MGH00200461,Inpatient,Inpatient,Inpatient,Active,2025-01-29 02:16:54,2025-01-29 10:16:54,Elective,Transfer from SNF,Neurology
+203774,2671,MGH00200462,Inpatient,Inpatient,Inpatient,Active,2024-09-23 10:59:18,2024-09-23 18:59:18,Elective,Transfer from SNF,Neurology
+203777,1938,MGH00200463,Inpatient,Inpatient,Inpatient,Active,2023-06-02 07:56:42,2023-06-02 15:56:42,Elective,Physician Referral,Neurology
+203782,351,MGH00200464,Inpatient,Inpatient,Inpatient,Discharged,2022-03-03 01:48:46,2022-03-04 06:48:46,Emergency,Emergency Room,Neurology
+203783,4914,MGH00200465,Emergency,Emergency,Emergency,Discharged,2024-06-11 22:43:41,2024-06-12 00:43:41,Elective,Physician Referral,Pulmonology
+203785,2654,MGH00200466,Inpatient,Inpatient,Inpatient,Discharged,2024-07-05 08:40:27,2024-07-05 21:40:27,Elective,Physician Referral,Urology
+203790,4020,MGH00200467,Inpatient,Inpatient,Inpatient,Discharged,2024-09-08 19:58:00,2024-09-09 00:58:00,Elective,Physician Referral,Cardiology
+203796,2896,MGH00200468,Inpatient,Inpatient,Inpatient,Discharged,2022-09-22 08:28:21,2022-09-25 22:28:21,Elective,Transfer from SNF,Urology
+203803,3503,MGH00200469,Inpatient,Inpatient,Inpatient,Discharged,2020-06-19 03:36:02,2020-06-19 10:36:02,Emergency,Emergency Room,Pulmonology
+203815,2037,MGH00200470,Inpatient,Inpatient,Inpatient,Discharged,2020-03-18 00:50:48,2020-03-19 16:50:48,Emergency,Emergency Room,Urology
+203823,2682,MGH00200471,Inpatient,Inpatient,Inpatient,Active,2021-10-12 13:51:46,2021-10-12 21:51:46,Urgent,Transfer from SNF,Cardiology
+203827,3242,MGH00200472,Inpatient,Inpatient,Inpatient,Discharged,2020-05-15 23:39:35,2020-05-16 05:39:35,Elective,Physician Referral,Neurology
+203835,2738,MGH00200473,Inpatient,Inpatient,Inpatient,Discharged,2023-12-28 07:35:10,2023-12-29 12:35:10,Elective,Physician Referral,Cardiology
+203840,3734,MGH00200474,Inpatient,Inpatient,Inpatient,Discharged,2023-10-30 14:04:33,2023-10-30 19:04:33,Elective,Physician Referral,Neurology
+203855,3344,MGH00200475,Inpatient,Inpatient,Inpatient,Discharged,2023-02-24 03:42:46,2023-02-26 03:42:46,Urgent,Transfer from SNF,Neurology
+203856,1164,MGH00200476,Inpatient,Inpatient,Inpatient,Discharged,2020-04-12 11:28:57,2020-04-18 17:28:57,Emergency,Emergency Room,Urology
+203866,531,MGH00200477,Inpatient,Inpatient,Inpatient,Active,2023-12-30 16:50:00,2023-12-31 00:50:00,Elective,Transfer from SNF,Internal Medicine
+203876,1802,MGH00200478,Inpatient,Inpatient,Inpatient,Discharged,2022-03-14 15:49:15,2022-03-15 03:49:15,Emergency,Emergency Room,Urology
+203887,426,MGH00200479,Inpatient,Inpatient,Inpatient,Discharged,2022-01-29 11:26:18,2022-02-01 10:26:18,Elective,Physician Referral,Neurology
+203892,986,MGH00200480,Inpatient,Inpatient,Inpatient,Discharged,2023-01-13 01:16:06,2023-01-13 05:16:06,Elective,Physician Referral,Urology
+203895,1289,MGH00200481,Inpatient,Inpatient,Inpatient,Active,2022-05-13 11:43:27,2022-05-13 19:43:27,Elective,Physician Referral,Pulmonology
+203900,2457,MGH00200482,Emergency,Emergency,Emergency,Left Without Being Seen,2020-11-11 12:02:19,2020-11-11 14:02:19,Emergency,Emergency Room,Emergency Medicine
+203917,1451,MGH00200483,Emergency,Emergency,Emergency,Active,2021-02-09 22:38:00,2021-02-10 06:38:00,Elective,Transfer from SNF,Pulmonology
+203919,1894,MGH00200484,Emergency,Emergency,Emergency,Discharged,2024-05-10 18:30:34,2024-05-10 21:30:34,Elective,Physician Referral,Neurology
+203920,1696,MGH00200485,Inpatient,Inpatient,Inpatient,Active,2021-01-25 08:51:17,2021-01-25 16:51:17,Elective,Transfer from SNF,Cardiology
+203930,4258,MGH00200486,Outpatient,Outpatient,Outpatient,Active,2023-03-31 20:26:25,2023-04-01 04:26:25,Elective,Physician Referral,Cardiology
+203935,2428,MGH00200487,Inpatient,Inpatient,Inpatient,Discharged,2025-06-20 23:48:07,2025-06-21 04:48:07,Emergency,Emergency Room,Internal Medicine
+203937,2094,MGH00200488,Inpatient,Inpatient,Inpatient,Active,2022-05-06 05:24:45,2022-05-06 13:24:45,Elective,Physician Referral,Neurology
+203941,3388,MGH00200489,Inpatient,Inpatient,Inpatient,Active,2021-08-19 05:09:24,2021-08-19 13:09:24,Elective,Physician Referral,Internal Medicine
+203942,4640,MGH00200490,Inpatient,Inpatient,Inpatient,Discharged,2024-05-09 03:55:02,2024-05-11 05:55:02,Urgent,Emergency Room,Neurology
+203947,4640,MGH00200491,Inpatient,Inpatient,Inpatient,Discharged,2022-01-15 08:26:48,2022-01-19 09:26:48,Elective,Transfer from SNF,Urology
+203960,2896,MGH00200492,Inpatient,Inpatient,Inpatient,Discharged,2024-04-22 21:48:00,2024-04-23 11:48:00,Elective,Physician Referral,Pulmonology
+203971,3528,MGH00200493,Inpatient,Inpatient,Inpatient,Discharged,2022-02-23 18:23:02,2022-02-23 19:23:02,Elective,Physician Referral,Internal Medicine
+203990,2738,MGH00200494,Inpatient,Inpatient,Inpatient,Discharged,2021-02-24 09:23:56,2021-02-26 14:23:56,Elective,Physician Referral,Urology
+203991,4387,MGH00200495,Inpatient,Inpatient,Inpatient,Discharged,2022-04-03 19:06:27,2022-04-04 11:06:27,Emergency,Emergency Room,Pulmonology
+204009,1405,MGH00200496,Emergency,Emergency,Emergency,Left Without Being Seen,2022-07-30 17:02:01,2022-07-30 19:02:01,Urgent,Emergency Room,Emergency Medicine
+204015,4640,MGH00200497,Inpatient,Inpatient,Inpatient,Discharged,2022-04-11 18:40:02,2022-04-17 10:40:02,Elective,Transfer from SNF,Neurology
+204024,4735,MGH00200498,Inpatient,Inpatient,Inpatient,Discharged,2022-04-25 11:27:04,2022-04-27 23:27:04,Emergency,Emergency Room,Urology
+204033,4738,MGH00200499,Inpatient,Inpatient,Inpatient,Discharged,2020-05-16 13:22:15,2020-05-17 22:22:15,Elective,Physician Referral,Urology
+204037,1476,MGH00200500,Emergency,Emergency,Emergency,Discharged,2020-12-23 07:13:42,2020-12-23 09:13:42,Elective,Physician Referral,Neurology
+204040,3893,MGH00200501,Inpatient,Inpatient,Inpatient,Discharged,2025-01-19 03:46:09,2025-01-20 03:46:09,Urgent,Transfer from SNF,Urology
+204041,3069,MGH00200502,Inpatient,Inpatient,Inpatient,Discharged,2023-10-10 08:41:55,2023-10-11 17:41:55,Elective,Physician Referral,Cardiology
+204050,1520,MGH00200503,Inpatient,Inpatient,Inpatient,Active,2021-11-10 07:25:56,2021-11-10 15:25:56,Urgent,Transfer from SNF,Urology
+204051,3334,MGH00200504,Inpatient,Inpatient,Inpatient,Active,2021-07-11 17:30:38,2021-07-12 01:30:38,Elective,Physician Referral,Neurology
+204054,3744,MGH00200505,Outpatient,Outpatient,Outpatient,Discharged,2020-12-17 07:48:23,2020-12-17 13:48:23,Elective,Physician Referral,Neurology
+204059,4626,MGH00200506,Emergency,Emergency,Emergency,Left Without Being Seen,2025-04-11 22:47:59,2025-04-12 00:47:59,Emergency,Emergency Room,Emergency Medicine
+204071,3816,MGH00200507,Inpatient,Inpatient,Inpatient,Discharged,2021-03-24 10:02:10,2021-03-24 20:02:10,Urgent,Emergency Room,Neurology
+204086,3670,MGH00200508,Inpatient,Inpatient,Inpatient,Discharged,2023-03-19 19:52:54,2023-03-20 14:52:54,Elective,Physician Referral,Urology
+204087,3748,MGH00200509,Emergency,Emergency,Emergency,Left Without Being Seen,2020-06-12 10:45:37,2020-06-12 12:45:37,Emergency,Emergency Room,Emergency Medicine
+204090,2682,MGH00200510,Inpatient,Inpatient,Inpatient,Discharged,2020-06-05 22:59:11,2020-06-12 19:59:11,Urgent,Transfer from SNF,Internal Medicine
+204092,4366,MGH00200511,Inpatient,Inpatient,Inpatient,Discharged,2021-09-03 04:00:07,2021-09-04 10:00:07,Elective,Physician Referral,Cardiology
+204112,774,MGH00200512,Inpatient,Inpatient,Inpatient,Discharged,2023-10-20 04:41:47,2023-10-25 13:41:47,Elective,Transfer from SNF,Internal Medicine
+204117,65,MGH00200513,Inpatient,Inpatient,Inpatient,Active,2023-10-27 11:11:48,2023-10-27 19:11:48,Elective,Transfer from SNF,Pulmonology
+204122,4698,MGH00200514,Inpatient,Inpatient,Inpatient,Discharged,2024-06-25 18:31:25,2024-06-25 23:31:25,Elective,Physician Referral,Cardiology
+204123,3742,MGH00200515,Inpatient,Inpatient,Inpatient,Discharged,2025-04-17 05:23:10,2025-04-17 10:23:10,Elective,Physician Referral,Neurology
+204129,2561,MGH00200516,Emergency,Emergency,Emergency,Discharged,2020-04-28 00:22:28,2020-04-28 09:22:28,Emergency,Emergency Room,Cardiology
+204131,1451,MGH00200517,Emergency,Emergency,Emergency,Left Without Being Seen,2022-07-24 18:52:24,2022-07-24 20:52:24,Urgent,Emergency Room,Pulmonology
+204133,1590,MGH00200518,Emergency,Emergency,Emergency,Discharged,2025-02-23 19:48:06,2025-02-24 00:48:06,Elective,Physician Referral,Internal Medicine
+204139,155,MGH00200519,Inpatient,Inpatient,Inpatient,Discharged,2020-02-08 15:32:52,2020-02-10 06:32:52,Urgent,Transfer from SNF,Neurology
+204142,3756,MGH00200520,Inpatient,Inpatient,Inpatient,Discharged,2021-06-27 10:46:34,2021-06-27 15:46:34,Elective,Physician Referral,Cardiology
+204169,574,MGH00200521,Inpatient,Inpatient,Inpatient,Active,2022-07-25 19:34:50,2022-07-26 03:34:50,Urgent,Transfer from SNF,Urology
+204179,195,MGH00200522,Emergency,Emergency,Emergency,Discharged,2021-05-03 14:48:43,2021-05-03 16:48:43,Urgent,Transfer from SNF,Pulmonology
+204208,3944,MGH00200523,Inpatient,Inpatient,Inpatient,Discharged,2021-08-05 23:42:41,2021-08-07 01:42:41,Elective,Physician Referral,Internal Medicine
+204226,2996,MGH00200524,Inpatient,Inpatient,Inpatient,Active,2023-08-15 15:59:01,2023-08-15 23:59:01,Emergency,Emergency Room,Internal Medicine
+204232,4893,MGH00200525,Emergency,Emergency,Emergency,Discharged,2022-09-10 01:21:09,2022-09-12 23:21:09,Emergency,Emergency Room,Pulmonology
+204237,2996,MGH00200526,Inpatient,Inpatient,Inpatient,Discharged,2022-07-16 21:11:37,2022-07-18 05:11:37,Elective,Physician Referral,Cardiology
+204264,4192,MGH00200527,Inpatient,Inpatient,Inpatient,Discharged,2022-11-09 06:27:26,2022-11-09 11:27:26,Emergency,Emergency Room,Cardiology
+204267,986,MGH00200528,Inpatient,Inpatient,Inpatient,Active,2022-01-24 15:07:29,2022-01-24 23:07:29,Elective,Physician Referral,Neurology
+204273,2315,MGH00200529,Emergency,Emergency,Emergency,Left Without Being Seen,2020-12-12 14:42:37,2020-12-12 16:42:37,Urgent,Emergency Room,Emergency Medicine
+204275,195,MGH00200530,Emergency,Emergency,Emergency,Left Without Being Seen,2020-01-28 01:47:28,2020-01-28 03:47:28,Emergency,Emergency Room,Emergency Medicine
+204277,1369,MGH00200531,Inpatient,Inpatient,Inpatient,Discharged,2020-12-29 01:53:58,2020-12-30 15:53:58,Emergency,Emergency Room,Cardiology
+204282,3756,MGH00200532,Inpatient,Inpatient,Inpatient,Discharged,2021-04-23 05:57:55,2021-04-23 09:57:55,Elective,Physician Referral,Cardiology
+204325,556,MGH00200533,Inpatient,Inpatient,Inpatient,Active,2023-01-15 13:33:56,2023-01-15 21:33:56,Elective,Physician Referral,Urology
+204335,314,MGH00200534,Inpatient,Inpatient,Inpatient,Active,2023-07-30 15:26:40,2023-07-30 23:26:40,Elective,Physician Referral,Internal Medicine
+204336,1752,MGH00200535,Inpatient,Inpatient,Inpatient,Discharged,2024-05-26 02:18:06,2024-05-26 18:18:06,Urgent,Emergency Room,Urology
+204363,4992,MGH00200536,Inpatient,Inpatient,Inpatient,Active,2024-01-09 05:42:40,2024-01-09 13:42:40,Elective,Transfer from SNF,Internal Medicine
+204381,4158,MGH00200537,Inpatient,Inpatient,Inpatient,Active,2023-12-14 01:41:06,2023-12-14 09:41:06,Elective,Physician Referral,Urology
+204399,556,MGH00200538,Inpatient,Inpatient,Inpatient,Discharged,2023-11-15 14:07:22,2023-11-19 11:07:22,Elective,Transfer from SNF,Neurology
+204403,314,MGH00200539,Emergency,Emergency,Emergency,Discharged,2023-06-15 10:10:22,2023-06-15 23:10:22,Emergency,Emergency Room,Internal Medicine
+204406,2315,MGH00200540,Inpatient,Inpatient,Inpatient,Discharged,2021-04-30 17:53:15,2021-04-30 22:53:15,Elective,Physician Referral,Pulmonology
+204413,4615,MGH00200541,Inpatient,Inpatient,Inpatient,Active,2020-01-07 03:49:35,2020-01-07 11:49:35,Elective,Physician Referral,Pulmonology
+204418,1658,MGH00200542,Inpatient,Inpatient,Inpatient,Discharged,2025-06-03 02:48:46,2025-06-03 05:48:46,Elective,Physician Referral,Urology
+204419,2399,MGH00200543,Inpatient,Inpatient,Inpatient,Discharged,2023-02-03 14:05:04,2023-02-04 20:05:04,Urgent,Transfer from SNF,Cardiology
+204421,1966,MGH00200544,Inpatient,Inpatient,Inpatient,Discharged,2024-09-27 08:42:20,2024-09-27 13:42:20,Emergency,Emergency Room,Cardiology
+204423,4656,MGH00200545,Inpatient,Inpatient,Inpatient,Active,2023-01-11 19:47:49,2023-01-12 03:47:49,Elective,Physician Referral,Urology
+204424,3084,MGH00200546,Emergency,Emergency,Emergency,Discharged,2021-03-14 23:18:25,2021-03-15 06:18:25,Urgent,Emergency Room,Cardiology
+204425,3682,MGH00200547,Inpatient,Inpatient,Inpatient,Discharged,2022-07-09 15:18:23,2022-07-10 07:18:23,Elective,Physician Referral,Pulmonology
+204443,4692,MGH00200548,Inpatient,Inpatient,Inpatient,Discharged,2022-11-15 09:58:08,2022-11-15 17:58:08,Emergency,Emergency Room,Cardiology
+204447,376,MGH00200549,Inpatient,Inpatient,Inpatient,Discharged,2024-11-03 12:57:20,2024-11-03 16:57:20,Elective,Physician Referral,Pulmonology
+204452,3303,MGH00200550,Inpatient,Inpatient,Inpatient,Active,2020-01-30 09:44:42,2020-01-30 17:44:42,Elective,Transfer from SNF,Pulmonology
+204460,2304,MGH00200551,Emergency,Emergency,Emergency,Left Without Being Seen,2024-04-04 07:04:27,2024-04-04 09:04:27,Emergency,Emergency Room,Emergency Medicine
+204461,2185,MGH00200552,Inpatient,Inpatient,Inpatient,Discharged,2020-09-30 20:31:06,2020-10-01 17:31:06,Elective,Physician Referral,Neurology
+204492,838,MGH00200553,Inpatient,Inpatient,Inpatient,Discharged,2025-03-28 16:38:37,2025-03-30 23:38:37,Emergency,Emergency Room,Internal Medicine
+204496,3388,MGH00200554,Emergency,Emergency,Emergency,Discharged,2022-11-30 06:09:37,2022-11-30 09:09:37,Elective,Physician Referral,Neurology
+204498,867,MGH00200555,Inpatient,Inpatient,Inpatient,Active,2022-04-07 12:44:22,2022-04-07 20:44:22,Elective,Transfer from SNF,Neurology
+204500,3318,MGH00200556,Inpatient,Inpatient,Inpatient,Discharged,2024-09-26 18:15:11,2024-09-28 19:15:11,Emergency,Emergency Room,Neurology
+204521,2219,MGH00200557,Inpatient,Inpatient,Inpatient,Active,2024-07-14 09:41:53,2024-07-14 17:41:53,Elective,Physician Referral,Cardiology
+204523,1802,MGH00200558,Inpatient,Inpatient,Inpatient,Discharged,2022-11-13 06:16:17,2022-11-13 17:16:17,Elective,Physician Referral,Urology
+204534,2352,MGH00200559,Emergency,Emergency,Emergency,Left Without Being Seen,2020-01-02 08:12:13,2020-01-02 10:12:13,Emergency,Emergency Room,Emergency Medicine
+204561,4160,MGH00200560,Emergency,Emergency,Emergency,Discharged,2025-06-26 17:45:34,2025-06-27 07:45:34,Elective,Transfer from SNF,Neurology
+204595,2021,MGH00200561,Inpatient,Inpatient,Inpatient,Discharged,2023-03-15 03:56:44,2023-03-16 21:56:44,Emergency,Emergency Room,Pulmonology
+204603,2036,MGH00200562,Inpatient,Inpatient,Inpatient,Discharged,2023-05-04 09:06:52,2023-05-04 16:06:52,Elective,Physician Referral,Cardiology
+204615,2281,MGH00200563,Emergency,Emergency,Emergency,Left Without Being Seen,2020-06-08 10:39:21,2020-06-08 12:39:21,Emergency,Emergency Room,Emergency Medicine
+204636,4964,MGH00200564,Emergency,Emergency,Emergency,Discharged,2020-11-24 21:56:34,2020-11-25 00:56:34,Emergency,Emergency Room,Pulmonology
+204643,1888,MGH00200565,Inpatient,Inpatient,Inpatient,Discharged,2025-03-07 18:52:30,2025-03-10 03:52:30,Urgent,Emergency Room,Cardiology
+204647,16,MGH00200566,Emergency,Emergency,Emergency,Left Without Being Seen,2020-11-15 10:44:53,2020-11-15 12:44:53,Urgent,Emergency Room,Emergency Medicine
+204650,2225,MGH00200567,Inpatient,Inpatient,Inpatient,Discharged,2021-03-10 03:09:52,2021-03-12 21:09:52,Emergency,Emergency Room,Urology
+204656,4798,MGH00200568,Inpatient,Inpatient,Inpatient,Discharged,2020-08-15 21:22:27,2020-08-16 01:22:27,Elective,Physician Referral,Pulmonology
+204657,2949,MGH00200569,Inpatient,Inpatient,Inpatient,Discharged,2024-11-18 19:05:38,2024-11-22 08:05:38,Elective,Transfer from SNF,Neurology
+204683,1854,MGH00200570,Inpatient,Inpatient,Inpatient,Discharged,2024-07-18 13:28:47,2024-07-20 00:28:47,Emergency,Emergency Room,Cardiology
+204684,4034,MGH00200571,Inpatient,Inpatient,Inpatient,Discharged,2020-11-24 12:56:12,2020-11-24 17:56:12,Elective,Physician Referral,Neurology
+204685,1093,MGH00200572,Inpatient,Inpatient,Inpatient,Discharged,2021-09-30 00:41:50,2021-10-05 15:41:50,Urgent,Transfer from SNF,Pulmonology
+204693,581,MGH00200573,Inpatient,Inpatient,Inpatient,Discharged,2020-10-24 20:24:45,2020-10-25 02:24:45,Elective,Physician Referral,Neurology
+204694,3896,MGH00200574,Emergency,Emergency,Emergency,Left Without Being Seen,2025-07-14 08:19:50,2025-07-14 10:19:50,Emergency,Emergency Room,Emergency Medicine
+204702,625,MGH00200575,Inpatient,Inpatient,Inpatient,Discharged,2020-06-12 07:20:10,2020-06-14 18:20:10,Emergency,Emergency Room,Internal Medicine
+204717,4438,MGH00200576,Inpatient,Inpatient,Inpatient,Active,2021-04-16 14:45:40,2021-04-16 22:45:40,Elective,Physician Referral,Pulmonology
+204725,2017,MGH00200577,Inpatient,Inpatient,Inpatient,Discharged,2021-02-15 20:17:21,2021-02-18 12:17:21,Emergency,Emergency Room,Internal Medicine
+204727,1742,MGH00200578,Inpatient,Inpatient,Inpatient,Active,2022-04-27 23:17:24,2022-04-28 07:17:24,Emergency,Emergency Room,Neurology
+204732,3061,MGH00200579,Emergency,Emergency,Emergency,Discharged,2024-04-14 00:10:51,2024-04-14 03:10:51,Elective,Physician Referral,Internal Medicine
+204737,2012,MGH00200580,Inpatient,Inpatient,Inpatient,Discharged,2020-12-02 01:06:14,2020-12-02 18:06:14,Emergency,Emergency Room,Cardiology
+204741,4064,MGH00200581,Emergency,Emergency,Emergency,Left Without Being Seen,2020-01-06 01:02:01,2020-01-06 03:02:01,Emergency,Emergency Room,Emergency Medicine
+204755,2305,MGH00200582,Inpatient,Inpatient,Inpatient,Discharged,2023-04-08 19:11:02,2023-04-11 03:11:02,Elective,Physician Referral,Pulmonology
+204762,481,MGH00200583,Inpatient,Inpatient,Inpatient,Active,2024-10-19 09:25:05,2024-10-19 17:25:05,Elective,Transfer from SNF,Cardiology
+204792,4692,MGH00200584,Inpatient,Inpatient,Inpatient,Discharged,2024-07-03 10:53:09,2024-07-04 22:53:09,Emergency,Emergency Room,Pulmonology
+204800,1514,MGH00200585,Inpatient,Inpatient,Inpatient,Active,2021-07-26 04:02:41,2021-07-26 12:02:41,Elective,Physician Referral,Neurology
+204811,913,MGH00200586,Inpatient,Inpatient,Inpatient,Discharged,2025-01-27 19:35:20,2025-01-27 22:35:20,Emergency,Emergency Room,Urology
+204813,2050,MGH00200587,Inpatient,Inpatient,Inpatient,Discharged,2021-03-05 07:38:01,2021-03-05 13:38:01,Elective,Transfer from SNF,Urology
+204814,3359,MGH00200588,Inpatient,Inpatient,Inpatient,Discharged,2020-10-17 21:59:05,2020-10-19 12:59:05,Elective,Transfer from SNF,Cardiology
+204825,3768,MGH00200589,Inpatient,Inpatient,Inpatient,Discharged,2020-12-07 03:56:40,2020-12-07 22:56:40,Elective,Transfer from SNF,Cardiology
+204841,270,MGH00200590,Inpatient,Inpatient,Inpatient,Active,2023-12-29 10:16:05,2023-12-29 18:16:05,Elective,Transfer from SNF,Urology
+204847,1623,MGH00200591,Inpatient,Inpatient,Inpatient,Discharged,2024-04-09 22:13:17,2024-04-11 16:13:17,Elective,Physician Referral,Cardiology
+204849,4020,MGH00200592,Inpatient,Inpatient,Inpatient,Discharged,2020-11-07 23:59:42,2020-11-08 11:59:42,Emergency,Emergency Room,Pulmonology
+204850,3855,MGH00200593,Inpatient,Inpatient,Inpatient,Discharged,2022-01-23 16:49:10,2022-01-23 20:49:10,Elective,Transfer from SNF,Internal Medicine
+204852,1450,MGH00200594,Inpatient,Inpatient,Inpatient,Discharged,2024-01-05 09:36:24,2024-01-06 10:36:24,Elective,Physician Referral,Neurology
+204861,4995,MGH00200595,Inpatient,Inpatient,Inpatient,Discharged,2023-08-10 13:20:56,2023-08-14 12:20:56,Elective,Transfer from SNF,Internal Medicine
+204869,867,MGH00200596,Inpatient,Inpatient,Inpatient,Discharged,2021-04-16 19:46:37,2021-04-22 10:46:37,Emergency,Emergency Room,Cardiology
+204877,3351,MGH00200597,Inpatient,Inpatient,Inpatient,Active,2025-05-01 06:37:48,2025-05-01 14:37:48,Elective,Physician Referral,Cardiology
+204897,4833,MGH00200598,Inpatient,Inpatient,Inpatient,Discharged,2024-11-30 02:50:05,2024-11-30 06:50:05,Elective,Physician Referral,Neurology
+204901,316,MGH00200599,Emergency,Emergency,Emergency,Discharged,2021-06-01 00:56:10,2021-06-01 23:56:10,Elective,Physician Referral,Cardiology
+204922,2123,MGH00200600,Inpatient,Inpatient,Inpatient,Discharged,2024-10-12 19:40:13,2024-10-14 23:40:13,Emergency,Emergency Room,Internal Medicine
+204939,3775,MGH00200601,Inpatient,Inpatient,Inpatient,Discharged,2024-03-02 23:51:11,2024-03-03 11:51:11,Emergency,Emergency Room,Internal Medicine
+204942,2398,MGH00200602,Emergency,Emergency,Emergency,Left Without Being Seen,2025-07-14 13:26:31,2025-07-14 15:26:31,Emergency,Emergency Room,Emergency Medicine
+204958,2090,MGH00200603,Emergency,Emergency,Emergency,Left Without Being Seen,2025-01-15 08:48:59,2025-01-15 10:48:59,Emergency,Emergency Room,Emergency Medicine
+204968,2295,MGH00200604,Emergency,Emergency,Emergency,Left Without Being Seen,2024-05-15 00:05:39,2024-05-15 02:05:39,Emergency,Emergency Room,Emergency Medicine
+204974,4585,MGH00200605,Inpatient,Inpatient,Inpatient,Discharged,2021-11-06 10:38:20,2021-11-06 18:38:20,Elective,Physician Referral,Pulmonology
+204980,316,MGH00200606,Inpatient,Inpatient,Inpatient,Discharged,2020-11-13 09:22:13,2020-11-15 03:22:13,Emergency,Emergency Room,Internal Medicine
+204983,4915,MGH00200607,Inpatient,Inpatient,Inpatient,Discharged,2021-10-29 17:48:57,2021-10-31 09:48:57,Emergency,Emergency Room,Cardiology
+204987,4279,MGH00200608,Inpatient,Inpatient,Inpatient,Discharged,2023-03-16 17:35:48,2023-03-17 23:35:48,Emergency,Emergency Room,Cardiology
+204990,156,MGH00200609,Inpatient,Inpatient,Inpatient,Discharged,2021-11-21 13:49:52,2021-11-21 16:49:52,Elective,Transfer from SNF,Pulmonology
+205005,3500,MGH00200610,Inpatient,Inpatient,Inpatient,Active,2021-10-19 07:54:42,2021-10-19 15:54:42,Emergency,Emergency Room,Urology
+205013,4515,MGH00200611,Inpatient,Inpatient,Inpatient,Discharged,2020-02-27 00:50:33,2020-02-27 07:50:33,Emergency,Emergency Room,Internal Medicine
+205019,4587,MGH00200612,Outpatient,Outpatient,Outpatient,Discharged,2021-09-07 15:10:02,2021-09-10 18:10:02,Elective,Transfer from SNF,Cardiology
+205027,3194,MGH00200613,Inpatient,Inpatient,Inpatient,Discharged,2021-04-21 11:34:45,2021-04-24 02:34:45,Elective,Physician Referral,Urology
+205033,3809,MGH00200614,Emergency,Emergency,Emergency,Left Without Being Seen,2023-09-09 17:46:32,2023-09-09 19:46:32,Urgent,Emergency Room,Emergency Medicine
+205036,1513,MGH00200615,Emergency,Emergency,Emergency,Left Without Being Seen,2020-06-27 04:56:14,2020-06-27 06:56:14,Emergency,Emergency Room,Emergency Medicine
+205066,4475,MGH00200616,Outpatient,Outpatient,Outpatient,Discharged,2020-05-19 15:13:01,2020-05-20 06:13:01,Emergency,Emergency Room,Cardiology
+205080,2315,MGH00200617,Inpatient,Inpatient,Inpatient,Active,2021-10-23 04:05:50,2021-10-23 12:05:50,Urgent,Transfer from SNF,Cardiology
+205081,4312,MGH00200618,Inpatient,Inpatient,Inpatient,Discharged,2025-04-21 23:30:24,2025-04-26 07:30:24,Urgent,Transfer from SNF,Pulmonology
+205082,616,MGH00200619,Inpatient,Inpatient,Inpatient,Discharged,2023-01-11 15:44:27,2023-01-13 00:44:27,Elective,Physician Referral,Urology
+205095,1479,MGH00200620,Inpatient,Inpatient,Inpatient,Discharged,2025-03-25 14:27:21,2025-03-26 10:27:21,Emergency,Emergency Room,Cardiology
+205096,387,MGH00200621,Inpatient,Inpatient,Inpatient,Discharged,2024-04-15 12:04:15,2024-04-17 19:04:15,Elective,Transfer from SNF,Pulmonology
+205097,65,MGH00200622,Inpatient,Inpatient,Inpatient,Discharged,2024-09-01 10:37:17,2024-09-03 21:37:17,Emergency,Emergency Room,Cardiology
+205112,3149,MGH00200623,Inpatient,Inpatient,Inpatient,Discharged,2022-02-07 06:06:48,2022-02-07 21:06:48,Emergency,Emergency Room,Pulmonology
+205124,2298,MGH00200624,Inpatient,Inpatient,Inpatient,Active,2022-05-19 10:10:10,2022-05-19 18:10:10,Elective,Physician Referral,Neurology
+205126,2722,MGH00200625,Emergency,Emergency,Emergency,Discharged,2025-05-06 15:58:25,2025-05-06 16:58:25,Emergency,Emergency Room,Urology
+205131,4454,MGH00200626,Inpatient,Inpatient,Inpatient,Active,2023-04-07 17:34:24,2023-04-08 01:34:24,Elective,Physician Referral,Pulmonology
+205135,3849,MGH00200627,Emergency,Emergency,Emergency,Discharged,2023-05-28 04:24:26,2023-05-31 14:24:26,Emergency,Emergency Room,Neurology
+205145,4914,MGH00200628,Inpatient,Inpatient,Inpatient,Discharged,2024-10-20 01:04:21,2024-10-21 03:04:21,Elective,Transfer from SNF,Urology
+205164,1231,MGH00200629,Inpatient,Inpatient,Inpatient,Discharged,2023-08-14 22:42:37,2023-08-15 11:42:37,Emergency,Emergency Room,Urology
+205167,1922,MGH00200630,Inpatient,Inpatient,Inpatient,Discharged,2022-07-06 10:08:54,2022-07-08 09:08:54,Elective,Physician Referral,Cardiology
+205181,4525,MGH00200631,Inpatient,Inpatient,Inpatient,Discharged,2023-02-12 05:03:00,2023-02-14 10:03:00,Elective,Physician Referral,Internal Medicine
+205186,977,MGH00200632,Emergency,Emergency,Emergency,Left Without Being Seen,2022-11-22 09:12:22,2022-11-22 11:12:22,Urgent,Emergency Room,Emergency Medicine
+205198,163,MGH00200633,Inpatient,Inpatient,Inpatient,Discharged,2020-01-06 03:00:34,2020-01-08 01:00:34,Elective,Transfer from SNF,Urology
+205199,1714,MGH00200634,Inpatient,Inpatient,Inpatient,Discharged,2023-06-07 15:24:22,2023-06-07 16:24:22,Urgent,Emergency Room,Cardiology
+205203,4404,MGH00200635,Inpatient,Inpatient,Inpatient,Active,2022-08-12 11:16:34,2022-08-12 19:16:34,Urgent,Transfer from SNF,Urology
+205214,3455,MGH00200636,Inpatient,Inpatient,Inpatient,Discharged,2025-02-24 20:54:22,2025-02-25 15:54:22,Elective,Physician Referral,Pulmonology
+205217,1572,MGH00200637,Inpatient,Inpatient,Inpatient,Active,2024-06-07 05:52:45,2024-06-07 13:52:45,Emergency,Emergency Room,Urology
+205222,3286,MGH00200638,Inpatient,Inpatient,Inpatient,Discharged,2024-03-10 08:34:24,2024-03-12 06:34:24,Elective,Transfer from SNF,Urology
+205233,1572,MGH00200639,Inpatient,Inpatient,Inpatient,Discharged,2020-10-14 11:20:55,2020-10-16 22:20:55,Emergency,Emergency Room,Urology
+205237,2302,MGH00200640,Inpatient,Inpatient,Inpatient,Discharged,2022-07-13 21:11:33,2022-07-16 06:11:33,Elective,Transfer from SNF,Neurology
+205238,3334,MGH00200641,Inpatient,Inpatient,Inpatient,Active,2024-05-01 09:02:08,2024-05-01 17:02:08,Elective,Physician Referral,Urology
+205243,2183,MGH00200642,Inpatient,Inpatient,Inpatient,Active,2022-10-22 15:24:39,2022-10-22 23:24:39,Elective,Physician Referral,Pulmonology
+205251,4185,MGH00200643,Inpatient,Inpatient,Inpatient,Discharged,2023-10-24 13:39:34,2023-10-26 13:39:34,Urgent,Emergency Room,Cardiology
+205255,2424,MGH00200644,Inpatient,Inpatient,Inpatient,Discharged,2022-08-21 01:27:34,2022-08-21 07:27:34,Elective,Physician Referral,Urology
+205256,3893,MGH00200645,Inpatient,Inpatient,Inpatient,Discharged,2025-03-14 07:28:58,2025-03-16 13:28:58,Emergency,Emergency Room,Urology
+205262,1137,MGH00200646,Inpatient,Inpatient,Inpatient,Discharged,2020-05-15 19:28:57,2020-05-16 06:28:57,Emergency,Emergency Room,Pulmonology
+205282,1620,MGH00200647,Inpatient,Inpatient,Inpatient,Discharged,2024-07-26 16:46:07,2024-07-26 21:46:07,Elective,Physician Referral,Cardiology
+205324,4735,MGH00200648,Inpatient,Inpatient,Inpatient,Discharged,2022-01-11 16:35:28,2022-01-11 21:35:28,Elective,Physician Referral,Cardiology
+205353,3992,MGH00200649,Inpatient,Inpatient,Inpatient,Discharged,2024-06-15 16:13:29,2024-06-18 18:13:29,Elective,Transfer from SNF,Cardiology
+205357,4641,MGH00200650,Inpatient,Inpatient,Inpatient,Discharged,2024-12-06 11:39:07,2024-12-07 04:39:07,Emergency,Emergency Room,Internal Medicine
+205361,3879,MGH00200651,Inpatient,Inpatient,Inpatient,Discharged,2021-06-19 01:15:51,2021-06-19 17:15:51,Urgent,Emergency Room,Pulmonology
+205367,783,MGH00200652,Inpatient,Inpatient,Inpatient,Discharged,2022-10-26 04:17:57,2022-10-26 11:17:57,Urgent,Emergency Room,Pulmonology
+205374,2822,MGH00200653,Inpatient,Inpatient,Inpatient,Active,2024-11-11 21:55:55,2024-11-12 05:55:55,Emergency,Emergency Room,Internal Medicine
+205382,1305,MGH00200654,Inpatient,Inpatient,Inpatient,Discharged,2022-11-08 20:49:17,2022-11-09 17:49:17,Elective,Transfer from SNF,Cardiology
+205387,163,MGH00200655,Inpatient,Inpatient,Inpatient,Discharged,2023-07-30 03:22:21,2023-07-30 05:22:21,Emergency,Emergency Room,Cardiology
+205402,3032,MGH00200656,Inpatient,Inpatient,Inpatient,Discharged,2023-05-19 12:57:35,2023-05-20 16:57:35,Emergency,Emergency Room,Urology
+205406,3359,MGH00200657,Emergency,Emergency,Emergency,Left Without Being Seen,2025-01-12 16:13:04,2025-01-12 18:13:04,Emergency,Emergency Room,Emergency Medicine
+205407,3841,MGH00200658,Inpatient,Inpatient,Inpatient,Discharged,2024-04-16 12:33:59,2024-04-18 22:33:59,Elective,Physician Referral,Internal Medicine
+205422,4941,MGH00200659,Inpatient,Inpatient,Inpatient,Discharged,2020-02-05 13:06:27,2020-02-06 00:06:27,Emergency,Emergency Room,Cardiology
+205434,199,MGH00200660,Inpatient,Inpatient,Inpatient,Discharged,2020-06-27 04:46:57,2020-06-29 08:46:57,Emergency,Emergency Room,Cardiology
+205448,867,MGH00200661,Inpatient,Inpatient,Inpatient,Discharged,2021-10-07 04:10:07,2021-10-08 12:10:07,Elective,Transfer from SNF,Cardiology
+205463,3966,MGH00200662,Inpatient,Inpatient,Inpatient,Discharged,2024-12-23 18:21:43,2024-12-23 21:21:43,Elective,Physician Referral,Pulmonology
+205469,1915,MGH00200663,Inpatient,Inpatient,Inpatient,Discharged,2021-03-18 05:50:55,2021-03-23 07:50:55,Elective,Transfer from SNF,Pulmonology
+205475,4620,MGH00200664,Inpatient,Inpatient,Inpatient,Active,2025-03-08 08:25:03,2025-03-08 16:25:03,Elective,Physician Referral,Cardiology
+205476,2047,MGH00200665,Inpatient,Inpatient,Inpatient,Discharged,2024-09-16 18:32:53,2024-09-17 11:32:53,Emergency,Emergency Room,Internal Medicine
+205481,2460,MGH00200666,Emergency,Emergency,Emergency,Left Without Being Seen,2021-08-09 22:10:12,2021-08-10 00:10:12,Emergency,Emergency Room,Emergency Medicine
+205487,2478,MGH00200667,Emergency,Emergency,Emergency,Left Without Being Seen,2023-08-25 09:37:11,2023-08-25 11:37:11,Emergency,Emergency Room,Emergency Medicine
+205496,1445,MGH00200668,Inpatient,Inpatient,Inpatient,Active,2023-04-13 21:33:13,2023-04-14 05:33:13,Elective,Transfer from SNF,Cardiology
+205497,3768,MGH00200669,Inpatient,Inpatient,Inpatient,Discharged,2021-06-03 12:45:01,2021-06-06 02:45:01,Elective,Transfer from SNF,Cardiology
+205512,1715,MGH00200670,Inpatient,Inpatient,Inpatient,Discharged,2023-08-03 18:16:09,2023-08-04 08:16:09,Emergency,Emergency Room,Pulmonology
+205520,3091,MGH00200671,Inpatient,Inpatient,Inpatient,Active,2021-10-25 23:32:21,2021-10-26 07:32:21,Elective,Physician Referral,Urology
+205550,1951,MGH00200672,Inpatient,Inpatient,Inpatient,Discharged,2021-07-29 07:19:06,2021-07-30 18:19:06,Emergency,Emergency Room,Cardiology
+205552,1450,MGH00200673,Inpatient,Inpatient,Inpatient,Active,2024-01-25 02:48:38,2024-01-25 10:48:38,Elective,Physician Referral,Cardiology
+205553,65,MGH00200674,Inpatient,Inpatient,Inpatient,Discharged,2023-10-27 05:25:54,2023-10-29 05:25:54,Emergency,Emergency Room,Cardiology
+205565,172,MGH00200675,Inpatient,Inpatient,Inpatient,Active,2023-11-21 12:46:37,2023-11-21 20:46:37,Elective,Physician Referral,Internal Medicine
+205571,913,MGH00200676,Inpatient,Inpatient,Inpatient,Discharged,2023-04-05 20:18:10,2023-04-08 17:18:10,Urgent,Transfer from SNF,Pulmonology
+205575,3096,MGH00200677,Inpatient,Inpatient,Inpatient,Active,2024-11-21 18:58:15,2024-11-22 02:58:15,Elective,Transfer from SNF,Urology
+205577,2579,MGH00200678,Inpatient,Inpatient,Inpatient,Discharged,2024-06-25 08:23:32,2024-06-25 10:23:32,Emergency,Emergency Room,Urology
+205604,3051,MGH00200679,Outpatient,Outpatient,Outpatient,Discharged,2021-03-03 19:38:17,2021-03-10 17:38:17,Urgent,Transfer from SNF,Neurology
+205622,4692,MGH00200680,Inpatient,Inpatient,Inpatient,Discharged,2025-02-26 02:49:18,2025-02-27 03:49:18,Urgent,Transfer from SNF,Urology
+205629,1513,MGH00200681,Inpatient,Inpatient,Inpatient,Discharged,2023-04-18 12:31:27,2023-04-21 12:31:27,Emergency,Emergency Room,Cardiology
+205637,2770,MGH00200682,Emergency,Emergency,Emergency,Left Without Being Seen,2022-08-03 01:08:40,2022-08-03 03:08:40,Emergency,Emergency Room,Emergency Medicine
+205651,3909,MGH00200683,Inpatient,Inpatient,Inpatient,Discharged,2020-07-30 18:33:32,2020-08-02 01:33:32,Urgent,Transfer from SNF,Internal Medicine
+205656,2615,MGH00200684,Inpatient,Inpatient,Inpatient,Discharged,2025-07-04 17:06:10,2025-07-04 18:06:10,Elective,Physician Referral,Pulmonology
+205657,3620,MGH00200685,Emergency,Emergency,Emergency,Left Without Being Seen,2024-08-04 08:51:37,2024-08-04 10:51:37,Emergency,Emergency Room,Emergency Medicine
+205661,4689,MGH00200686,Inpatient,Inpatient,Inpatient,Active,2023-06-10 16:42:19,2023-06-11 00:42:19,Emergency,Emergency Room,Pulmonology
+205669,2304,MGH00200687,Inpatient,Inpatient,Inpatient,Active,2024-10-31 23:26:28,2024-11-01 07:26:28,Elective,Physician Referral,Pulmonology
+205688,2602,MGH00200688,Inpatient,Inpatient,Inpatient,Discharged,2024-03-06 11:10:29,2024-03-10 21:10:29,Emergency,Emergency Room,Cardiology
+205693,830,MGH00200689,Inpatient,Inpatient,Inpatient,Discharged,2021-04-13 03:35:24,2021-04-13 19:35:24,Elective,Physician Referral,Urology
+205697,4345,MGH00200690,Inpatient,Inpatient,Inpatient,Discharged,2024-04-16 13:34:40,2024-04-17 00:34:40,Elective,Transfer from SNF,Pulmonology
+205701,1671,MGH00200691,Inpatient,Inpatient,Inpatient,Discharged,2024-02-24 12:17:41,2024-02-24 16:17:41,Elective,Physician Referral,Internal Medicine
+205704,1369,MGH00200692,Inpatient,Inpatient,Inpatient,Discharged,2021-10-03 19:16:17,2021-10-06 17:16:17,Urgent,Transfer from SNF,Cardiology
+205718,4948,MGH00200693,Emergency,Emergency,Emergency,Left Without Being Seen,2022-09-11 16:14:27,2022-09-11 18:14:27,Urgent,Emergency Room,Emergency Medicine
+205737,3742,MGH00200694,Inpatient,Inpatient,Inpatient,Active,2022-01-15 07:42:22,2022-01-15 15:42:22,Urgent,Transfer from SNF,Urology
+205749,3956,MGH00200695,Inpatient,Inpatient,Inpatient,Discharged,2020-09-26 18:06:17,2020-10-02 19:06:17,Emergency,Emergency Room,Internal Medicine
+205750,2161,MGH00200696,Inpatient,Inpatient,Inpatient,Discharged,2024-03-29 16:29:07,2024-03-30 01:29:07,Emergency,Emergency Room,Neurology
+205754,625,MGH00200697,Outpatient,Outpatient,Outpatient,Discharged,2020-08-30 21:41:48,2020-08-31 19:41:48,Emergency,Emergency Room,Neurology
+205770,830,MGH00200698,Inpatient,Inpatient,Inpatient,Discharged,2022-10-24 02:16:11,2022-10-24 13:16:11,Elective,Physician Referral,Neurology
+205772,625,MGH00200699,Inpatient,Inpatient,Inpatient,Discharged,2024-10-04 12:17:06,2024-10-05 04:17:06,Emergency,Emergency Room,Pulmonology
+205774,785,MGH00200700,Inpatient,Inpatient,Inpatient,Active,2020-07-15 12:48:41,2020-07-15 20:48:41,Elective,Physician Referral,Urology
+205791,3896,MGH00200701,Emergency,Emergency,Emergency,Left Without Being Seen,2022-07-12 02:37:14,2022-07-12 04:37:14,Emergency,Emergency Room,Emergency Medicine
+205792,4803,MGH00200702,Inpatient,Inpatient,Inpatient,Discharged,2023-01-26 00:05:01,2023-01-28 22:05:01,Emergency,Emergency Room,Neurology
+205807,3677,MGH00200703,Inpatient,Inpatient,Inpatient,Active,2020-09-23 07:21:22,2020-09-23 15:21:22,Elective,Physician Referral,Neurology
+205814,4160,MGH00200704,Inpatient,Inpatient,Inpatient,Discharged,2022-02-09 16:16:36,2022-02-13 02:16:36,Emergency,Emergency Room,Pulmonology
+205815,2726,MGH00200705,Inpatient,Inpatient,Inpatient,Discharged,2022-08-09 19:12:24,2022-08-10 12:12:24,Urgent,Emergency Room,Internal Medicine
+205837,2438,MGH00200706,Inpatient,Inpatient,Inpatient,Discharged,2020-11-24 11:50:35,2020-11-27 01:50:35,Urgent,Transfer from SNF,Neurology
+205850,4009,MGH00200707,Emergency,Emergency,Emergency,Discharged,2024-09-27 18:45:58,2024-09-28 21:45:58,Elective,Physician Referral,Pulmonology
+205869,3908,MGH00200708,Inpatient,Inpatient,Inpatient,Discharged,2021-12-29 07:20:34,2021-12-29 15:20:34,Emergency,Emergency Room,Pulmonology
+205880,854,MGH00200709,Inpatient,Inpatient,Inpatient,Discharged,2022-04-06 18:59:15,2022-04-09 07:59:15,Emergency,Emergency Room,Pulmonology
+205881,4380,MGH00200710,Inpatient,Inpatient,Inpatient,Discharged,2022-02-27 14:40:24,2022-03-01 11:40:24,Elective,Physician Referral,Cardiology
+205891,1647,MGH00200711,Emergency,Emergency,Emergency,Left Without Being Seen,2022-09-25 23:54:15,2022-09-26 01:54:15,Emergency,Emergency Room,Emergency Medicine
+205892,3893,MGH00200712,Emergency,Emergency,Emergency,Left Without Being Seen,2023-08-14 15:39:38,2023-08-14 17:39:38,Urgent,Emergency Room,Neurology
+205899,357,MGH00200713,Inpatient,Inpatient,Inpatient,Discharged,2022-01-09 06:43:39,2022-01-10 23:43:39,Urgent,Transfer from SNF,Neurology
+205902,1642,MGH00200714,Emergency,Emergency,Emergency,Left Without Being Seen,2020-12-23 13:55:31,2020-12-23 15:55:31,Emergency,Emergency Room,Emergency Medicine
+205904,3670,MGH00200715,Emergency,Emergency,Emergency,Left Without Being Seen,2022-04-05 08:32:04,2022-04-05 10:32:04,Emergency,Emergency Room,Emergency Medicine
+205937,3357,MGH00200716,Inpatient,Inpatient,Inpatient,Discharged,2021-04-25 12:02:02,2021-04-28 11:02:02,Elective,Transfer from SNF,Pulmonology
+205939,4895,MGH00200717,Inpatient,Inpatient,Inpatient,Discharged,2020-07-14 09:22:42,2020-07-15 02:22:42,Emergency,Emergency Room,Pulmonology
+205955,1620,MGH00200718,Emergency,Emergency,Emergency,Left Without Being Seen,2022-06-04 19:32:35,2022-06-04 21:32:35,Emergency,Emergency Room,Emergency Medicine
+205966,3455,MGH00200719,Inpatient,Inpatient,Inpatient,Discharged,2020-09-22 13:20:48,2020-09-24 07:20:48,Elective,Physician Referral,Neurology
+205981,357,MGH00200720,Emergency,Emergency,Emergency,Discharged,2021-02-10 23:21:15,2021-02-11 01:21:15,Elective,Physician Referral,Cardiology
+205983,322,MGH00200721,Emergency,Emergency,Emergency,Discharged,2023-12-21 14:02:57,2023-12-21 16:02:57,Urgent,Emergency Room,Cardiology
+205988,369,MGH00200722,Inpatient,Inpatient,Inpatient,Active,2020-07-29 23:43:59,2020-07-30 07:43:59,Elective,Transfer from SNF,Pulmonology
+206009,2009,MGH00200723,Inpatient,Inpatient,Inpatient,Discharged,2025-03-15 23:00:00,2025-03-16 04:00:00,Urgent,Transfer from SNF,Neurology
+206011,1894,MGH00200724,Inpatient,Inpatient,Inpatient,Active,2023-04-04 00:55:20,2023-04-04 08:55:20,Elective,Transfer from SNF,Urology
+206015,3259,MGH00200725,Inpatient,Inpatient,Inpatient,Discharged,2020-02-18 09:51:39,2020-02-18 15:51:39,Elective,Physician Referral,Neurology
+206028,3621,MGH00200726,Inpatient,Inpatient,Inpatient,Discharged,2021-11-17 13:30:57,2021-11-20 06:30:57,Elective,Physician Referral,Neurology
+206038,373,MGH00200727,Inpatient,Inpatient,Inpatient,Active,2022-08-13 03:25:42,2022-08-13 11:25:42,Emergency,Emergency Room,Pulmonology
+206039,15,MGH00200728,Inpatient,Inpatient,Inpatient,Active,2024-08-03 04:47:17,2024-08-03 12:47:17,Urgent,Transfer from SNF,Pulmonology
+206042,4176,MGH00200729,Inpatient,Inpatient,Inpatient,Active,2024-10-08 12:54:02,2024-10-08 20:54:02,Elective,Physician Referral,Pulmonology
+206043,1983,MGH00200730,Inpatient,Inpatient,Inpatient,Active,2024-03-15 08:10:08,2024-03-15 16:10:08,Emergency,Emergency Room,Cardiology
+206066,3567,MGH00200731,Inpatient,Inpatient,Inpatient,Discharged,2021-09-26 22:42:35,2021-10-03 01:42:35,Urgent,Transfer from SNF,Urology
+206106,2183,MGH00200732,Inpatient,Inpatient,Inpatient,Discharged,2020-07-10 14:43:26,2020-07-16 06:43:26,Elective,Transfer from SNF,Pulmonology
+206107,1367,MGH00200733,Inpatient,Inpatient,Inpatient,Discharged,2022-02-14 10:26:30,2022-02-14 17:26:30,Emergency,Emergency Room,Internal Medicine
+206112,4941,MGH00200734,Emergency,Emergency,Emergency,Discharged,2025-07-02 09:02:45,2025-07-02 15:02:45,Elective,Physician Referral,Neurology
+206114,426,MGH00200735,Inpatient,Inpatient,Inpatient,Discharged,2023-09-30 05:57:26,2023-09-30 08:57:26,Emergency,Emergency Room,Pulmonology
+206115,1966,MGH00200736,Inpatient,Inpatient,Inpatient,Discharged,2024-05-17 05:37:58,2024-05-21 02:37:58,Emergency,Emergency Room,Pulmonology
+206137,581,MGH00200737,Inpatient,Inpatient,Inpatient,Active,2023-05-20 03:29:33,2023-05-20 11:29:33,Urgent,Transfer from SNF,Cardiology
+206157,429,MGH00200738,Inpatient,Inpatient,Inpatient,Active,2024-12-14 05:36:19,2024-12-14 13:36:19,Elective,Physician Referral,Internal Medicine
+206180,986,MGH00200739,Inpatient,Inpatient,Inpatient,Active,2025-06-22 03:48:26,2025-06-22 11:48:26,Elective,Transfer from SNF,Neurology
+206183,2746,MGH00200740,Inpatient,Inpatient,Inpatient,Discharged,2024-03-06 00:22:14,2024-03-06 13:22:14,Elective,Physician Referral,Urology
+206184,1252,MGH00200741,Inpatient,Inpatient,Inpatient,Discharged,2022-01-07 15:27:02,2022-01-08 02:27:02,Elective,Physician Referral,Cardiology
+206185,337,MGH00200742,Inpatient,Inpatient,Inpatient,Active,2025-04-29 15:47:49,2025-04-29 23:47:49,Elective,Physician Referral,Internal Medicine
+206186,4475,MGH00200743,Inpatient,Inpatient,Inpatient,Discharged,2020-02-02 08:34:16,2020-02-02 10:34:16,Urgent,Emergency Room,Urology
+206189,4548,MGH00200744,Inpatient,Inpatient,Inpatient,Discharged,2025-01-09 04:08:24,2025-01-09 18:08:24,Elective,Transfer from SNF,Internal Medicine
+206193,266,MGH00200745,Emergency,Emergency,Emergency,Left Without Being Seen,2020-11-06 14:27:52,2020-11-06 16:27:52,Emergency,Emergency Room,Emergency Medicine
+206194,270,MGH00200746,Emergency,Emergency,Emergency,Left Without Being Seen,2020-08-19 18:27:34,2020-08-19 20:27:34,Urgent,Emergency Room,Emergency Medicine
+206206,2584,MGH00200747,Inpatient,Inpatient,Inpatient,Discharged,2022-03-22 08:44:22,2022-03-24 01:44:22,Elective,Physician Referral,Urology
+206210,1938,MGH00200748,Inpatient,Inpatient,Inpatient,Discharged,2021-11-28 06:51:07,2021-11-28 11:51:07,Elective,Physician Referral,Urology
+206213,3756,MGH00200749,Inpatient,Inpatient,Inpatient,Discharged,2024-10-22 14:57:53,2024-10-23 13:57:53,Emergency,Emergency Room,Internal Medicine
+206216,2563,MGH00200750,Inpatient,Inpatient,Inpatient,Discharged,2024-01-05 02:28:33,2024-01-05 09:28:33,Urgent,Emergency Room,Pulmonology
+206224,1220,MGH00200751,Inpatient,Inpatient,Inpatient,Discharged,2024-10-28 13:58:13,2024-11-02 21:58:13,Elective,Transfer from SNF,Pulmonology
+206235,3939,MGH00200752,Emergency,Emergency,Emergency,Left Without Being Seen,2024-11-16 05:15:57,2024-11-16 07:15:57,Emergency,Emergency Room,Emergency Medicine
+206247,4380,MGH00200753,Inpatient,Inpatient,Inpatient,Discharged,2021-02-04 00:20:36,2021-02-05 05:20:36,Elective,Transfer from SNF,Internal Medicine
+206260,3630,MGH00200754,Inpatient,Inpatient,Inpatient,Discharged,2024-01-27 22:38:53,2024-01-30 00:38:53,Elective,Physician Referral,Urology
+206267,1797,MGH00200755,Inpatient,Inpatient,Inpatient,Discharged,2025-01-28 05:54:47,2025-01-28 20:54:47,Urgent,Emergency Room,Cardiology
+206268,4368,MGH00200756,Inpatient,Inpatient,Inpatient,Active,2023-03-27 14:14:17,2023-03-27 22:14:17,Elective,Physician Referral,Urology
+206274,1696,MGH00200757,Emergency,Emergency,Emergency,Active,2025-02-27 16:26:40,2025-02-28 00:26:40,Elective,Physician Referral,Urology
+206278,2722,MGH00200758,Inpatient,Inpatient,Inpatient,Active,2022-09-28 11:11:35,2022-09-28 19:11:35,Elective,Transfer from SNF,Neurology
+206319,556,MGH00200759,Inpatient,Inpatient,Inpatient,Discharged,2021-12-29 05:47:50,2021-12-29 12:47:50,Elective,Physician Referral,Urology
+206321,4187,MGH00200760,Inpatient,Inpatient,Inpatient,Discharged,2024-09-09 17:10:52,2024-09-13 05:10:52,Emergency,Emergency Room,Pulmonology
+206332,1048,MGH00200761,Inpatient,Inpatient,Inpatient,Discharged,2025-02-21 06:52:23,2025-02-21 08:52:23,Emergency,Emergency Room,Cardiology
+206342,1797,MGH00200762,Inpatient,Inpatient,Inpatient,Discharged,2020-06-03 01:24:20,2020-06-03 03:24:20,Urgent,Emergency Room,Internal Medicine
+206353,3416,MGH00200763,Inpatient,Inpatient,Inpatient,Discharged,2022-09-17 20:57:05,2022-09-18 02:57:05,Elective,Physician Referral,Cardiology
+206365,3890,MGH00200764,Inpatient,Inpatient,Inpatient,Discharged,2022-12-30 01:25:11,2022-12-30 16:25:11,Elective,Transfer from SNF,Neurology
+206372,244,MGH00200765,Inpatient,Inpatient,Inpatient,Discharged,2020-11-27 15:25:33,2020-11-29 20:25:33,Emergency,Emergency Room,Pulmonology
+206384,405,MGH00200766,Inpatient,Inpatient,Inpatient,Discharged,2022-02-27 22:46:39,2022-02-28 03:46:39,Elective,Physician Referral,Internal Medicine
+206388,1253,MGH00200767,Inpatient,Inpatient,Inpatient,Discharged,2021-09-18 05:06:34,2021-09-18 14:06:34,Emergency,Emergency Room,Cardiology
+206390,2989,MGH00200768,Inpatient,Inpatient,Inpatient,Discharged,2021-03-28 03:40:02,2021-04-04 02:40:02,Emergency,Emergency Room,Internal Medicine
+206397,4176,MGH00200769,Inpatient,Inpatient,Inpatient,Active,2024-05-19 10:08:43,2024-05-19 18:08:43,Elective,Physician Referral,Pulmonology
+206398,785,MGH00200770,Inpatient,Inpatient,Inpatient,Discharged,2022-06-02 23:47:55,2022-06-03 03:47:55,Elective,Physician Referral,Internal Medicine
+206407,265,MGH00200771,Inpatient,Inpatient,Inpatient,Active,2020-02-21 02:06:21,2020-02-21 10:06:21,Elective,Transfer from SNF,Internal Medicine
+206415,2835,MGH00200772,Inpatient,Inpatient,Inpatient,Discharged,2023-03-14 14:21:55,2023-03-16 01:21:55,Elective,Physician Referral,Pulmonology
+206418,3744,MGH00200773,Emergency,Emergency,Emergency,Left Without Being Seen,2025-02-09 05:30:43,2025-02-09 07:30:43,Emergency,Emergency Room,Emergency Medicine
+206422,611,MGH00200774,Emergency,Emergency,Emergency,Left Without Being Seen,2025-01-25 01:37:35,2025-01-25 03:37:35,Urgent,Emergency Room,Emergency Medicine
+206426,4611,MGH00200775,Inpatient,Inpatient,Inpatient,Discharged,2021-11-25 12:57:43,2021-11-25 17:57:43,Emergency,Emergency Room,Cardiology
+206434,1017,MGH00200776,Emergency,Emergency,Emergency,Discharged,2024-05-25 12:11:46,2024-05-25 17:11:46,Elective,Physician Referral,Pulmonology
+206438,4496,MGH00200777,Inpatient,Inpatient,Inpatient,Discharged,2022-05-02 15:35:53,2022-05-03 07:35:53,Emergency,Emergency Room,Internal Medicine
+206441,1231,MGH00200778,Inpatient,Inpatient,Inpatient,Active,2023-08-07 20:10:04,2023-08-08 04:10:04,Elective,Transfer from SNF,Urology
+206448,1888,MGH00200779,Inpatient,Inpatient,Inpatient,Active,2022-08-17 02:15:54,2022-08-17 10:15:54,Elective,Transfer from SNF,Pulmonology
+206453,3390,MGH00200780,Inpatient,Inpatient,Inpatient,Active,2024-03-04 15:11:39,2024-03-04 23:11:39,Elective,Transfer from SNF,Urology
+206464,1919,MGH00200781,Inpatient,Inpatient,Inpatient,Active,2024-07-13 19:10:49,2024-07-14 03:10:49,Elective,Physician Referral,Neurology
+206471,3849,MGH00200782,Inpatient,Inpatient,Inpatient,Discharged,2024-10-30 01:14:34,2024-11-05 05:14:34,Urgent,Transfer from SNF,Internal Medicine
+206473,4656,MGH00200783,Emergency,Emergency,Emergency,Left Without Being Seen,2022-06-11 03:00:31,2022-06-11 05:00:31,Urgent,Emergency Room,Emergency Medicine
+206475,3708,MGH00200784,Inpatient,Inpatient,Inpatient,Discharged,2024-10-15 16:17:52,2024-10-15 23:17:52,Elective,Transfer from SNF,Cardiology
+206493,4258,MGH00200785,Inpatient,Inpatient,Inpatient,Active,2021-01-07 15:06:59,2021-01-07 23:06:59,Urgent,Transfer from SNF,Neurology
+206501,4827,MGH00200786,Inpatient,Inpatient,Inpatient,Discharged,2021-05-02 03:27:00,2021-05-07 09:27:00,Emergency,Emergency Room,Urology
+206509,2424,MGH00200787,Inpatient,Inpatient,Inpatient,Active,2024-04-25 01:34:43,2024-04-25 09:34:43,Elective,Physician Referral,Neurology
+206521,2281,MGH00200788,Inpatient,Inpatient,Inpatient,Discharged,2021-01-31 14:42:50,2021-01-31 22:42:50,Elective,Transfer from SNF,Internal Medicine
+206537,4744,MGH00200789,Inpatient,Inpatient,Inpatient,Discharged,2024-06-22 05:13:25,2024-06-24 08:13:25,Emergency,Emergency Room,Cardiology
+206538,3909,MGH00200790,Inpatient,Inpatient,Inpatient,Discharged,2020-07-25 05:41:29,2020-07-27 08:41:29,Urgent,Transfer from SNF,Cardiology
+206544,4496,MGH00200791,Emergency,Emergency,Emergency,Discharged,2024-07-07 01:45:41,2024-07-07 11:45:41,Emergency,Emergency Room,Cardiology
+206573,3881,MGH00200792,Inpatient,Inpatient,Inpatient,Active,2021-05-04 23:45:53,2021-05-05 07:45:53,Elective,Physician Referral,Pulmonology
+206590,3609,MGH00200793,Inpatient,Inpatient,Inpatient,Discharged,2023-10-07 15:22:46,2023-10-13 14:22:46,Elective,Transfer from SNF,Cardiology
+206616,1369,MGH00200794,Emergency,Emergency,Emergency,Left Without Being Seen,2025-01-04 00:59:18,2025-01-04 02:59:18,Emergency,Emergency Room,Emergency Medicine
+206622,2219,MGH00200795,Inpatient,Inpatient,Inpatient,Discharged,2020-05-31 01:13:08,2020-06-01 13:13:08,Elective,Physician Referral,Urology
+206624,1118,MGH00200796,Inpatient,Inpatient,Inpatient,Discharged,2022-03-12 05:41:51,2022-03-14 20:41:51,Emergency,Emergency Room,Urology
+206626,4578,MGH00200797,Inpatient,Inpatient,Inpatient,Discharged,2023-07-25 23:26:44,2023-07-26 02:26:44,Elective,Physician Referral,Cardiology
+206635,3092,MGH00200798,Inpatient,Inpatient,Inpatient,Active,2022-08-28 01:07:14,2022-08-28 09:07:14,Urgent,Transfer from SNF,Pulmonology
+206638,1391,MGH00200799,Inpatient,Inpatient,Inpatient,Active,2024-04-29 13:41:11,2024-04-29 21:41:11,Emergency,Emergency Room,Pulmonology
+206644,318,MGH00200800,Inpatient,Inpatient,Inpatient,Discharged,2021-05-13 01:17:53,2021-05-14 15:17:53,Emergency,Emergency Room,Urology
+206646,1405,MGH00200801,Inpatient,Inpatient,Inpatient,Discharged,2022-04-26 14:23:10,2022-04-28 00:23:10,Elective,Physician Referral,Pulmonology
+206669,1168,MGH00200802,Inpatient,Inpatient,Inpatient,Discharged,2020-02-19 00:53:56,2020-02-25 15:53:56,Elective,Transfer from SNF,Cardiology
+206676,1711,MGH00200803,Inpatient,Inpatient,Inpatient,Discharged,2020-02-10 08:22:32,2020-02-13 08:22:32,Elective,Physician Referral,Cardiology
+206698,172,MGH00200804,Inpatient,Inpatient,Inpatient,Discharged,2025-03-21 19:00:02,2025-03-22 01:00:02,Urgent,Emergency Room,Neurology
+206701,3473,MGH00200805,Emergency,Emergency,Emergency,Left Without Being Seen,2022-04-01 16:42:53,2022-04-01 18:42:53,Urgent,Emergency Room,Emergency Medicine
+206712,2563,MGH00200806,Inpatient,Inpatient,Inpatient,Discharged,2024-09-21 17:52:20,2024-09-24 02:52:20,Elective,Physician Referral,Pulmonology
+206713,201,MGH00200807,Inpatient,Inpatient,Inpatient,Active,2023-03-21 11:42:21,2023-03-21 19:42:21,Elective,Transfer from SNF,Pulmonology
+206734,3272,MGH00200808,Inpatient,Inpatient,Inpatient,Discharged,2022-08-13 16:23:39,2022-08-14 04:23:39,Emergency,Emergency Room,Internal Medicine
+206761,4430,MGH00200809,Inpatient,Inpatient,Inpatient,Discharged,2022-12-21 14:58:28,2022-12-24 08:58:28,Emergency,Emergency Room,Cardiology
+206762,65,MGH00200810,Emergency,Emergency,Emergency,Discharged,2024-03-10 13:27:04,2024-03-10 15:27:04,Elective,Physician Referral,Cardiology
+206772,2011,MGH00200811,Inpatient,Inpatient,Inpatient,Discharged,2020-05-11 00:27:36,2020-05-11 11:27:36,Elective,Physician Referral,Urology
+206775,2023,MGH00200812,Inpatient,Inpatient,Inpatient,Discharged,2020-01-07 11:21:15,2020-01-10 01:21:15,Elective,Transfer from SNF,Urology
+206777,913,MGH00200813,Emergency,Emergency,Emergency,Discharged,2022-09-11 11:04:19,2022-09-11 13:04:19,Elective,Physician Referral,Neurology
+206826,2722,MGH00200814,Inpatient,Inpatient,Inpatient,Discharged,2020-05-18 08:47:11,2020-05-23 01:47:11,Emergency,Emergency Room,Neurology
+206830,3896,MGH00200815,Emergency,Emergency,Emergency,Discharged,2022-10-15 15:53:17,2022-10-16 04:53:17,Elective,Physician Referral,Pulmonology
+206831,3912,MGH00200816,Inpatient,Inpatient,Inpatient,Discharged,2022-07-15 06:52:31,2022-07-16 06:52:31,Elective,Physician Referral,Neurology
+206834,2498,MGH00200817,Inpatient,Inpatient,Inpatient,Discharged,2020-01-17 01:57:17,2020-01-17 23:57:17,Elective,Physician Referral,Neurology
+206853,2017,MGH00200818,Inpatient,Inpatient,Inpatient,Discharged,2020-08-24 19:50:56,2020-08-28 03:50:56,Emergency,Emergency Room,Urology
+206855,341,MGH00200819,Emergency,Emergency,Emergency,Left Without Being Seen,2023-07-14 09:57:11,2023-07-14 11:57:11,Urgent,Emergency Room,Emergency Medicine
+206860,3161,MGH00200820,Emergency,Emergency,Emergency,Discharged,2021-12-08 16:45:20,2021-12-08 22:45:20,Elective,Physician Referral,Internal Medicine
+206861,3944,MGH00200821,Inpatient,Inpatient,Inpatient,Active,2021-04-25 02:27:51,2021-04-25 10:27:51,Emergency,Emergency Room,Neurology
+206868,1445,MGH00200822,Emergency,Emergency,Emergency,Left Without Being Seen,2024-01-23 14:58:01,2024-01-23 16:58:01,Emergency,Emergency Room,Emergency Medicine
+206871,1698,MGH00200823,Emergency,Emergency,Emergency,Left Without Being Seen,2023-10-26 15:39:07,2023-10-26 17:39:07,Emergency,Emergency Room,Emergency Medicine
+206897,2298,MGH00200824,Emergency,Emergency,Emergency,Discharged,2021-11-26 05:18:07,2021-11-26 06:18:07,Elective,Physician Referral,Neurology
+206901,3658,MGH00200825,Emergency,Emergency,Emergency,Left Without Being Seen,2022-01-03 16:36:06,2022-01-03 18:36:06,Emergency,Emergency Room,Emergency Medicine
+206912,556,MGH00200826,Emergency,Emergency,Emergency,Left Without Being Seen,2021-03-02 13:06:12,2021-03-02 15:06:12,Emergency,Emergency Room,Emergency Medicine
+206914,2247,MGH00200827,Inpatient,Inpatient,Inpatient,Discharged,2021-04-19 05:13:15,2021-04-19 16:13:15,Urgent,Emergency Room,Urology
+206921,606,MGH00200828,Inpatient,Inpatient,Inpatient,Discharged,2025-05-10 00:11:00,2025-05-12 05:11:00,Urgent,Emergency Room,Neurology
+206940,1730,MGH00200829,Emergency,Emergency,Emergency,Left Without Being Seen,2024-10-13 06:26:39,2024-10-13 08:26:39,Emergency,Emergency Room,Emergency Medicine
+206945,1706,MGH00200830,Inpatient,Inpatient,Inpatient,Discharged,2022-10-26 19:58:02,2022-10-29 18:58:02,Emergency,Emergency Room,Internal Medicine
+206946,4048,MGH00200831,Emergency,Emergency,Emergency,Left Without Being Seen,2022-08-19 10:54:28,2022-08-19 12:54:28,Emergency,Emergency Room,Emergency Medicine
+206965,2885,MGH00200832,Inpatient,Inpatient,Inpatient,Discharged,2023-08-08 12:53:45,2023-08-09 17:53:45,Urgent,Transfer from SNF,Pulmonology
+206973,890,MGH00200833,Inpatient,Inpatient,Inpatient,Discharged,2022-03-09 06:22:03,2022-03-09 13:22:03,Elective,Physician Referral,Cardiology
+207011,539,MGH00200834,Inpatient,Inpatient,Inpatient,Active,2023-12-28 13:51:21,2023-12-28 21:51:21,Elective,Transfer from SNF,Urology
+207026,581,MGH00200835,Inpatient,Inpatient,Inpatient,Active,2025-04-22 21:50:27,2025-04-23 05:50:27,Elective,Transfer from SNF,Pulmonology
+207029,3149,MGH00200836,Emergency,Emergency,Emergency,Discharged,2024-10-01 15:40:16,2024-10-07 11:40:16,Urgent,Transfer from SNF,Internal Medicine
+207030,4083,MGH00200837,Inpatient,Inpatient,Inpatient,Discharged,2021-04-07 06:34:18,2021-04-12 11:34:18,Elective,Transfer from SNF,Cardiology
+207040,4915,MGH00200838,Inpatient,Inpatient,Inpatient,Discharged,2024-09-29 02:02:24,2024-09-30 13:02:24,Elective,Physician Referral,Pulmonology
+207046,4086,MGH00200839,Inpatient,Inpatient,Inpatient,Discharged,2021-02-20 06:34:50,2021-02-20 15:34:50,Urgent,Emergency Room,Internal Medicine
+207067,574,MGH00200840,Inpatient,Inpatient,Inpatient,Active,2025-02-02 08:46:03,2025-02-02 16:46:03,Elective,Physician Referral,Urology
+207069,2219,MGH00200841,Inpatient,Inpatient,Inpatient,Active,2025-03-01 13:32:51,2025-03-01 21:32:51,Elective,Transfer from SNF,Internal Medicine
+207077,4034,MGH00200842,Emergency,Emergency,Emergency,Active,2020-11-01 14:02:03,2020-11-01 22:02:03,Emergency,Emergency Room,Neurology
+207078,653,MGH00200843,Emergency,Emergency,Emergency,Left Without Being Seen,2020-11-28 10:18:36,2020-11-28 12:18:36,Urgent,Emergency Room,Emergency Medicine
+207083,4896,MGH00200844,Inpatient,Inpatient,Inpatient,Discharged,2024-10-04 08:31:24,2024-10-04 13:31:24,Emergency,Emergency Room,Pulmonology
+207103,4442,MGH00200845,Inpatient,Inpatient,Inpatient,Discharged,2021-10-31 22:40:13,2021-11-01 15:40:13,Emergency,Emergency Room,Urology
+207104,4585,MGH00200846,Inpatient,Inpatient,Inpatient,Discharged,2022-08-16 20:28:00,2022-08-17 03:28:00,Emergency,Emergency Room,Cardiology
+207109,431,MGH00200847,Emergency,Emergency,Emergency,Active,2025-06-10 06:12:11,2025-06-10 14:12:11,Elective,Transfer from SNF,Internal Medicine
+207120,1983,MGH00200848,Outpatient,Outpatient,Outpatient,Discharged,2024-05-30 12:56:33,2024-05-31 16:56:33,Elective,Physician Referral,Internal Medicine
+207139,3359,MGH00200849,Inpatient,Inpatient,Inpatient,Discharged,2020-05-31 16:11:35,2020-06-02 07:11:35,Urgent,Emergency Room,Neurology
+207151,2017,MGH00200850,Inpatient,Inpatient,Inpatient,Discharged,2020-10-01 08:37:12,2020-10-01 13:37:12,Emergency,Emergency Room,Neurology
+207154,3912,MGH00200851,Inpatient,Inpatient,Inpatient,Discharged,2022-08-24 23:00:46,2022-08-25 05:00:46,Elective,Physician Referral,Urology
+207165,1514,MGH00200852,Inpatient,Inpatient,Inpatient,Discharged,2021-12-27 09:32:06,2022-01-03 02:32:06,Elective,Transfer from SNF,Urology
+207172,2682,MGH00200853,Inpatient,Inpatient,Inpatient,Discharged,2025-03-08 21:08:50,2025-03-11 03:08:50,Elective,Physician Referral,Urology
+207194,960,MGH00200854,Inpatient,Inpatient,Inpatient,Discharged,2020-06-05 15:30:54,2020-06-06 01:30:54,Emergency,Emergency Room,Urology
+207200,2260,MGH00200855,Inpatient,Inpatient,Inpatient,Discharged,2024-02-04 10:12:12,2024-02-06 03:12:12,Emergency,Emergency Room,Neurology
+207210,1206,MGH00200856,Inpatient,Inpatient,Inpatient,Discharged,2023-02-13 16:45:29,2023-02-15 05:45:29,Urgent,Emergency Room,Urology
+207240,1596,MGH00200857,Emergency,Emergency,Emergency,Active,2022-08-25 16:41:09,2022-08-26 00:41:09,Elective,Transfer from SNF,Internal Medicine
+207244,1344,MGH00200858,Inpatient,Inpatient,Inpatient,Discharged,2020-03-16 23:05:28,2020-03-22 20:05:28,Emergency,Emergency Room,Neurology
+207248,1035,MGH00200859,Inpatient,Inpatient,Inpatient,Discharged,2020-08-12 11:31:55,2020-08-12 13:31:55,Elective,Physician Referral,Pulmonology
+207256,2637,MGH00200860,Inpatient,Inpatient,Inpatient,Discharged,2021-09-24 17:19:01,2021-09-29 10:19:01,Emergency,Emergency Room,Internal Medicine
+207284,4417,MGH00200861,Inpatient,Inpatient,Inpatient,Active,2022-10-18 16:03:37,2022-10-19 00:03:37,Emergency,Emergency Room,Urology
+207287,373,MGH00200862,Inpatient,Inpatient,Inpatient,Discharged,2024-08-26 21:24:42,2024-08-27 10:24:42,Urgent,Transfer from SNF,Cardiology
+207290,314,MGH00200863,Inpatient,Inpatient,Inpatient,Discharged,2021-10-21 23:47:09,2021-10-24 17:47:09,Elective,Transfer from SNF,Internal Medicine
+207291,4850,MGH00200864,Emergency,Emergency,Emergency,Left Without Being Seen,2024-07-21 13:40:56,2024-07-21 15:40:56,Urgent,Emergency Room,Emergency Medicine
+207299,2428,MGH00200865,Emergency,Emergency,Emergency,Left Without Being Seen,2022-01-08 12:38:43,2022-01-08 14:38:43,Urgent,Emergency Room,Emergency Medicine
+207303,1822,MGH00200866,Inpatient,Inpatient,Inpatient,Discharged,2022-03-06 04:52:07,2022-03-09 23:52:07,Emergency,Emergency Room,Internal Medicine
+207306,4302,MGH00200867,Inpatient,Inpatient,Inpatient,Discharged,2022-08-12 21:05:41,2022-08-14 00:05:41,Elective,Physician Referral,Neurology
+207321,4187,MGH00200868,Inpatient,Inpatient,Inpatient,Discharged,2022-10-04 05:56:39,2022-10-05 08:56:39,Elective,Transfer from SNF,Cardiology
+207330,15,MGH00200869,Inpatient,Inpatient,Inpatient,Discharged,2020-10-12 23:44:38,2020-10-13 03:44:38,Emergency,Emergency Room,Pulmonology
+207331,1966,MGH00200870,Inpatient,Inpatient,Inpatient,Discharged,2023-11-13 15:30:49,2023-11-14 23:30:49,Emergency,Emergency Room,Internal Medicine
+207332,4023,MGH00200871,Inpatient,Inpatient,Inpatient,Discharged,2025-05-26 01:57:53,2025-05-27 08:57:53,Elective,Transfer from SNF,Urology
+207355,3334,MGH00200872,Inpatient,Inpatient,Inpatient,Discharged,2021-01-02 10:25:06,2021-01-03 15:25:06,Urgent,Emergency Room,Urology
+207356,3248,MGH00200873,Inpatient,Inpatient,Inpatient,Active,2022-10-30 17:01:00,2022-10-31 01:01:00,Urgent,Transfer from SNF,Neurology
+207369,2819,MGH00200874,Inpatient,Inpatient,Inpatient,Discharged,2024-12-12 04:46:29,2024-12-12 07:46:29,Urgent,Emergency Room,Internal Medicine
+207371,3032,MGH00200875,Inpatient,Inpatient,Inpatient,Discharged,2020-02-23 05:55:18,2020-02-23 19:55:18,Emergency,Emergency Room,Cardiology
+207376,4893,MGH00200876,Inpatient,Inpatient,Inpatient,Active,2020-03-24 07:24:55,2020-03-24 15:24:55,Elective,Physician Referral,Internal Medicine
+207391,3504,MGH00200877,Inpatient,Inpatient,Inpatient,Active,2023-01-17 02:01:11,2023-01-17 10:01:11,Elective,Transfer from SNF,Internal Medicine
+207396,2050,MGH00200878,Inpatient,Inpatient,Inpatient,Discharged,2024-05-11 07:30:02,2024-05-11 14:30:02,Elective,Physician Referral,Neurology
+207399,266,MGH00200879,Inpatient,Inpatient,Inpatient,Discharged,2023-04-09 17:20:08,2023-04-10 00:20:08,Urgent,Emergency Room,Internal Medicine
+207400,4112,MGH00200880,Inpatient,Inpatient,Inpatient,Discharged,2025-01-11 07:06:31,2025-01-13 21:06:31,Elective,Transfer from SNF,Cardiology
+207411,4160,MGH00200881,Inpatient,Inpatient,Inpatient,Discharged,2024-02-24 09:16:51,2024-02-26 19:16:51,Emergency,Emergency Room,Neurology
+207412,2131,MGH00200882,Inpatient,Inpatient,Inpatient,Discharged,2021-11-06 08:09:37,2021-11-06 13:09:37,Elective,Physician Referral,Internal Medicine
+207428,2012,MGH00200883,Outpatient,Outpatient,Outpatient,Discharged,2022-02-28 23:58:46,2022-03-01 06:58:46,Emergency,Emergency Room,Urology
+207431,572,MGH00200884,Inpatient,Inpatient,Inpatient,Active,2020-09-01 08:00:25,2020-09-01 16:00:25,Emergency,Emergency Room,Internal Medicine
+207441,4417,MGH00200885,Inpatient,Inpatient,Inpatient,Discharged,2023-09-24 19:25:16,2023-09-25 02:25:16,Urgent,Emergency Room,Neurology
+207448,3517,MGH00200886,Inpatient,Inpatient,Inpatient,Discharged,2021-03-16 14:45:35,2021-03-18 07:45:35,Emergency,Emergency Room,Internal Medicine
+207456,4621,MGH00200887,Inpatient,Inpatient,Inpatient,Discharged,2024-06-06 13:36:53,2024-06-06 14:36:53,Emergency,Emergency Room,Urology
+207462,2131,MGH00200888,Inpatient,Inpatient,Inpatient,Active,2024-02-09 09:56:11,2024-02-09 17:56:11,Elective,Transfer from SNF,Urology
+207477,3809,MGH00200889,Inpatient,Inpatient,Inpatient,Discharged,2024-11-18 07:51:59,2024-11-18 20:51:59,Urgent,Emergency Room,Pulmonology
+207478,3841,MGH00200890,Inpatient,Inpatient,Inpatient,Discharged,2021-11-14 07:26:13,2021-11-16 15:26:13,Elective,Physician Referral,Pulmonology
+207499,1061,MGH00200891,Inpatient,Inpatient,Inpatient,Discharged,2023-09-25 13:33:42,2023-09-27 10:33:42,Emergency,Emergency Room,Cardiology
+207501,3878,MGH00200892,Inpatient,Inpatient,Inpatient,Active,2025-04-05 18:48:30,2025-04-06 02:48:30,Emergency,Emergency Room,Pulmonology
+207508,1016,MGH00200893,Inpatient,Inpatient,Inpatient,Discharged,2023-10-26 18:20:38,2023-10-27 11:20:38,Urgent,Emergency Room,Neurology
+207509,2225,MGH00200894,Inpatient,Inpatient,Inpatient,Discharged,2020-09-26 10:45:57,2020-09-26 11:45:57,Emergency,Emergency Room,Neurology
+207510,426,MGH00200895,Inpatient,Inpatient,Inpatient,Discharged,2020-07-17 00:34:49,2020-07-17 21:34:49,Elective,Physician Referral,Urology
+207512,4048,MGH00200896,Inpatient,Inpatient,Inpatient,Active,2021-01-01 00:47:53,2021-01-01 08:47:53,Elective,Physician Referral,Neurology
+207528,3359,MGH00200897,Inpatient,Inpatient,Inpatient,Discharged,2020-01-10 04:37:44,2020-01-10 10:37:44,Elective,Transfer from SNF,Urology
+207529,4906,MGH00200898,Inpatient,Inpatient,Inpatient,Active,2021-08-25 00:02:45,2021-08-25 08:02:45,Elective,Physician Referral,Urology
+207535,2770,MGH00200899,Inpatient,Inpatient,Inpatient,Active,2021-04-15 08:04:38,2021-04-15 16:04:38,Elective,Transfer from SNF,Internal Medicine
+207536,2005,MGH00200900,Inpatient,Inpatient,Inpatient,Discharged,2024-11-30 18:51:18,2024-12-03 18:51:18,Elective,Physician Referral,Urology
+207546,2457,MGH00200901,Emergency,Emergency,Emergency,Left Without Being Seen,2024-07-02 15:46:56,2024-07-02 17:46:56,Emergency,Emergency Room,Emergency Medicine
+207549,4689,MGH00200902,Inpatient,Inpatient,Inpatient,Active,2024-12-13 11:01:34,2024-12-13 19:01:34,Elective,Transfer from SNF,Internal Medicine
+207553,4901,MGH00200903,Inpatient,Inpatient,Inpatient,Active,2023-12-30 11:54:38,2023-12-30 19:54:38,Elective,Physician Referral,Internal Medicine
+207557,3500,MGH00200904,Inpatient,Inpatient,Inpatient,Discharged,2024-05-11 20:18:32,2024-05-11 22:18:32,Elective,Physician Referral,Neurology
+207569,3834,MGH00200905,Inpatient,Inpatient,Inpatient,Active,2020-04-12 04:48:59,2020-04-12 12:48:59,Elective,Physician Referral,Cardiology
+207573,4112,MGH00200906,Inpatient,Inpatient,Inpatient,Discharged,2022-08-20 00:47:19,2022-08-21 15:47:19,Emergency,Emergency Room,Pulmonology
+207574,2822,MGH00200907,Inpatient,Inpatient,Inpatient,Discharged,2024-05-15 19:26:06,2024-05-22 09:26:06,Elective,Transfer from SNF,Internal Medicine
+207596,4953,MGH00200908,Inpatient,Inpatient,Inpatient,Discharged,2020-04-28 16:47:22,2020-05-02 15:47:22,Elective,Transfer from SNF,Urology
+207597,3644,MGH00200909,Inpatient,Inpatient,Inpatient,Discharged,2021-11-10 01:06:49,2021-11-10 16:06:49,Elective,Transfer from SNF,Neurology
+207627,4192,MGH00200910,Inpatient,Inpatient,Inpatient,Discharged,2021-08-31 08:30:05,2021-09-03 02:30:05,Emergency,Emergency Room,Cardiology
+207632,4264,MGH00200911,Inpatient,Inpatient,Inpatient,Discharged,2021-12-18 02:59:40,2021-12-18 08:59:40,Elective,Physician Referral,Internal Medicine
+207637,2738,MGH00200912,Inpatient,Inpatient,Inpatient,Active,2024-09-17 03:59:16,2024-09-17 11:59:16,Elective,Transfer from SNF,Cardiology
+207638,3908,MGH00200913,Inpatient,Inpatient,Inpatient,Discharged,2022-05-31 04:49:23,2022-06-01 09:49:23,Elective,Physician Referral,Neurology
+207643,4071,MGH00200914,Inpatient,Inpatient,Inpatient,Discharged,2023-07-02 05:35:39,2023-07-06 14:35:39,Elective,Transfer from SNF,Internal Medicine
+207653,1539,MGH00200915,Inpatient,Inpatient,Inpatient,Discharged,2021-01-05 11:33:10,2021-01-05 17:33:10,Emergency,Emergency Room,Internal Medicine
+207666,405,MGH00200916,Inpatient,Inpatient,Inpatient,Discharged,2024-12-26 08:04:19,2024-12-30 14:04:19,Elective,Transfer from SNF,Neurology
+207667,201,MGH00200917,Emergency,Emergency,Emergency,Left Without Being Seen,2021-11-17 20:33:53,2021-11-17 22:33:53,Emergency,Emergency Room,Emergency Medicine
+207687,4106,MGH00200918,Outpatient,Outpatient,Outpatient,Active,2022-08-05 04:22:29,2022-08-05 12:22:29,Elective,Transfer from SNF,Pulmonology
+207688,2084,MGH00200919,Inpatient,Inpatient,Inpatient,Discharged,2023-08-03 12:02:19,2023-08-03 17:02:19,Urgent,Emergency Room,Internal Medicine
+207696,4735,MGH00200920,Inpatient,Inpatient,Inpatient,Discharged,2024-10-15 01:57:42,2024-10-20 00:57:42,Emergency,Emergency Room,Neurology
+207712,1696,MGH00200921,Emergency,Emergency,Emergency,Left Without Being Seen,2023-10-18 11:01:45,2023-10-18 13:01:45,Emergency,Emergency Room,Emergency Medicine
+207715,4891,MGH00200922,Inpatient,Inpatient,Inpatient,Discharged,2024-03-25 21:48:57,2024-03-26 22:48:57,Elective,Physician Referral,Cardiology
+207716,3650,MGH00200923,Inpatient,Inpatient,Inpatient,Discharged,2020-07-02 10:35:53,2020-07-03 13:35:53,Emergency,Emergency Room,Pulmonology
+207725,2298,MGH00200924,Emergency,Emergency,Emergency,Left Without Being Seen,2025-03-04 12:46:30,2025-03-04 14:46:30,Urgent,Emergency Room,Emergency Medicine
+207728,2090,MGH00200925,Inpatient,Inpatient,Inpatient,Active,2025-07-04 14:00:45,2025-07-04 22:00:45,Emergency,Emergency Room,Pulmonology
+207736,3528,MGH00200926,Inpatient,Inpatient,Inpatient,Discharged,2022-05-12 11:01:32,2022-05-12 22:01:32,Urgent,Emergency Room,Urology
+207739,4279,MGH00200927,Inpatient,Inpatient,Inpatient,Discharged,2021-03-15 10:54:37,2021-03-16 14:54:37,Elective,Physician Referral,Urology
+207741,3588,MGH00200928,Emergency,Emergency,Emergency,Left Without Being Seen,2020-08-05 03:05:45,2020-08-05 05:05:45,Emergency,Emergency Room,Emergency Medicine
+207742,2304,MGH00200929,Inpatient,Inpatient,Inpatient,Discharged,2025-05-15 14:37:49,2025-05-15 19:37:49,Elective,Physician Referral,Cardiology
+207744,1075,MGH00200930,Inpatient,Inpatient,Inpatient,Discharged,2023-06-18 07:22:01,2023-06-18 18:22:01,Urgent,Transfer from SNF,Pulmonology
+207747,4311,MGH00200931,Inpatient,Inpatient,Inpatient,Discharged,2022-09-29 00:11:26,2022-09-29 06:11:26,Elective,Physician Referral,Cardiology
+207749,4311,MGH00200932,Inpatient,Inpatient,Inpatient,Discharged,2024-10-02 13:40:31,2024-10-03 20:40:31,Elective,Physician Referral,Cardiology
+207752,611,MGH00200933,Emergency,Emergency,Emergency,Left Without Being Seen,2023-12-06 15:54:53,2023-12-06 17:54:53,Emergency,Emergency Room,Emergency Medicine
+207765,4895,MGH00200934,Inpatient,Inpatient,Inpatient,Discharged,2022-10-21 09:19:28,2022-10-21 16:19:28,Emergency,Emergency Room,Cardiology
+207768,3658,MGH00200935,Emergency,Emergency,Emergency,Left Without Being Seen,2023-10-18 21:53:32,2023-10-18 23:53:32,Emergency,Emergency Room,Emergency Medicine
+207769,4832,MGH00200936,Inpatient,Inpatient,Inpatient,Discharged,2020-12-08 09:03:42,2020-12-09 10:03:42,Urgent,Transfer from SNF,Cardiology
+207771,2835,MGH00200937,Inpatient,Inpatient,Inpatient,Active,2022-03-17 06:28:40,2022-03-17 14:28:40,Elective,Physician Referral,Urology
+207775,3416,MGH00200938,Inpatient,Inpatient,Inpatient,Discharged,2020-09-17 05:11:35,2020-09-19 21:11:35,Elective,Transfer from SNF,Pulmonology
+207782,2698,MGH00200939,Inpatient,Inpatient,Inpatient,Active,2024-05-05 10:07:46,2024-05-05 18:07:46,Elective,Transfer from SNF,Urology
+207785,2615,MGH00200940,Emergency,Emergency,Emergency,Discharged,2023-02-07 16:35:45,2023-02-08 00:35:45,Elective,Physician Referral,Neurology
+207787,4366,MGH00200941,Inpatient,Inpatient,Inpatient,Active,2023-05-26 01:13:59,2023-05-26 09:13:59,Elective,Physician Referral,Neurology
+207791,728,MGH00200942,Inpatient,Inpatient,Inpatient,Discharged,2020-06-13 22:21:03,2020-06-15 10:21:03,Emergency,Emergency Room,Urology
+207794,1671,MGH00200943,Inpatient,Inpatient,Inpatient,Active,2020-09-06 13:31:05,2020-09-06 21:31:05,Elective,Transfer from SNF,Pulmonology
+207810,1715,MGH00200944,Inpatient,Inpatient,Inpatient,Discharged,2020-11-02 22:17:00,2020-11-05 19:17:00,Emergency,Emergency Room,Urology
+207814,3803,MGH00200945,Inpatient,Inpatient,Inpatient,Active,2020-07-27 00:08:30,2020-07-27 08:08:30,Emergency,Emergency Room,Internal Medicine
+207835,2059,MGH00200946,Inpatient,Inpatient,Inpatient,Discharged,2020-06-23 05:23:55,2020-06-24 08:23:55,Urgent,Transfer from SNF,Pulmonology
+207836,4496,MGH00200947,Inpatient,Inpatient,Inpatient,Discharged,2024-01-12 07:13:38,2024-01-15 01:13:38,Emergency,Emergency Room,Neurology
+207843,1797,MGH00200948,Emergency,Emergency,Emergency,Discharged,2022-07-24 04:19:11,2022-07-30 16:19:11,Urgent,Transfer from SNF,Cardiology
+207856,3908,MGH00200949,Inpatient,Inpatient,Inpatient,Discharged,2025-06-17 03:19:19,2025-06-18 04:19:19,Elective,Physician Referral,Neurology
+207859,2642,MGH00200950,Inpatient,Inpatient,Inpatient,Discharged,2023-07-14 03:49:04,2023-07-16 22:49:04,Emergency,Emergency Room,Internal Medicine
+207860,2460,MGH00200951,Inpatient,Inpatient,Inpatient,Discharged,2025-01-12 15:04:03,2025-01-13 11:04:03,Elective,Physician Referral,Cardiology
+207869,4684,MGH00200952,Inpatient,Inpatient,Inpatient,Discharged,2020-10-17 21:54:57,2020-10-18 06:54:57,Emergency,Emergency Room,Pulmonology
+207879,198,MGH00200953,Inpatient,Inpatient,Inpatient,Active,2021-03-31 01:56:31,2021-03-31 09:56:31,Elective,Physician Referral,Internal Medicine
+207882,3186,MGH00200954,Outpatient,Outpatient,Outpatient,Active,2021-11-23 18:40:40,2021-11-24 02:40:40,Urgent,Transfer from SNF,Neurology
+207889,3344,MGH00200955,Inpatient,Inpatient,Inpatient,Discharged,2021-11-05 17:47:39,2021-11-06 14:47:39,Emergency,Emergency Room,Neurology
+207906,2477,MGH00200956,Emergency,Emergency,Emergency,Discharged,2023-03-11 01:51:40,2023-03-13 23:51:40,Emergency,Emergency Room,Cardiology
+207908,893,MGH00200957,Inpatient,Inpatient,Inpatient,Active,2024-07-25 03:25:31,2024-07-25 11:25:31,Elective,Physician Referral,Cardiology
+207918,774,MGH00200958,Outpatient,Outpatient,Outpatient,Discharged,2024-11-25 20:02:59,2024-11-26 00:02:59,Elective,Physician Referral,Pulmonology
+207919,3878,MGH00200959,Emergency,Emergency,Emergency,Left Without Being Seen,2023-05-10 18:10:41,2023-05-10 20:10:41,Emergency,Emergency Room,Emergency Medicine
+207929,1760,MGH00200960,Inpatient,Inpatient,Inpatient,Discharged,2022-09-22 18:27:28,2022-09-25 03:27:28,Urgent,Emergency Room,Urology
+207937,2021,MGH00200961,Inpatient,Inpatient,Inpatient,Discharged,2020-04-10 12:54:53,2020-04-10 18:54:53,Elective,Physician Referral,Neurology
+207946,4404,MGH00200962,Inpatient,Inpatient,Inpatient,Discharged,2022-10-20 21:40:20,2022-10-23 16:40:20,Elective,Transfer from SNF,Urology
+207978,2897,MGH00200963,Inpatient,Inpatient,Inpatient,Discharged,2021-08-13 03:12:08,2021-08-14 05:12:08,Urgent,Emergency Room,Cardiology
+207982,4011,MGH00200964,Inpatient,Inpatient,Inpatient,Discharged,2023-08-13 06:58:29,2023-08-13 11:58:29,Elective,Physician Referral,Urology
+207984,3682,MGH00200965,Inpatient,Inpatient,Inpatient,Discharged,2022-03-07 09:14:00,2022-03-09 09:14:00,Elective,Physician Referral,Cardiology
+207990,2219,MGH00200966,Inpatient,Inpatient,Inpatient,Discharged,2024-07-26 10:53:13,2024-07-29 09:53:13,Elective,Physician Referral,Internal Medicine
+207991,1858,MGH00200967,Emergency,Emergency,Emergency,Discharged,2024-08-22 07:27:53,2024-08-23 09:27:53,Urgent,Transfer from SNF,Cardiology
+208036,1938,MGH00200968,Inpatient,Inpatient,Inpatient,Active,2022-11-30 00:17:57,2022-11-30 08:17:57,Urgent,Transfer from SNF,Internal Medicine
+208053,16,MGH00200969,Inpatient,Inpatient,Inpatient,Discharged,2022-05-08 10:14:45,2022-05-10 18:14:45,Emergency,Emergency Room,Pulmonology
+208062,3650,MGH00200970,Inpatient,Inpatient,Inpatient,Discharged,2023-04-22 21:42:23,2023-04-25 13:42:23,Elective,Physician Referral,Urology
+208066,4380,MGH00200971,Inpatient,Inpatient,Inpatient,Discharged,2020-10-18 18:56:31,2020-10-20 15:56:31,Elective,Physician Referral,Pulmonology
+208075,2286,MGH00200972,Inpatient,Inpatient,Inpatient,Discharged,2025-02-15 11:53:48,2025-02-15 12:53:48,Emergency,Emergency Room,Cardiology
+208076,318,MGH00200973,Inpatient,Inpatient,Inpatient,Discharged,2021-04-10 13:48:15,2021-04-10 16:48:15,Elective,Physician Referral,Urology
+208093,1035,MGH00200974,Inpatient,Inpatient,Inpatient,Discharged,2023-07-21 01:52:38,2023-07-23 05:52:38,Elective,Physician Referral,Urology
+208117,4881,MGH00200975,Emergency,Emergency,Emergency,Active,2024-10-04 10:29:00,2024-10-04 18:29:00,Elective,Transfer from SNF,Pulmonology
+208130,1289,MGH00200976,Emergency,Emergency,Emergency,Left Without Being Seen,2024-02-15 10:46:48,2024-02-15 12:46:48,Urgent,Emergency Room,Emergency Medicine
+208138,3655,MGH00200977,Emergency,Emergency,Emergency,Discharged,2021-02-02 03:30:25,2021-02-03 05:30:25,Emergency,Emergency Room,Pulmonology
+208141,3084,MGH00200978,Inpatient,Inpatient,Inpatient,Active,2020-03-25 11:22:23,2020-03-25 19:22:23,Elective,Physician Referral,Internal Medicine
+208157,3709,MGH00200979,Emergency,Emergency,Emergency,Left Without Being Seen,2020-03-08 10:50:38,2020-03-08 12:50:38,Urgent,Emergency Room,Urology
+208177,3956,MGH00200980,Inpatient,Inpatient,Inpatient,Discharged,2022-06-22 21:54:00,2022-06-23 04:54:00,Emergency,Emergency Room,Urology
+208183,1391,MGH00200981,Inpatient,Inpatient,Inpatient,Discharged,2023-11-22 18:08:41,2023-11-24 02:08:41,Emergency,Emergency Room,Neurology
+208186,3028,MGH00200982,Emergency,Emergency,Emergency,Left Without Being Seen,2023-12-28 08:07:59,2023-12-28 10:07:59,Emergency,Emergency Room,Emergency Medicine
+208194,2304,MGH00200983,Emergency,Emergency,Emergency,Left Without Being Seen,2020-10-04 07:01:08,2020-10-04 09:01:08,Emergency,Emergency Room,Emergency Medicine
+208196,4160,MGH00200984,Inpatient,Inpatient,Inpatient,Active,2023-12-22 16:28:04,2023-12-23 00:28:04,Elective,Physician Referral,Pulmonology
+208205,1430,MGH00200985,Inpatient,Inpatient,Inpatient,Discharged,2021-03-06 13:36:33,2021-03-06 15:36:33,Elective,Physician Referral,Pulmonology
+208214,172,MGH00200986,Emergency,Emergency,Emergency,Discharged,2021-01-03 02:03:55,2021-01-05 16:03:55,Emergency,Emergency Room,Urology
+208217,1596,MGH00200987,Emergency,Emergency,Emergency,Discharged,2021-08-01 07:08:45,2021-08-01 23:08:45,Emergency,Emergency Room,Urology
+208237,4896,MGH00200988,Inpatient,Inpatient,Inpatient,Discharged,2020-04-05 07:25:18,2020-04-07 18:25:18,Emergency,Emergency Room,Neurology
+208240,1305,MGH00200989,Inpatient,Inpatient,Inpatient,Discharged,2020-06-16 05:06:08,2020-06-17 06:06:08,Urgent,Emergency Room,Cardiology
+208241,2722,MGH00200990,Emergency,Emergency,Emergency,Left Without Being Seen,2025-06-18 18:48:00,2025-06-18 20:48:00,Emergency,Emergency Room,Emergency Medicine
+208253,2671,MGH00200991,Inpatient,Inpatient,Inpatient,Active,2021-05-22 18:34:00,2021-05-23 02:34:00,Urgent,Transfer from SNF,Internal Medicine
+208256,4738,MGH00200992,Inpatient,Inpatient,Inpatient,Discharged,2023-12-06 09:37:13,2023-12-11 16:37:13,Urgent,Transfer from SNF,Cardiology
+208260,4689,MGH00200993,Outpatient,Outpatient,Outpatient,Discharged,2021-08-29 18:31:42,2021-08-30 02:31:42,Urgent,Transfer from SNF,Cardiology
+208263,572,MGH00200994,Emergency,Emergency,Emergency,Active,2022-05-19 13:57:17,2022-05-19 21:57:17,Elective,Physician Referral,Neurology
+208271,1888,MGH00200995,Inpatient,Inpatient,Inpatient,Discharged,2024-02-27 17:17:47,2024-03-03 10:17:47,Elective,Transfer from SNF,Neurology
+208277,4086,MGH00200996,Inpatient,Inpatient,Inpatient,Discharged,2024-04-10 13:12:37,2024-04-11 09:12:37,Elective,Physician Referral,Urology
+208283,2642,MGH00200997,Inpatient,Inpatient,Inpatient,Discharged,2021-06-06 21:53:31,2021-06-10 10:53:31,Urgent,Transfer from SNF,Neurology
+208287,4578,MGH00200998,Inpatient,Inpatient,Inpatient,Discharged,2022-07-13 14:36:50,2022-07-16 22:36:50,Urgent,Transfer from SNF,Internal Medicine
+208288,575,MGH00200999,Emergency,Emergency,Emergency,Left Without Being Seen,2022-08-28 03:33:48,2022-08-28 05:33:48,Emergency,Emergency Room,Urology
+208290,2886,MGH00201000,Inpatient,Inpatient,Inpatient,Discharged,2024-07-27 21:45:53,2024-08-02 05:45:53,Elective,Transfer from SNF,Cardiology
+208292,3567,MGH00201001,Emergency,Emergency,Emergency,Discharged,2020-11-08 17:57:54,2020-11-11 09:57:54,Elective,Physician Referral,Internal Medicine
+208310,3621,MGH00201002,Emergency,Emergency,Emergency,Left Without Being Seen,2024-06-11 06:34:44,2024-06-11 08:34:44,Emergency,Emergency Room,Emergency Medicine
+208367,3351,MGH00201003,Inpatient,Inpatient,Inpatient,Discharged,2024-10-01 22:46:28,2024-10-03 04:46:28,Emergency,Emergency Room,Cardiology
+208381,3384,MGH00201004,Emergency,Emergency,Emergency,Left Without Being Seen,2023-03-09 21:54:46,2023-03-09 23:54:46,Emergency,Emergency Room,Emergency Medicine
+208389,3359,MGH00201005,Inpatient,Inpatient,Inpatient,Discharged,2022-08-26 03:02:45,2022-08-27 21:02:45,Elective,Transfer from SNF,Internal Medicine
+208397,3896,MGH00201006,Inpatient,Inpatient,Inpatient,Discharged,2024-03-12 02:19:31,2024-03-16 23:19:31,Elective,Transfer from SNF,Neurology
+208399,1825,MGH00201007,Inpatient,Inpatient,Inpatient,Discharged,2022-11-10 00:51:29,2022-11-10 12:51:29,Urgent,Emergency Room,Cardiology
+208403,2123,MGH00201008,Inpatient,Inpatient,Inpatient,Discharged,2021-03-05 06:39:50,2021-03-05 17:39:50,Emergency,Emergency Room,Neurology
+208408,1797,MGH00201009,Inpatient,Inpatient,Inpatient,Discharged,2024-05-10 19:13:16,2024-05-10 20:13:16,Emergency,Emergency Room,Urology
+208409,396,MGH00201010,Inpatient,Inpatient,Inpatient,Active,2023-07-30 12:56:06,2023-07-30 20:56:06,Urgent,Transfer from SNF,Pulmonology
+208421,23,MGH00201011,Inpatient,Inpatient,Inpatient,Discharged,2025-06-03 05:25:14,2025-06-03 10:25:14,Elective,Physician Referral,Urology
+208427,2819,MGH00201012,Emergency,Emergency,Emergency,Left Without Being Seen,2022-01-09 09:18:45,2022-01-09 11:18:45,Emergency,Emergency Room,Emergency Medicine
+208428,783,MGH00201013,Inpatient,Inpatient,Inpatient,Active,2021-07-11 19:19:46,2021-07-12 03:19:46,Elective,Physician Referral,Neurology
+208440,2404,MGH00201014,Emergency,Emergency,Emergency,Left Without Being Seen,2023-01-25 13:56:19,2023-01-25 15:56:19,Emergency,Emergency Room,Emergency Medicine
+208454,4264,MGH00201015,Inpatient,Inpatient,Inpatient,Discharged,2024-12-18 13:10:43,2024-12-21 10:10:43,Elective,Transfer from SNF,Urology
+208455,3912,MGH00201016,Inpatient,Inpatient,Inpatient,Discharged,2023-02-25 08:34:19,2023-02-26 22:34:19,Elective,Transfer from SNF,Internal Medicine
+208458,4896,MGH00201017,Inpatient,Inpatient,Inpatient,Discharged,2023-03-16 18:45:14,2023-03-16 20:45:14,Elective,Physician Referral,Pulmonology
+208463,3992,MGH00201018,Inpatient,Inpatient,Inpatient,Discharged,2024-07-06 19:28:46,2024-07-10 11:28:46,Urgent,Transfer from SNF,Internal Medicine
+208466,934,MGH00201019,Inpatient,Inpatient,Inpatient,Discharged,2023-04-06 15:31:13,2023-04-07 08:31:13,Emergency,Emergency Room,Pulmonology
+208474,4301,MGH00201020,Emergency,Emergency,Emergency,Left Without Being Seen,2022-11-15 14:18:35,2022-11-15 16:18:35,Emergency,Emergency Room,Internal Medicine
+208479,384,MGH00201021,Inpatient,Inpatient,Inpatient,Active,2022-09-29 01:09:50,2022-09-29 09:09:50,Elective,Transfer from SNF,Internal Medicine
+208488,3609,MGH00201022,Inpatient,Inpatient,Inpatient,Active,2022-02-07 10:56:19,2022-02-07 18:56:19,Elective,Physician Referral,Cardiology
+208495,3734,MGH00201023,Emergency,Emergency,Emergency,Left Without Being Seen,2024-02-11 20:05:48,2024-02-11 22:05:48,Emergency,Emergency Room,Emergency Medicine
+208498,1479,MGH00201024,Inpatient,Inpatient,Inpatient,Discharged,2020-07-27 16:27:16,2020-07-27 21:27:16,Elective,Physician Referral,Urology
+208503,2986,MGH00201025,Inpatient,Inpatient,Inpatient,Discharged,2021-01-27 14:06:28,2021-01-27 15:06:28,Elective,Transfer from SNF,Neurology
+208533,1093,MGH00201026,Inpatient,Inpatient,Inpatient,Discharged,2022-06-19 18:42:31,2022-06-25 01:42:31,Emergency,Emergency Room,Pulmonology
+208534,2563,MGH00201027,Emergency,Emergency,Emergency,Left Without Being Seen,2021-11-19 11:55:19,2021-11-19 13:55:19,Emergency,Emergency Room,Emergency Medicine
+208541,2051,MGH00201028,Emergency,Emergency,Emergency,Left Without Being Seen,2020-07-26 08:25:02,2020-07-26 10:25:02,Urgent,Emergency Room,Emergency Medicine
+208542,3682,MGH00201029,Inpatient,Inpatient,Inpatient,Discharged,2023-08-17 00:19:54,2023-08-18 19:19:54,Elective,Physician Referral,Cardiology
+208559,2315,MGH00201030,Emergency,Emergency,Emergency,Left Without Being Seen,2024-12-23 22:56:53,2024-12-24 00:56:53,Emergency,Emergency Room,Emergency Medicine
+208561,4620,MGH00201031,Inpatient,Inpatient,Inpatient,Discharged,2025-03-26 05:00:58,2025-03-26 10:00:58,Elective,Physician Referral,Urology
+208574,774,MGH00201032,Inpatient,Inpatient,Inpatient,Active,2020-10-15 17:03:02,2020-10-16 01:03:02,Elective,Physician Referral,Pulmonology
+208577,2286,MGH00201033,Inpatient,Inpatient,Inpatient,Active,2025-02-25 04:01:09,2025-02-25 12:01:09,Elective,Physician Referral,Cardiology
+208579,2826,MGH00201034,Emergency,Emergency,Emergency,Discharged,2025-01-18 02:28:37,2025-01-23 05:28:37,Elective,Transfer from SNF,Internal Medicine
+208585,3526,MGH00201035,Emergency,Emergency,Emergency,Discharged,2024-08-09 08:22:42,2024-08-10 20:22:42,Emergency,Emergency Room,Pulmonology
+208587,1137,MGH00201036,Inpatient,Inpatient,Inpatient,Active,2022-08-29 14:43:20,2022-08-29 22:43:20,Elective,Physician Referral,Cardiology
+208601,3412,MGH00201037,Inpatient,Inpatient,Inpatient,Active,2020-03-02 23:48:14,2020-03-03 07:48:14,Elective,Transfer from SNF,Cardiology
+208636,941,MGH00201038,Inpatient,Inpatient,Inpatient,Discharged,2025-06-15 13:52:21,2025-06-15 16:52:21,Elective,Physician Referral,Pulmonology
+208639,2146,MGH00201039,Emergency,Emergency,Emergency,Left Without Being Seen,2020-10-08 01:06:01,2020-10-08 03:06:01,Emergency,Emergency Room,Urology
+208667,977,MGH00201040,Inpatient,Inpatient,Inpatient,Active,2021-02-12 05:12:00,2021-02-12 13:12:00,Elective,Physician Referral,Urology
+208669,2130,MGH00201041,Emergency,Emergency,Emergency,Left Without Being Seen,2024-12-27 04:46:55,2024-12-27 06:46:55,Emergency,Emergency Room,Emergency Medicine
+208686,574,MGH00201042,Inpatient,Inpatient,Inpatient,Discharged,2021-06-20 10:07:39,2021-06-22 14:07:39,Urgent,Transfer from SNF,Pulmonology
+208688,4176,MGH00201043,Inpatient,Inpatient,Inpatient,Discharged,2024-10-12 04:20:39,2024-10-12 08:20:39,Emergency,Emergency Room,Internal Medicine
+208693,1520,MGH00201044,Inpatient,Inpatient,Inpatient,Discharged,2020-10-23 02:21:52,2020-10-24 18:21:52,Elective,Physician Referral,Internal Medicine
+208715,4798,MGH00201045,Inpatient,Inpatient,Inpatient,Discharged,2023-06-11 07:00:38,2023-06-11 10:00:38,Emergency,Emergency Room,Cardiology
+208720,1717,MGH00201046,Inpatient,Inpatient,Inpatient,Active,2022-02-14 21:30:38,2022-02-15 05:30:38,Elective,Physician Referral,Neurology
+208724,143,MGH00201047,Emergency,Emergency,Emergency,Left Without Being Seen,2020-04-19 22:19:00,2020-04-20 00:19:00,Emergency,Emergency Room,Emergency Medicine
+208733,2163,MGH00201048,Emergency,Emergency,Emergency,Discharged,2023-03-11 07:39:14,2023-03-11 09:39:14,Elective,Physician Referral,Urology
+208745,1764,MGH00201049,Emergency,Emergency,Emergency,Active,2023-02-11 15:54:10,2023-02-11 23:54:10,Elective,Physician Referral,Internal Medicine
+208761,143,MGH00201050,Inpatient,Inpatient,Inpatient,Discharged,2022-01-13 06:08:01,2022-01-14 12:08:01,Urgent,Transfer from SNF,Pulmonology
+208769,1166,MGH00201051,Inpatient,Inpatient,Inpatient,Discharged,2020-12-04 23:07:18,2020-12-10 12:07:18,Elective,Transfer from SNF,Cardiology
+208770,3528,MGH00201052,Inpatient,Inpatient,Inpatient,Discharged,2024-03-29 06:57:37,2024-04-04 20:57:37,Elective,Transfer from SNF,Urology
+208775,4881,MGH00201053,Emergency,Emergency,Emergency,Discharged,2023-12-23 15:09:14,2023-12-24 00:09:14,Emergency,Emergency Room,Cardiology
+208784,67,MGH00201054,Inpatient,Inpatient,Inpatient,Discharged,2020-05-23 22:38:48,2020-05-26 23:38:48,Elective,Transfer from SNF,Urology
+208785,951,MGH00201055,Inpatient,Inpatient,Inpatient,Active,2021-07-22 12:33:04,2021-07-22 20:33:04,Urgent,Transfer from SNF,Urology
+208806,2359,MGH00201056,Inpatient,Inpatient,Inpatient,Discharged,2021-07-26 15:40:47,2021-07-27 08:40:47,Emergency,Emergency Room,Urology
+208809,2478,MGH00201057,Inpatient,Inpatient,Inpatient,Discharged,2021-02-05 08:48:34,2021-02-08 18:48:34,Emergency,Emergency Room,Cardiology
+208829,351,MGH00201058,Inpatient,Inpatient,Inpatient,Discharged,2024-12-13 23:46:22,2024-12-14 00:46:22,Urgent,Emergency Room,Urology
+208838,3912,MGH00201059,Inpatient,Inpatient,Inpatient,Discharged,2021-05-29 08:57:35,2021-05-29 13:57:35,Elective,Physician Referral,Internal Medicine
+208856,3879,MGH00201060,Inpatient,Inpatient,Inpatient,Discharged,2021-03-10 08:04:10,2021-03-10 20:04:10,Emergency,Emergency Room,Internal Medicine
+208864,1025,MGH00201061,Inpatient,Inpatient,Inpatient,Active,2024-04-15 15:49:21,2024-04-15 23:49:21,Urgent,Transfer from SNF,Cardiology
+208879,4915,MGH00201062,Emergency,Emergency,Emergency,Discharged,2021-11-24 08:48:43,2021-11-24 15:48:43,Emergency,Emergency Room,Neurology
+208891,4921,MGH00201063,Inpatient,Inpatient,Inpatient,Discharged,2025-06-23 04:59:18,2025-06-26 06:59:18,Emergency,Emergency Room,Neurology
+208905,1448,MGH00201064,Inpatient,Inpatient,Inpatient,Discharged,2022-10-31 12:15:56,2022-11-01 09:15:56,Elective,Physician Referral,Internal Medicine
+208912,4393,MGH00201065,Inpatient,Inpatient,Inpatient,Active,2022-07-13 01:14:09,2022-07-13 09:14:09,Elective,Transfer from SNF,Pulmonology
+208917,2021,MGH00201066,Inpatient,Inpatient,Inpatient,Discharged,2020-12-06 14:16:46,2020-12-06 17:16:46,Elective,Physician Referral,Neurology
+208923,2054,MGH00201067,Inpatient,Inpatient,Inpatient,Active,2025-07-08 02:45:29,2025-07-08 10:45:29,Elective,Transfer from SNF,Neurology
+208941,64,MGH00201068,Inpatient,Inpatient,Inpatient,Discharged,2020-12-18 21:04:20,2020-12-18 23:04:20,Emergency,Emergency Room,Internal Medicine
+208945,1383,MGH00201069,Inpatient,Inpatient,Inpatient,Active,2024-03-21 00:29:46,2024-03-21 08:29:46,Elective,Physician Referral,Internal Medicine
+208955,163,MGH00201070,Inpatient,Inpatient,Inpatient,Discharged,2023-10-21 02:44:42,2023-10-23 05:44:42,Emergency,Emergency Room,Pulmonology
+208957,2054,MGH00201071,Inpatient,Inpatient,Inpatient,Active,2021-08-27 03:07:19,2021-08-27 11:07:19,Elective,Transfer from SNF,Neurology
+208959,4380,MGH00201072,Inpatient,Inpatient,Inpatient,Discharged,2022-08-11 10:56:52,2022-08-12 02:56:52,Urgent,Transfer from SNF,Internal Medicine
+208966,4827,MGH00201073,Inpatient,Inpatient,Inpatient,Active,2025-04-15 08:48:57,2025-04-15 16:48:57,Emergency,Emergency Room,Urology
+208979,426,MGH00201074,Inpatient,Inpatient,Inpatient,Active,2024-12-16 21:20:12,2024-12-17 05:20:12,Urgent,Transfer from SNF,Internal Medicine
+208982,2119,MGH00201075,Inpatient,Inpatient,Inpatient,Discharged,2021-05-19 06:26:54,2021-05-22 00:26:54,Emergency,Emergency Room,Pulmonology
+208983,1892,MGH00201076,Inpatient,Inpatient,Inpatient,Discharged,2022-02-09 16:50:58,2022-02-10 14:50:58,Emergency,Emergency Room,Urology
+208989,1140,MGH00201077,Inpatient,Inpatient,Inpatient,Discharged,2025-02-18 13:50:26,2025-02-20 00:50:26,Elective,Transfer from SNF,Internal Medicine
+209040,3463,MGH00201078,Emergency,Emergency,Emergency,Discharged,2025-05-05 11:22:51,2025-05-06 11:22:51,Elective,Physician Referral,Pulmonology
+209043,707,MGH00201079,Inpatient,Inpatient,Inpatient,Discharged,2024-06-12 18:15:48,2024-06-13 07:15:48,Emergency,Emergency Room,Urology
+209050,4496,MGH00201080,Inpatient,Inpatient,Inpatient,Active,2024-07-29 02:58:44,2024-07-29 10:58:44,Elective,Physician Referral,Pulmonology
+209058,3167,MGH00201081,Inpatient,Inpatient,Inpatient,Discharged,2022-06-01 06:08:00,2022-06-03 09:08:00,Elective,Physician Referral,Cardiology
+209099,2642,MGH00201082,Inpatient,Inpatient,Inpatient,Active,2021-07-02 07:40:34,2021-07-02 15:40:34,Elective,Transfer from SNF,Urology
+209105,2579,MGH00201083,Inpatient,Inpatient,Inpatient,Discharged,2021-10-07 19:25:52,2021-10-08 04:25:52,Urgent,Emergency Room,Pulmonology
+209110,1915,MGH00201084,Inpatient,Inpatient,Inpatient,Discharged,2022-08-01 07:58:42,2022-08-02 00:58:42,Emergency,Emergency Room,Cardiology
+209119,3834,MGH00201085,Inpatient,Inpatient,Inpatient,Discharged,2024-07-13 10:28:21,2024-07-13 15:28:21,Elective,Physician Referral,Internal Medicine
+209124,2767,MGH00201086,Emergency,Emergency,Emergency,Left Without Being Seen,2020-08-08 02:01:17,2020-08-08 04:01:17,Emergency,Emergency Room,Emergency Medicine
+209146,2996,MGH00201087,Inpatient,Inpatient,Inpatient,Discharged,2020-05-03 01:21:50,2020-05-05 10:21:50,Urgent,Transfer from SNF,Internal Medicine
+209171,3503,MGH00201088,Inpatient,Inpatient,Inpatient,Discharged,2023-11-03 21:03:34,2023-11-06 14:03:34,Elective,Transfer from SNF,Cardiology
+209195,4387,MGH00201089,Inpatient,Inpatient,Inpatient,Active,2025-06-24 15:50:38,2025-06-24 23:50:38,Emergency,Emergency Room,Urology
+209199,931,MGH00201090,Inpatient,Inpatient,Inpatient,Discharged,2022-04-17 10:16:54,2022-04-18 18:16:54,Elective,Physician Referral,Urology
+209212,1717,MGH00201091,Inpatient,Inpatient,Inpatient,Active,2022-05-19 16:41:40,2022-05-20 00:41:40,Elective,Physician Referral,Internal Medicine
+209214,4833,MGH00201092,Inpatient,Inpatient,Inpatient,Active,2024-05-09 06:09:08,2024-05-09 14:09:08,Elective,Transfer from SNF,Cardiology
+209224,2579,MGH00201093,Inpatient,Inpatient,Inpatient,Discharged,2021-06-10 21:47:03,2021-06-11 11:47:03,Elective,Physician Referral,Neurology
+209234,3051,MGH00201094,Inpatient,Inpatient,Inpatient,Discharged,2022-04-15 03:09:28,2022-04-20 19:09:28,Elective,Transfer from SNF,Urology
+209240,347,MGH00201095,Inpatient,Inpatient,Inpatient,Discharged,2025-05-08 03:41:03,2025-05-08 13:41:03,Elective,Transfer from SNF,Pulmonology
+209254,4525,MGH00201096,Inpatient,Inpatient,Inpatient,Discharged,2021-02-18 16:28:37,2021-02-20 17:28:37,Emergency,Emergency Room,Pulmonology
+209276,270,MGH00201097,Inpatient,Inpatient,Inpatient,Discharged,2022-04-16 03:56:58,2022-04-16 10:56:58,Elective,Physician Referral,Urology
+209285,3167,MGH00201098,Inpatient,Inpatient,Inpatient,Active,2025-03-08 04:17:21,2025-03-08 12:17:21,Elective,Physician Referral,Internal Medicine
+209302,3778,MGH00201099,Inpatient,Inpatient,Inpatient,Discharged,2020-06-01 11:43:21,2020-06-02 21:43:21,Urgent,Transfer from SNF,Cardiology
+209311,1880,MGH00201100,Inpatient,Inpatient,Inpatient,Discharged,2025-01-25 22:43:41,2025-01-26 15:43:41,Emergency,Emergency Room,Internal Medicine
+209324,1373,MGH00201101,Inpatient,Inpatient,Inpatient,Discharged,2022-01-24 17:40:06,2022-01-25 10:40:06,Emergency,Emergency Room,Urology
+209334,4833,MGH00201102,Emergency,Emergency,Emergency,Discharged,2023-08-14 20:22:38,2023-08-16 00:22:38,Urgent,Emergency Room,Pulmonology
+209339,539,MGH00201103,Inpatient,Inpatient,Inpatient,Discharged,2025-06-23 06:34:00,2025-06-24 05:34:00,Emergency,Emergency Room,Internal Medicine
+209355,3208,MGH00201104,Emergency,Emergency,Emergency,Left Without Being Seen,2024-06-06 18:28:47,2024-06-06 20:28:47,Emergency,Emergency Room,Emergency Medicine
+209358,373,MGH00201105,Inpatient,Inpatient,Inpatient,Discharged,2020-09-30 09:25:27,2020-09-30 16:25:27,Elective,Physician Referral,Urology
+209370,1966,MGH00201106,Emergency,Emergency,Emergency,Left Without Being Seen,2023-07-26 20:29:23,2023-07-26 22:29:23,Emergency,Emergency Room,Emergency Medicine
+209404,4941,MGH00201107,Inpatient,Inpatient,Inpatient,Discharged,2021-07-13 21:19:52,2021-07-14 04:19:52,Emergency,Emergency Room,Urology
+209409,575,MGH00201108,Inpatient,Inpatient,Inpatient,Discharged,2020-04-30 00:48:09,2020-05-01 00:48:09,Elective,Physician Referral,Cardiology
+209417,3912,MGH00201109,Inpatient,Inpatient,Inpatient,Discharged,2023-06-19 21:58:23,2023-06-20 03:58:23,Elective,Physician Referral,Internal Medicine
+209419,4278,MGH00201110,Inpatient,Inpatient,Inpatient,Discharged,2022-09-03 23:43:33,2022-09-06 03:43:33,Elective,Physician Referral,Urology
+209428,2403,MGH00201111,Inpatient,Inpatient,Inpatient,Discharged,2022-02-28 06:29:34,2022-02-28 22:29:34,Emergency,Emergency Room,Internal Medicine
+209430,1854,MGH00201112,Inpatient,Inpatient,Inpatient,Active,2024-11-29 18:21:45,2024-11-30 02:21:45,Elective,Transfer from SNF,Cardiology
+209437,3609,MGH00201113,Inpatient,Inpatient,Inpatient,Discharged,2024-04-10 11:25:08,2024-04-11 21:25:08,Emergency,Emergency Room,Cardiology
+209438,4964,MGH00201114,Inpatient,Inpatient,Inpatient,Discharged,2020-03-04 15:28:38,2020-03-04 17:28:38,Elective,Physician Referral,Internal Medicine
+209451,2457,MGH00201115,Emergency,Emergency,Emergency,Left Without Being Seen,2022-07-26 03:56:09,2022-07-26 05:56:09,Emergency,Emergency Room,Emergency Medicine
+209461,1894,MGH00201116,Inpatient,Inpatient,Inpatient,Discharged,2020-11-04 19:20:17,2020-11-05 00:20:17,Elective,Physician Referral,Cardiology
+209464,2894,MGH00201117,Outpatient,Outpatient,Outpatient,Active,2022-04-27 01:39:34,2022-04-27 09:39:34,Emergency,Emergency Room,Neurology
+209465,4258,MGH00201118,Inpatient,Inpatient,Inpatient,Discharged,2023-06-03 00:13:03,2023-06-03 13:13:03,Emergency,Emergency Room,Cardiology
+209471,1922,MGH00201119,Emergency,Emergency,Emergency,Active,2022-01-08 15:11:15,2022-01-08 23:11:15,Elective,Physician Referral,Cardiology
+209497,3670,MGH00201120,Inpatient,Inpatient,Inpatient,Discharged,2022-09-03 18:43:06,2022-09-06 17:43:06,Urgent,Transfer from SNF,Internal Medicine
+209523,3357,MGH00201121,Emergency,Emergency,Emergency,Left Without Being Seen,2021-07-25 01:38:39,2021-07-25 03:38:39,Urgent,Emergency Room,Emergency Medicine
+209524,2695,MGH00201122,Emergency,Emergency,Emergency,Left Without Being Seen,2021-03-07 16:35:48,2021-03-07 18:35:48,Emergency,Emergency Room,Emergency Medicine
+209528,4621,MGH00201123,Inpatient,Inpatient,Inpatient,Discharged,2021-08-02 06:18:20,2021-08-05 22:18:20,Urgent,Transfer from SNF,Pulmonology
+209536,3330,MGH00201124,Inpatient,Inpatient,Inpatient,Active,2021-08-22 01:59:05,2021-08-22 09:59:05,Emergency,Emergency Room,Pulmonology
+209541,1590,MGH00201125,Inpatient,Inpatient,Inpatient,Discharged,2023-04-18 10:58:44,2023-04-20 02:58:44,Elective,Transfer from SNF,Internal Medicine
+209547,1825,MGH00201126,Inpatient,Inpatient,Inpatient,Active,2022-05-09 19:43:15,2022-05-10 03:43:15,Elective,Transfer from SNF,Pulmonology
+209567,3270,MGH00201127,Inpatient,Inpatient,Inpatient,Discharged,2024-08-26 00:59:56,2024-08-26 07:59:56,Emergency,Emergency Room,Pulmonology
+209571,2103,MGH00201128,Inpatient,Inpatient,Inpatient,Discharged,2022-07-10 20:08:12,2022-07-13 12:08:12,Emergency,Emergency Room,Neurology
+209574,4337,MGH00201129,Emergency,Emergency,Emergency,Left Without Being Seen,2022-01-10 10:31:47,2022-01-10 12:31:47,Emergency,Emergency Room,Pulmonology
+209586,1634,MGH00201130,Inpatient,Inpatient,Inpatient,Discharged,2021-12-01 17:34:21,2021-12-08 00:34:21,Urgent,Transfer from SNF,Neurology
+209587,3384,MGH00201131,Inpatient,Inpatient,Inpatient,Active,2021-09-05 23:03:19,2021-09-06 07:03:19,Emergency,Emergency Room,Pulmonology
+209600,1590,MGH00201132,Emergency,Emergency,Emergency,Left Without Being Seen,2024-12-12 01:17:23,2024-12-12 03:17:23,Urgent,Emergency Room,Emergency Medicine
+209613,2822,MGH00201133,Outpatient,Outpatient,Outpatient,Discharged,2022-05-07 16:43:59,2022-05-08 02:43:59,Urgent,Emergency Room,Urology
+209614,1512,MGH00201134,Inpatient,Inpatient,Inpatient,Discharged,2021-07-05 12:30:59,2021-07-06 00:30:59,Urgent,Emergency Room,Internal Medicine
+209624,341,MGH00201135,Inpatient,Inpatient,Inpatient,Discharged,2022-11-19 18:32:32,2022-11-25 04:32:32,Urgent,Transfer from SNF,Cardiology
+209629,2477,MGH00201136,Inpatient,Inpatient,Inpatient,Active,2024-01-02 15:25:28,2024-01-02 23:25:28,Elective,Transfer from SNF,Internal Medicine
+209631,4179,MGH00201137,Inpatient,Inpatient,Inpatient,Discharged,2020-10-17 02:12:06,2020-10-17 04:12:06,Elective,Physician Referral,Internal Medicine
+209643,4185,MGH00201138,Inpatient,Inpatient,Inpatient,Discharged,2020-05-21 14:19:45,2020-05-22 20:19:45,Elective,Transfer from SNF,Urology
+209649,121,MGH00201139,Inpatient,Inpatient,Inpatient,Discharged,2020-03-12 18:04:36,2020-03-12 21:04:36,Elective,Physician Referral,Neurology
+209650,2051,MGH00201140,Emergency,Emergency,Emergency,Left Without Being Seen,2023-06-11 20:57:19,2023-06-11 22:57:19,Emergency,Emergency Room,Emergency Medicine
+209657,1822,MGH00201141,Inpatient,Inpatient,Inpatient,Discharged,2025-04-05 21:04:04,2025-04-05 22:04:04,Emergency,Emergency Room,Urology
+209659,3115,MGH00201142,Inpatient,Inpatient,Inpatient,Discharged,2021-07-08 17:51:06,2021-07-09 00:51:06,Elective,Physician Referral,Pulmonology
+209663,2698,MGH00201143,Inpatient,Inpatient,Inpatient,Discharged,2023-11-22 11:16:51,2023-11-29 06:16:51,Emergency,Emergency Room,Cardiology
+209667,784,MGH00201144,Inpatient,Inpatient,Inpatient,Discharged,2021-10-17 19:56:25,2021-10-18 08:56:25,Emergency,Emergency Room,Pulmonology
+209678,270,MGH00201145,Inpatient,Inpatient,Inpatient,Discharged,2024-12-11 00:02:02,2024-12-11 17:02:02,Emergency,Emergency Room,Pulmonology
+209687,3709,MGH00201146,Emergency,Emergency,Emergency,Left Without Being Seen,2022-03-31 18:22:57,2022-03-31 20:22:57,Emergency,Emergency Room,Emergency Medicine
+209691,1048,MGH00201147,Emergency,Emergency,Emergency,Active,2021-07-25 12:58:12,2021-07-25 20:58:12,Elective,Physician Referral,Pulmonology
+209726,3359,MGH00201148,Inpatient,Inpatient,Inpatient,Discharged,2023-10-06 05:19:04,2023-10-06 18:19:04,Emergency,Emergency Room,Neurology
+209739,2956,MGH00201149,Inpatient,Inpatient,Inpatient,Active,2023-10-19 15:29:16,2023-10-19 23:29:16,Urgent,Transfer from SNF,Neurology
+209751,4921,MGH00201150,Emergency,Emergency,Emergency,Left Without Being Seen,2020-03-16 07:45:09,2020-03-16 09:45:09,Urgent,Emergency Room,Emergency Medicine
+209758,481,MGH00201151,Inpatient,Inpatient,Inpatient,Discharged,2024-03-12 00:51:05,2024-03-12 07:51:05,Elective,Physician Referral,Cardiology
+209775,4187,MGH00201152,Emergency,Emergency,Emergency,Left Without Being Seen,2021-11-02 10:19:25,2021-11-02 12:19:25,Emergency,Emergency Room,Emergency Medicine
+209780,4850,MGH00201153,Inpatient,Inpatient,Inpatient,Discharged,2024-05-24 14:34:45,2024-05-25 17:34:45,Emergency,Emergency Room,Internal Medicine
+209785,3390,MGH00201154,Inpatient,Inpatient,Inpatient,Discharged,2022-10-19 07:21:21,2022-10-21 07:21:21,Elective,Physician Referral,Internal Medicine
+209790,577,MGH00201155,Inpatient,Inpatient,Inpatient,Discharged,2020-03-12 11:10:53,2020-03-12 17:10:53,Elective,Physician Referral,Internal Medicine
+209796,3896,MGH00201156,Inpatient,Inpatient,Inpatient,Active,2024-06-07 13:47:11,2024-06-07 21:47:11,Elective,Physician Referral,Cardiology
+209801,2450,MGH00201157,Inpatient,Inpatient,Inpatient,Discharged,2021-12-09 03:23:59,2021-12-09 08:23:59,Elective,Physician Referral,Pulmonology
+209802,4479,MGH00201158,Inpatient,Inpatient,Inpatient,Discharged,2022-01-21 04:20:30,2022-01-21 09:20:30,Emergency,Emergency Room,Urology
+209814,1036,MGH00201159,Inpatient,Inpatient,Inpatient,Discharged,2021-01-16 03:07:37,2021-01-18 09:07:37,Urgent,Transfer from SNF,Cardiology
+209824,2563,MGH00201160,Emergency,Emergency,Emergency,Left Without Being Seen,2024-08-26 17:44:45,2024-08-26 19:44:45,Emergency,Emergency Room,Emergency Medicine
+209827,4380,MGH00201161,Inpatient,Inpatient,Inpatient,Active,2021-08-17 03:59:42,2021-08-17 11:59:42,Elective,Physician Referral,Urology
+209831,2323,MGH00201162,Emergency,Emergency,Emergency,Left Without Being Seen,2021-11-01 11:10:35,2021-11-01 13:10:35,Urgent,Emergency Room,Emergency Medicine
+209849,4953,MGH00201163,Inpatient,Inpatient,Inpatient,Active,2021-05-27 11:46:48,2021-05-27 19:46:48,Elective,Transfer from SNF,Cardiology
+209853,3768,MGH00201164,Inpatient,Inpatient,Inpatient,Active,2021-05-29 22:16:38,2021-05-30 06:16:38,Elective,Physician Referral,Urology
+209887,913,MGH00201165,Inpatient,Inpatient,Inpatient,Active,2024-07-04 03:09:32,2024-07-04 11:09:32,Emergency,Emergency Room,Cardiology
+209912,1296,MGH00201166,Emergency,Emergency,Emergency,Left Without Being Seen,2020-05-24 23:12:39,2020-05-25 01:12:39,Urgent,Emergency Room,Emergency Medicine
+209916,3909,MGH00201167,Emergency,Emergency,Emergency,Left Without Being Seen,2024-04-15 13:08:58,2024-04-15 15:08:58,Emergency,Emergency Room,Emergency Medicine
+209924,2123,MGH00201168,Inpatient,Inpatient,Inpatient,Discharged,2022-05-03 02:05:57,2022-05-03 19:05:57,Urgent,Emergency Room,Cardiology
+209928,3841,MGH00201169,Inpatient,Inpatient,Inpatient,Active,2023-07-20 16:54:56,2023-07-21 00:54:56,Emergency,Emergency Room,Neurology
+209938,4620,MGH00201170,Inpatient,Inpatient,Inpatient,Discharged,2021-02-10 05:15:22,2021-02-10 06:15:22,Elective,Physician Referral,Pulmonology
+209943,2302,MGH00201171,Inpatient,Inpatient,Inpatient,Active,2024-08-19 08:56:56,2024-08-19 16:56:56,Elective,Transfer from SNF,Urology
+209953,4641,MGH00201172,Inpatient,Inpatient,Inpatient,Discharged,2023-01-02 15:20:07,2023-01-06 03:20:07,Urgent,Transfer from SNF,Cardiology
+209967,2822,MGH00201173,Inpatient,Inpatient,Inpatient,Discharged,2024-11-13 21:01:48,2024-11-15 16:01:48,Emergency,Emergency Room,Neurology
+209985,3876,MGH00201174,Inpatient,Inpatient,Inpatient,Active,2020-10-13 12:42:12,2020-10-13 20:42:12,Elective,Physician Referral,Internal Medicine
+209986,3849,MGH00201175,Inpatient,Inpatient,Inpatient,Discharged,2021-10-30 04:32:29,2021-10-30 11:32:29,Elective,Physician Referral,Urology
+209987,4498,MGH00201176,Inpatient,Inpatient,Inpatient,Discharged,2025-04-04 12:54:31,2025-04-05 01:54:31,Emergency,Emergency Room,Cardiology
+209988,2290,MGH00201177,Inpatient,Inpatient,Inpatient,Discharged,2024-10-16 19:42:17,2024-10-18 09:42:17,Elective,Physician Referral,Cardiology
+209993,3455,MGH00201178,Inpatient,Inpatient,Inpatient,Active,2024-10-16 08:08:48,2024-10-16 16:08:48,Urgent,Transfer from SNF,Neurology

@@ -1,0 +1,33 @@
+Provider Diversion Anomaly Detection Summary
+==================================================
+
+Total Providers Analyzed: 500
+Contamination Rate: 10.0%
+Model Parameters: n_estimators=100, random_state=42
+
+Risk Score Statistics:
+  Mean: 19.9
+  Median: 13.5
+  Standard Deviation: 18.5
+  Range: [0.0, 100.0]
+
+Anomaly Detection Results:
+  Total Anomalies: 50
+  Anomaly Rate: 10.0%
+
+Risk Distribution:
+  High Risk (>=80): 8
+  Medium Risk (50-79): 36
+  Low Risk (<50): 456
+
+Top 10 Highest Risk Providers:
+   1. Provider 10372: Risk=100.0, Anomaly=True
+   2. Provider 10060: Risk=97.9, Anomaly=True
+   3. Provider 10123: Risk=92.6, Anomaly=True
+   4. Provider 10338: Risk=90.9, Anomaly=True
+   5. Provider 10075: Risk=89.7, Anomaly=True
+   6. Provider 10074: Risk=85.8, Anomaly=True
+   7. Provider 10397: Risk=84.6, Anomaly=True
+   8. Provider 10256: Risk=81.9, Anomaly=True
+   9. Provider 10120: Risk=78.3, Anomaly=True
+  10. Provider 10465: Risk=78.1, Anomaly=True

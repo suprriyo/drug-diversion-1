@@ -1,0 +1,36 @@
+Provider Diversion Anomaly Detection Summary (11 LEGITIMATE FEATURES)
+======================================================================
+
+*** IMPORTANT: This model uses ONLY 11 legitimate behavioral features ***
+*** NO injection flags or ground truth labels were used ***
+
+Total Providers Analyzed: 500
+Contamination Rate: 10.0%
+Model Parameters: n_estimators=100, random_state=42
+
+Risk Score Statistics:
+  Mean: 19.8
+  Median: 14.1
+  Standard Deviation: 17.2
+  Range: [0.0, 100.0]
+
+Anomaly Detection Results:
+  Total Anomalies: 50
+  Anomaly Rate: 10.0%
+
+Risk Distribution:
+  High Risk (>=80): 5
+  Medium Risk (50-79): 28
+  Low Risk (<50): 467
+
+Top 10 Highest Risk Providers:
+   1. Provider 10372: Risk=100.0, Anomaly=True
+   2. Provider 10123: Risk=88.9, Anomaly=True
+   3. Provider 10338: Risk=87.2, Anomaly=True
+   4. Provider 10060: Risk=83.8, Anomaly=True
+   5. Provider 10397: Risk=80.3, Anomaly=True
+   6. Provider 10074: Risk=79.1, Anomaly=True
+   7. Provider 10075: Risk=76.6, Anomaly=True
+   8. Provider 10271: Risk=76.0, Anomaly=True
+   9. Provider 10467: Risk=74.0, Anomaly=True
+  10. Provider 10196: Risk=70.8, Anomaly=True

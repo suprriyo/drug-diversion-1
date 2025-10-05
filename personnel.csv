@@ -1,0 +1,501 @@
+personnel_id,active_ind,personnel_type,name_last,name_first,name_full,position,username,npi,create_dt_tm
+10001,True,Nurse,Wright,Shelley,Shelley Wright,Staff Nurse,swright,3609957887,10/18/2005 7:21:00
+10002,True,Physician,Gamble,Kristen,Kristen Gamble,Consultant,kgamble,2201377572,07/23/2019 1:32:00
+10003,False,Nurse,Clark,Timothy,Timothy Clark,Charge Nurse,tclark,2034386763,04/01/2002 17:41:00
+10004,True,Nurse,Romero,Theresa,Theresa Romero,Staff Nurse,tromero,3476829950,05/02/2005 11:34:00
+10005,True,Technician,Mcclain,Tracy,Tracy Mcclain,Technician,tmcclain,2043615789,06/14/2008 9:15:00
+10006,True,Pharmacist,Chang,Sarah,Sarah Chang,Pharmacist,schang,1542908376,03/11/2002 14:22:00
+10007,True,Nurse,Wilson,Donna,Donna Wilson,Charge Nurse,dwilson,1398675240,08/09/2005 16:43:00
+10008,True,Pharmacist,Rodriguez,David,David Rodriguez,Pharmacist,drodriguez,2815604927,01/18/2006 12:57:00
+10009,True,Nurse,Brown,Sharon,Sharon Brown,Staff Nurse,sbrown,3629185074,09/26/2019 8:31:00
+10010,False,Nurse,Mcintosh,Melissa,Melissa Mcintosh,Charge Nurse,mmcintosh,1847523906,02/07/2009 19:18:00
+10011,True,Nurse,Wagner,Gary,Gary Wagner,Staff Nurse,gwagner,2657193084,11/30/2001 13:05:00
+10012,True,Physician,Lee,Christopher,Christopher Lee,Attending Physician,clee,1739825640,04/25/2013 10:28:00
+10013,True,Pharmacist,King,Matthew,Matthew King,Pharmacist,mking,3518472096,07/12/2014 15:37:00
+10014,True,Nurse,Davis,Ashley,Ashley Davis,Staff Nurse,adavis,2174639850,08/01/2014 6:49:00
+10015,True,Nurse,Johnson,Jennifer,Jennifer Johnson,Staff Nurse,jjohnson,1602394758,03/28/2007 11:12:00
+10016,True,Physician,Miller,Robert,Robert Miller,Consultant,rmiller,2983507614,10/05/2011 14:25:00
+10017,True,Pharmacist,Wilson,Michael,Michael Wilson,Pharmacist,mwilson,1450897632,06/08/2002 17:53:00
+10018,True,Nurse,Moore,Lisa,Lisa Moore,Charge Nurse,lmoore,3746208951,09/14/2004 9:07:00
+10019,True,Nurse,Taylor,Daniel,Daniel Taylor,Staff Nurse,dtaylor,2051764398,01/03/2008 12:41:00
+10020,True,Technician,Anderson,Karen,Karen Anderson,Technician,kanderson,1837495602,05/17/2019 18:26:00
+10021,True,Pharmacist,Thomas,James,James Thomas,Pharmacist,jthomas,2694807153,07/29/2007 8:19:00
+10022,True,Nurse,Jackson,Mary,Mary Jackson,Staff Nurse,mjackson,3105672849,11/11/2004 16:34:00
+10023,True,Physician,White,Charles,Charles White,Attending Physician,cwhite,2418539607,04/14/2006 13:58:00
+10024,True,Pharmacist,Harris,Patricia,Patricia Harris,Pharmacist,pharris,1726840395,06/22/2019 7:42:00
+10025,True,Physician,Knapp,Kayla,Kayla Knapp,Consultant,kknapp,2597183460,02/18/2002 15:06:00
+10026,True,Nurse,Martin,Linda,Linda Martin,Charge Nurse,lmartin,3851729640,08/26/2016 10:23:00
+10027,True,Nurse,Thompson,Steven,Steven Thompson,Staff Nurse,sthompson,2063457819,03/05/2009 14:17:00
+10028,True,Technician,Garcia,Nancy,Nancy Garcia,Technician,ngarcia,1974502638,09/09/2003 11:55:00
+10029,True,Pharmacist,Martinez,Kevin,Kevin Martinez,Pharmacist,kmartinez,3420681597,05/31/2009 16:29:00
+10030,True,Nurse,Robinson,Barbara,Barbara Robinson,Staff Nurse,brobinson,2785394610,01/21/2011 12:08:00
+10031,False,Physician,Clark,William,William Clark,Consultant,wclark,1639258074,07/06/2007 18:41:00
+10032,True,Pharmacist,Rodriguez,Elizabeth,Elizabeth Rodriguez,Pharmacist,erodriguez,2940671853,10/12/2005 9:14:00
+10033,True,Nurse,Lewis,Susan,Susan Lewis,Charge Nurse,slewis,3517840296,04/28/2006 13:32:00
+10034,True,Nurse,Lee,Mark,Mark Lee,Staff Nurse,mlee,2102597468,06/15/2009 7:56:00
+10035,True,Technician,Walker,Dorothy,Dorothy Walker,Technician,dwalker,1863405729,08/18/2009 15:19:00
+10036,True,Pharmacist,Hall,Paul,Paul Hall,Pharmacist,phall,2651728394,02/03/2011 11:47:00
+10037,True,Nurse,Allen,Helen,Helen Allen,Staff Nurse,hallen,3792604185,09/21/2014 16:03:00
+10038,True,Physician,Young,Donald,Donald Young,Attending Physician,dyoung,1485973620,03/17/2006 8:38:00
+10039,True,Pharmacist,Hernandez,Carol,Carol Hernandez,Pharmacist,chernandez,2374619805,05/09/2019 14:52:00
+10040,True,Nurse,King,George,George King,Charge Nurse,gking,3028574961,07/24/2016 10:15:00
+10041,True,Nurse,Wright,Betty,Betty Wright,Staff Nurse,bwright,2716483059,11/06/2013 17:28:00
+10042,True,Technician,Lopez,Ruth,Ruth Lopez,Technician,rlopez,1950817346,04/11/2012 13:41:00
+10043,True,Pharmacist,Hill,Frank,Frank Hill,Pharmacist,fhill,2605249873,06/27/2011 9:57:00
+10044,True,Nurse,Scott,Sandra,Sandra Scott,Staff Nurse,sscott,3481760294,08/14/2015 16:12:00
+10045,True,Physician,Green,Jason,Jason Green,Consultant,jgreen,1729843605,01/29/2016 12:26:00
+10046,True,Pharmacist,Adams,Anna,Anna Adams,Pharmacist,aadams,2847395610,03/23/2007 18:49:00
+10047,True,Nurse,Baker,Raymond,Raymond Baker,Charge Nurse,rbaker,3610472958,05/15/2006 7:04:00
+10048,True,Nurse,Gonzalez,Margaret,Margaret Gonzalez,Staff Nurse,mgonzalez,2153689047,07/08/2008 14:37:00
+10049,True,Technician,Nelson,Gregory,Gregory Nelson,Technician,gnelson,1896254703,09/02/2005 11:21:00
+10050,True,Pharmacist,Carter,Deborah,Deborah Carter,Pharmacist,dcarter,2572840196,10/26/2016 16:58:00
+10051,True,Nurse,Mitchell,Edward,Edward Mitchell,Staff Nurse,emitchell,3405167892,04/19/2014 13:15:00
+10052,True,Physician,Perez,Sharon,Sharon Perez,Attending Physician,sperez,1781629405,06/03/2005 8:42:00
+10053,True,Nurse,Smith,Jared,Jared Smith,Staff Nurse,jsmith,2934507618,02/26/2017 15:29:00
+10054,True,Technician,Roberts,Anthony,Anthony Roberts,Technician,aroberts,3247851906,08/07/2008 12:06:00
+10055,True,Pharmacist,Turner,Cynthia,Cynthia Turner,Pharmacist,cturner,1673294850,11/19/2017 17:43:00
+10056,True,Nurse,Phillips,Kenneth,Kenneth Phillips,Charge Nurse,kphillips,2590481637,03/12/2001 9:28:00
+10057,True,Physician,Campbell,Amy,Amy Campbell,Consultant,acampbell,3816754029,05/26/2011 14:51:00
+10058,True,Pharmacist,Parker,Richard,Richard Parker,Pharmacist,rparker,2048697315,07/17/2013 10:34:00
+10059,True,Physician,Miller,John,John Miller,Attending Physician,jmiller,1725483960,09/28/2000 16:19:00
+10060,True,Nurse,Evans,Maria,Maria Evans,Staff Nurse,mevans,3462950817,01/14/2013 11:57:00
+10061,True,Nurse,Edwards,Thomas,Thomas Edwards,Staff Nurse,tedwards,2817364095,04/06/2015 18:23:00
+10062,True,Physician,Rodriguez,Andrea,Andrea Rodriguez,Consultant,andrea.rodriguez,1654827390,06/18/2016 7:48:00
+10063,True,Technician,Collins,Larry,Larry Collins,Technician,lcollins,2936175048,08/29/2017 13:12:00
+10064,False,Pharmacist,Stewart,Brenda,Brenda Stewart,Pharmacist,bstewart,3709428651,10/17/2014 15:36:00
+10065,True,Nurse,Sanchez,Joshua,Joshua Sanchez,Charge Nurse,jsanchez,2194567083,02/09/2019 12:09:00
+10066,True,Nurse,Johnson,Mary,Mary Johnson,Staff Nurse,mjohnson,1847290635,04/22/2014 17:54:00
+10067,True,Physician,Morris,Wayne,Wayne Morris,Attending Physician,wmorris,3528461079,06/11/2017 8:27:00
+10068,True,Pharmacist,Rogers,Diane,Diane Rogers,Pharmacist,drogers,2605194738,08/23/2007 14:45:00
+10069,False,Nurse,Reed,Ralph,Ralph Reed,Staff Nurse,rreed,1972850643,11/04/2018 10:18:00
+10070,True,Technician,Cook,Julie,Julie Cook,Technician,jcook,3814629507,01/27/2015 16:32:00
+10071,False,Physician,Bowman,Michelle,Michelle Bowman,Consultant,mbowman,2450781396,03/19/2017 13:05:00
+10072,True,Pharmacist,Morgan,Bruce,Bruce Morgan,Pharmacist,bmorgan,1697435820,05/13/2014 9:41:00
+10073,True,Nurse,Bell,Christine,Christine Bell,Charge Nurse,cbell,3241896507,07/25/2015 15:28:00
+10074,False,Nurse,Murphy,Arthur,Arthur Murphy,Staff Nurse,amurphy,2083574691,09/16/2006 11:53:00
+10075,True,Physician,Bailey,Kathleen,Kathleen Bailey,Attending Physician,kbailey,1756298340,02/01/2014 18:17:00
+10076,True,Pharmacist,Rivera,Willie,Willie Rivera,Pharmacist,wrivera,3502947618,04/15/2014 7:42:00
+10077,False,Nurse,Cooper,Frances,Frances Cooper,Staff Nurse,frances.cooper,2819603754,06/29/2017 14:26:00
+10078,True,Technician,Richardson,Roy,Roy Richardson,Technician,rrichardson,1635278490,08/11/2008 10:09:00
+10079,True,Pharmacist,Cox,Pamela,Pamela Cox,Pharmacist,pcox,2974510638,10/03/2005 16:54:00
+10080,True,Nurse,Ward,Eugene,Eugene Ward,Charge Nurse,eward,3418762951,11/27/2018 12:37:00
+10081,True,Pharmacist,Perez,Ariel,Ariel Perez,Pharmacist,aperez,1802394567,03/07/2017 9:21:00
+10082,True,Physician,Torres,Louis,Louis Torres,Consultant,louis.torres,2657180943,05/21/2012 15:48:00
+10083,True,Nurse,Peterson,Catherine,Catherine Peterson,Staff Nurse,cpeterson,3194627508,07/13/2014 11:15:00
+10084,True,Nurse,Gray,Johnny,Johnny Gray,Staff Nurse,jgray,2031849567,09/05/2005 17:59:00
+10085,False,Technician,Ramirez,Joan,Joan Ramirez,Technician,jramirez,1468372905,01/16/2005 8:43:00
+10086,True,Pharmacist,James,Harold,Harold James,Pharmacist,hjames,2895041673,03/30/2015 14:28:00
+10087,True,Nurse,Watson,Janice,Janice Watson,Charge Nurse,jwatson,3627598410,05/24/2018 10:52:00
+10088,True,Physician,Brooks,Gerald,Gerald Brooks,Attending Physician,gbrooks,1974352608,07/16/2006 16:37:00
+10089,True,Pharmacist,Kelly,Gloria,Gloria Kelly,Pharmacist,gkelly,2518760394,09/08/2013 13:21:00
+10090,True,Nurse,Sanders,Carl,Carl Sanders,Staff Nurse,csanders,3462987051,11/20/2015 9:46:00
+10091,True,Nurse,Price,Teresa,Teresa Price,Staff Nurse,tprice,2105843679,02/11/2016 15:13:00
+10092,True,Technician,Bennett,Keith,Keith Bennett,Technician,kbennett,1739601824,04/07/2013 11:58:00
+10093,True,Pharmacist,Wood,Rose,Rose Wood,Pharmacist,rwood,2846279053,06/21/2017 18:22:00
+10094,True,Nurse,Barnes,Sean,Sean Barnes,Charge Nurse,sbarnes,3085417396,08/03/2018 7:47:00
+10095,True,Physician,Ross,Beverly,Beverly Ross,Consultant,bross,1652794830,10/15/2018 14:14:00
+10096,True,Pharmacist,Henderson,Philip,Philip Henderson,Pharmacist,phenderson,2917560483,12/07/2003 10:39:00
+10097,True,Nurse,Coleman,Evelyn,Evelyn Coleman,Staff Nurse,ecoleman,3504821967,01/09/2007 16:05:00
+10098,True,Nurse,Jenkins,Alan,Alan Jenkins,Staff Nurse,ajenkins,2271648390,03/23/2019 12:48:00
+10099,True,Technician,Perry,Ruby,Ruby Perry,Technician,rperry,1693072845,05/17/2008 8:31:00
+10100,True,Pharmacist,Powell,Benjamin,Benjamin Powell,Pharmacist,bpowell,2840659137,07/09/2018 15:27:00
+10101,True,Nurse,Long,Donna,Donna Long,Staff Nurse,dlong,3517829460,08/21/2006 11:42:00
+10102,False,Physician,Hughes,Roger,Roger Hughes,Attending Physician,rhughes,2194738506,10/13/2019 17:29:00
+10103,True,Pharmacist,Flores,Janet,Janet Flores,Pharmacist,jflores,1685420937,12/05/2017 8:14:00
+10104,True,Nurse,Washington,Scott,Scott Washington,Staff Nurse,swashington,2973681450,01/28/2016 14:51:00
+10105,False,Technician,Butler,Marilyn,Marilyn Butler,Technician,mbutler,3406829175,03/22/2008 10:36:00
+10106,True,Pharmacist,Simmons,Jerry,Jerry Simmons,Pharmacist,jsimmons,1859374620,05/14/2002 16:03:00
+10107,True,Nurse,Foster,Alice,Alice Foster,Charge Nurse,afoster,2742596081,07/06/2016 12:27:00
+10108,True,Physician,Gonzales,Victor,Victor Gonzales,Consultant,vgonzales,3628047195,09/18/2011 18:54:00
+10109,True,Pharmacist,Bryant,Jean,Jean Bryant,Pharmacist,jbryant,1493750628,11/10/2012 9:41:00
+10110,True,Nurse,Alexander,Bobby,Bobby Alexander,Staff Nurse,balexander,2805416937,01/02/2014 15:18:00
+10111,True,Nurse,Russell,Kathryn,Kathryn Russell,Staff Nurse,krussell,3567290184,02/24/2007 11:33:00
+10112,True,Technician,Griffin,Fred,Fred Griffin,Technician,fgriffin,2018463759,04/18/2013 17:06:00
+10113,True,Pharmacist,Diaz,Martha,Martha Diaz,Pharmacist,mdiaz,1734952680,06/12/2007 8:49:00
+10114,True,Nurse,Hayes,Jonathan,Jonathan Hayes,Charge Nurse,jhayes,2896074531,08/04/2017 14:22:00
+10115,True,Physician,Myers,Lois,Lois Myers,Attending Physician,lmyers,3452817096,09/26/2011 10:57:00
+10116,True,Pharmacist,Ford,Christopher,Christopher Ford,Pharmacist,cford,1607439582,11/18/2008 16:14:00
+10117,True,Nurse,Hamilton,Julia,Julia Hamilton,Staff Nurse,jhamilton,2583970641,01/20/2004 12:41:00
+10118,True,Nurse,Salazar,Ralph,Ralph Salazar,Staff Nurse,rsalazar,3749168205,03/14/2015 18:28:00
+10119,True,Technician,Graham,Stephanie,Stephanie Graham,Technician,stephanie.graham,2164852379,05/08/2007 9:15:00
+10120,True,Pharmacist,Sullivan,Dennis,Dennis Sullivan,Pharmacist,dsullivan,1820497653,07/02/2010 15:42:00
+10121,True,Nurse,Wallace,Judith,Judith Wallace,Charge Nurse,jwallace,2937605148,08/24/2018 11:29:00
+10122,True,Physician,Woods,Harold,Harold Woods,Consultant,hwoods,3604178952,10/16/2008 17:56:00
+10123,True,Pharmacist,Cole,Lisa,Lisa Cole,Pharmacist,lcole,1759630824,12/08/2018 8:03:00
+10124,True,Nurse,West,Adam,Adam West,Staff Nurse,awest,2485291037,01/30/2008 14:47:00
+10125,False,Nurse,Jordan,Norma,Norma Jordan,Staff Nurse,njordan,3571864920,03/26/2014 10:24:00
+10126,True,Technician,Miller,Michael,Michael Miller,Technician,mmiller,2098745631,05/20/2011 16:51:00
+10127,True,Pharmacist,Owens,Amy,Amy Owens,Pharmacist,aowens,1647293058,07/14/2018 12:18:00
+10128,True,Nurse,Reynolds,Douglas,Douglas Reynolds,Charge Nurse,dreynolds,2754806139,09/05/2014 18:45:00
+10129,True,Physician,Fisher,Carolyn,Carolyn Fisher,Attending Physician,cfisher,3420759642,11/27/2012 9:32:00
+10130,True,Pharmacist,Ellis,Billy,Billy Ellis,Pharmacist,bellis,1936481570,01/19/2005 15:09:00
+10131,True,Nurse,Harrison,Marie,Marie Harrison,Staff Nurse,mharrison,2683057914,03/13/2015 11:46:00
+10132,True,Nurse,Gibson,Patrick,Patrick Gibson,Staff Nurse,pgibson,3597240168,05/07/2015 17:23:00
+10133,True,Technician,Mcdonald,Diane,Diane Mcdonald,Technician,dmcdonald,2150476938,06/29/2008 8:50:00
+10134,True,Pharmacist,Cruz,Jeremy,Jeremy Cruz,Pharmacist,jcruz,1804562197,08/21/2016 14:37:00
+10135,True,Nurse,Marshall,Sharon,Sharon Marshall,Charge Nurse,smarshall,2967183450,10/13/2000 10:14:00
+10136,True,Physician,Warren,Kevin,Kevin Warren,Consultant,kwarren,3742069581,12/05/2018 16:41:00
+10137,True,Pharmacist,Freeman,Debra,Debra Freeman,Pharmacist,dfreeman,1658437290,01/27/2019 12:28:00
+10138,True,Nurse,Wells,Russell,Russell Wells,Staff Nurse,rwells,2514970836,03/21/2015 18:05:00
+10139,True,Nurse,Webb,Rachel,Rachel Webb,Staff Nurse,rwebb,3481652079,05/15/2018 9:42:00
+10140,True,Technician,Simpson,Eugene,Eugene Simpson,Technician,esimpson,2067394815,07/09/2007 15:19:00
+10141,True,Pharmacist,Stevens,Catherine,Catherine Stevens,Pharmacist,cstevens,1793820564,08/31/2013 11:56:00
+10142,True,Nurse,Tucker,Jack,Jack Tucker,Charge Nurse,jtucker,2650197483,10/23/2007 17:33:00
+10143,True,Physician,Porter,Diana,Diana Porter,Attending Physician,dporter,3426074891,12/15/2019 8:20:00
+10144,True,Pharmacist,Hunter,Tyler,Tyler Hunter,Pharmacist,thunter,1572639048,02/06/2003 14:57:00
+10145,True,Nurse,Hicks,Rose,Rose Hicks,Staff Nurse,rhicks,2839405167,03/30/2000 10:34:00
+10146,True,Nurse,Crawford,Carl,Carl Crawford,Staff Nurse,ccrawford,3705281946,05/24/2012 16:11:00
+10147,True,Technician,Henry,Beverly,Beverly Henry,Technician,bhenry,2192746803,07/18/2005 12:48:00
+10148,True,Pharmacist,Boyd,Nathan,Nathan Boyd,Pharmacist,nboyd,1648530927,09/09/2010 18:25:00
+10149,True,Nurse,Mason,Frances,Frances Mason,Charge Nurse,fmason,2785194630,11/01/2019 9:02:00
+10150,True,Physician,Morales,Bobby,Bobby Morales,Consultant,bmorales,3541867209,12/23/2004 15:39:00
+10151,True,Pharmacist,Kennedy,Joan,Joan Kennedy,Pharmacist,jkennedy,1697250843,02/14/2014 11:16:00
+10152,True,Nurse,Warren,Willie,Willie Warren,Staff Nurse,wwarren,2453896170,04/08/2009 17:53:00
+10153,True,Nurse,Dixon,Patricia,Patricia Dixon,Staff Nurse,pdixon,3620174985,06/02/2010 8:30:00
+10154,True,Technician,Ramos,Eugene,Eugene Ramos,Technician,eramos,2086459317,07/26/2005 14:07:00
+10155,True,Pharmacist,Reyes,Sandra,Sandra Reyes,Pharmacist,sreyes,1752631094,09/17/2011 10:44:00
+10156,False,Nurse,Burns,Virginia,Virginia Burns,Charge Nurse,vburns,2419807653,11/09/2016 16:21:00
+10157,True,Physician,Gordon,Lawrence,Lawrence Gordon,Attending Physician,lgordon,3586194720,01/01/2016 12:58:00
+10158,True,Pharmacist,Shaw,Ruth,Ruth Shaw,Pharmacist,rshaw,1973450862,02/25/2008 18:15:00
+10159,True,Nurse,Holmes,Roy,Roy Holmes,Staff Nurse,rholmes,2640817359,04/19/2008 9:52:00
+10160,True,Nurse,Rice,Ann,Ann Rice,Staff Nurse,arice,3407256918,06/13/2001 15:29:00
+10161,True,Technician,Robertson,Howard,Howard Robertson,Technician,hrobertson,2174583960,08/05/2016 11:06:00
+10162,True,Physician,Rodriguez,Alec,Alec Rodriguez,Consultant,alec.rodriguez,1850729436,09/27/2008 17:43:00
+10163,True,Pharmacist,Hunt,Teresa,Teresa Hunt,Pharmacist,thunt,2736401895,11/19/2016 8:20:00
+10164,True,Nurse,Black,George,George Black,Charge Nurse,gblack,3582967014,01/11/2009 14:57:00
+10165,True,Physician,Daniels,Jane,Jane Daniels,Attending Physician,jdaniels,1649318705,03/07/2010 10:34:00
+10166,True,Pharmacist,Palmer,Peter,Peter Palmer,Pharmacist,ppalmer,2495672831,05/01/2014 16:11:00
+10167,True,Nurse,Mills,Ashley,Ashley Mills,Staff Nurse,amills,3762094856,06/25/2019 12:48:00
+10168,True,Nurse,Nichols,Wayne,Wayne Nichols,Staff Nurse,wnichols,2028461397,08/17/2012 18:25:00
+10169,True,Technician,Grant,Gloria,Gloria Grant,Technician,ggrant,1675839420,10/09/2012 9:02:00
+10170,True,Pharmacist,Knight,Arthur,Arthur Knight,Pharmacist,aknight,2842507163,12/01/2007 15:39:00
+10171,True,Nurse,Ferguson,Julie,Julie Ferguson,Charge Nurse,jferguson,3519674082,01/23/2018 11:16:00
+10172,True,Physician,Stone,Louis,Louis Stone,Consultant,lstone,2186320759,03/17/2019 17:53:00
+10173,True,Pharmacist,Hawkins,Linda,Linda Hawkins,Pharmacist,lhawkins,1672954836,05/11/2006 8:30:00
+10174,False,Nurse,Dunn,Albert,Albert Dunn,Staff Nurse,adunn,2539687401,07/05/2006 14:07:00
+10175,True,Nurse,Perkins,Christine,Christine Perkins,Staff Nurse,cperkins,3806230957,08/27/2012 10:44:00
+10176,True,Physician,Johnson,Melissa,Melissa Johnson,Attending Physician,melissa.johnson,1423759680,10/19/2002 16:21:00
+10177,True,Pharmacist,Hudson,Jack,Jack Hudson,Pharmacist,jhudson,2790426153,12/11/2007 12:58:00
+10178,True,Nurse,Warren,Kyle,Kyle Warren,Charge Nurse,kyle.warren,3657018294,02/02/2019 18:15:00
+10179,True,Technician,Reed,Donna,Donna Reed,Technician,dreed,2023651478,03/28/2008 9:52:00
+10180,True,Physician,Murphy,Sharon,Sharon Murphy,Consultant,smurphy,1790384625,05/22/2001 15:29:00
+10181,True,Pharmacist,Cook,Raymond,Raymond Cook,Pharmacist,rcook,2657920831,07/16/2006 11:06:00
+10182,True,Nurse,Rogers,Beverly,Beverly Rogers,Staff Nurse,brogers,3524087693,09/07/2001 17:43:00
+10183,True,Nurse,Morgan,Frank,Frank Morgan,Staff Nurse,fmorgan,2091634752,10/30/2003 8:20:00
+10184,True,Pharmacist,Perez,Angel,Angel Perez,Pharmacist,angel.perez,1758209467,12/22/2015 14:57:00
+10185,True,Nurse,Peterson,Ralph,Ralph Peterson,Charge Nurse,rpeterson,2425683901,02/13/2019 10:34:00
+10186,True,Technician,Cooper,Sandra,Sandra Cooper,Technician,scooper,3691057284,04/09/2010 16:11:00
+10187,True,Physician,Reed,Eugene,Eugene Reed,Attending Physician,ereed,1867430925,06/03/2011 12:48:00
+10188,True,Pharmacist,Bailey,Ann,Ann Bailey,Pharmacist,abailey,2534769180,07/28/2018 18:25:00
+10189,True,Nurse,Richardson,Carl,Carl Richardson,Staff Nurse,crichardson,3401825697,09/19/2014 9:02:00
+10190,True,Nurse,Cox,Patricia,Patricia Cox,Staff Nurse,pcox2,2168594370,11/11/2014 15:39:00
+10191,True,Technician,Howard,Larry,Larry Howard,Technician,lhoward,1745290863,01/05/2012 17:12:00
+10192,True,Physician,Ward,Beverly,Beverly Ward,Consultant,bward,2619457380,02/27/2017 8:45:00
+10193,True,Pharmacist,Torres,Eugene,Eugene Torres,Pharmacist,etorres,3786021594,04/23/2007 14:32:00
+10194,True,Nurse,Flores,Gerald,Gerald Flores,Charge Nurse,gflores,1452867039,06/17/2005 10:59:00
+10195,False,Nurse,Simmons,Betty,Betty Simmons,Staff Nurse,bsimmons,2598340175,08/11/2002 16:26:00
+10196,True,Technician,Foster,Willie,Willie Foster,Technician,wfoster,3734689521,10/05/2011 12:03:00
+10197,True,Pharmacist,Gonzales,Julia,Julia Gonzales,Pharmacist,jgonzales,1691052847,11/29/2009 18:40:00
+10198,True,Nurse,Bryant,Harold,Harold Bryant,Staff Nurse,hbryant,2567418390,01/21/2007 9:17:00
+10199,True,Physician,Alexander,Marilyn,Marilyn Alexander,Attending Physician,malexander,3803624957,03/17/2010 15:54:00
+10200,True,Pharmacist,Russell,Johnny,Johnny Russell,Pharmacist,jrussell,1429756823,05/11/2004 11:31:00
+10201,True,Nurse,Griffin,Dorothy,Dorothy Griffin,Charge Nurse,dgriffin,2796083459,07/07/2002 17:08:00
+10202,True,Nurse,Diaz,Carl,Carl Diaz,Staff Nurse,cdiaz,3542307861,08/31/2005 8:45:00
+10203,True,Technician,Hayes,Nancy,Nancy Hayes,Technician,nhayes,1678429053,10/25/2018 14:22:00
+10204,True,Pharmacist,Myers,Roger,Roger Myers,Pharmacist,rmyers,2825796340,12/19/2004 10:59:00
+10205,True,Nurse,Ford,Helen,Helen Ford,Staff Nurse,hford,3691428507,02/10/2010 16:36:00
+10206,True,Physician,Hamilton,Frank,Frank Hamilton,Consultant,fhamilton,1547082693,04/06/2008 12:13:00
+10207,True,Pharmacist,Graham,Susan,Susan Graham,Pharmacist,susan.graham,2704539618,06/02/2015 18:50:00
+10208,True,Nurse,Sullivan,Bobby,Bobby Sullivan,Charge Nurse,bsullivan,3870164295,07/28/2016 9:27:00
+10209,True,Nurse,Wallace,Joan,Joan Wallace,Staff Nurse,jwallace2,2017582640,09/21/2001 15:04:00
+10210,False,Technician,Woods,Dennis,Dennis Woods,Technician,dwoods,1784306952,11/15/2014 11:41:00
+10211,True,Pharmacist,Cole,Martha,Martha Cole,Pharmacist,mcole,2651479083,01/07/2002 17:18:00
+10212,False,Nurse,West,Christopher,Christopher West,Staff Nurse,cwest,3518740629,03/03/2013 8:55:00
+10213,True,Physician,Jordan,Lois,Lois Jordan,Attending Physician,ljordan,1965207348,04/29/2012 14:32:00
+10214,True,Pharmacist,Owens,Jonathan,Jonathan Owens,Pharmacist,jowens,2732861509,06/25/2007 10:09:00
+10215,True,Nurse,Reynolds,Julia,Julia Reynolds,Charge Nurse,jreynolds,3809425671,08/19/2016 16:46:00
+10216,True,Nurse,Fisher,Stephanie,Stephanie Fisher,Staff Nurse,sfisher,2046783590,10/13/2009 12:23:00
+10217,True,Technician,Ellis,Harold,Harold Ellis,Technician,hellis,1573940628,12/07/2015 18:00:00
+10218,True,Physician,Miller,Joshua,Joshua Miller,Consultant,joshua.miller,2840672195,01/29/2001 9:37:00
+10219,True,Pharmacist,Harrison,Judith,Judith Harrison,Pharmacist,jharrison,3697038514,03/25/2005 15:14:00
+10220,True,Nurse,Gibson,Adam,Adam Gibson,Staff Nurse,agibson,1524601782,05/21/2004 11:51:00
+10221,True,Nurse,Smith,Jennifer,Jennifer Smith,Staff Nurse,jennifer.smith,2691374059,07/17/2015 17:28:00
+10222,True,Technician,Mcdonald,Norma,Norma Mcdonald,Technician,nmcdonald,3758502641,09/10/2015 8:05:00
+10223,True,Pharmacist,Cruz,Douglas,Douglas Cruz,Pharmacist,dcruz,1405829376,11/04/2011 14:42:00
+10224,True,Nurse,Marshall,Amy,Amy Marshall,Charge Nurse,amarshall,2672185940,12/28/2006 10:19:00
+10225,True,Physician,Freeman,Billy,Billy Freeman,Attending Physician,bfreeman,3539674821,02/19/2019 16:56:00
+10226,True,Pharmacist,Wells,Marie,Marie Wells,Pharmacist,mwells,1696240583,04/15/2007 12:33:00
+10227,True,Nurse,Webb,Patrick,Patrick Webb,Staff Nurse,pwebb,2853607194,06/11/2019 18:10:00
+10228,True,Nurse,Simpson,Diane,Diane Simpson,Staff Nurse,dsimpson,3720184659,08/05/2017 9:47:00
+10229,True,Technician,Stevens,Jeremy,Jeremy Stevens,Technician,jstevens,2087531406,09/29/2007 15:24:00
+10230,True,Pharmacist,Tucker,Sharon,Sharon Tucker,Pharmacist,stucker,1754869320,11/23/2003 11:01:00
+10231,True,Nurse,Porter,Russell,Russell Porter,Charge Nurse,rporter,2621045873,01/15/2006 17:38:00
+10232,True,Physician,Hunter,Debra,Debra Hunter,Consultant,dhunter,3587290614,03/11/2011 8:15:00
+10233,True,Pharmacist,Johnson,John,John Johnson,Pharmacist,john.johnson,1453672908,05/07/2004 14:52:00
+10234,True,Nurse,Hicks,Catherine,Catherine Hicks,Staff Nurse,chicks,2720394865,07/03/2014 10:29:00
+10235,True,Nurse,Crawford,Eugene,Eugene Crawford,Staff Nurse,ecrawford,3896751420,08/27/2016 16:06:00
+10236,True,Technician,Henry,Tyler,Tyler Henry,Technician,thenry,2063428597,10/21/2010 12:43:00
+10237,True,Pharmacist,Boyd,Diana,Diana Boyd,Pharmacist,dboyd,1729580364,12/15/2005 18:20:00
+10238,True,Nurse,Miller,Melissa,Melissa Miller,Charge Nurse,melissa.miller,2596143870,02/06/2011 9:57:00
+10239,True,Physician,Mason,Jack,Jack Mason,Attending Physician,jmason,3762507138,04/02/2006 15:34:00
+10240,True,Pharmacist,Morales,Rose,Rose Morales,Pharmacist,rmorales,1539861429,05/29/2017 11:11:00
+10241,True,Nurse,Kennedy,Carl,Carl Kennedy,Staff Nurse,ckennedy,2806274593,07/25/2005 17:48:00
+10242,True,Nurse,Dixon,Beverly,Beverly Dixon,Staff Nurse,bdixon,3673942051,09/18/2000 8:25:00
+10243,True,Technician,Ramos,Nathan,Nathan Ramos,Technician,nramos,2140627386,11/12/2019 14:02:00
+10244,True,Pharmacist,Reyes,Frances,Frances Reyes,Pharmacist,freyes,1807349572,01/04/2010 10:39:00
+10245,True,Nurse,Burns,Bobby,Bobby Burns,Charge Nurse,bburns,2974015638,02/28/2017 16:16:00
+10246,True,Physician,Gordon,Joan,Joan Gordon,Consultant,jgordon,3540682947,04/26/2003 12:53:00
+10247,True,Pharmacist,Smith,Jeffrey,Jeffrey Smith,Pharmacist,jeffrey.smith,1697254810,06/22/2009 18:30:00
+10248,True,Nurse,Shaw,Virginia,Virginia Shaw,Staff Nurse,vshaw,2763891405,08/16/2009 9:07:00
+10249,True,Nurse,Holmes,Lawrence,Lawrence Holmes,Staff Nurse,lholmes,3530467829,10/10/2007 15:44:00
+10250,True,Technician,Rice,Ruth,Ruth Rice,Technician,rrice,2097620534,12/04/2007 11:21:00
+10251,True,Pharmacist,Robertson,Roy,Roy Robertson,Pharmacist,rrobertson,1764385907,01/26/2009 17:58:00
+10252,True,Nurse,Hunt,Ann,Ann Hunt,Charge Nurse,ahunt,2831052469,03/22/2017 8:35:00
+10253,True,Physician,Black,Howard,Howard Black,Attending Physician,hblack,3697418052,05/18/2001 14:12:00
+10254,True,Pharmacist,Daniels,George,George Daniels,Pharmacist,gdaniels,1524679381,07/14/2010 10:49:00
+10255,True,Nurse,Palmer,Teresa,Teresa Palmer,Staff Nurse,tpalmer,2691043576,09/07/2011 16:26:00
+10256,True,Nurse,Mills,Jane,Jane Mills,Staff Nurse,jmills,3757829104,11/01/2007 12:03:00
+10257,True,Technician,Nichols,Peter,Peter Nichols,Technician,pnichols,2024586379,12/25/2001 18:40:00
+10258,True,Pharmacist,Grant,Ashley,Ashley Grant,Pharmacist,agrant,1891307652,02/16/2002 9:17:00
+10259,True,Nurse,Johnson,Joseph,Joseph Johnson,Charge Nurse,joseph.johnson,2758934180,04/12/2009 15:54:00
+10260,True,Physician,Knight,Wayne,Wayne Knight,Consultant,wknight,3625470893,06/08/2019 11:31:00
+10261,True,Pharmacist,Johnson,Maria,Maria Johnson,Pharmacist,maria.johnson,1492685037,08/02/2001 17:08:00
+10262,True,Nurse,Ferguson,Gloria,Gloria Ferguson,Staff Nurse,gferguson,2659301874,09/26/2013 8:45:00
+10263,True,Nurse,Stone,Arthur,Arthur Stone,Staff Nurse,astone,3826457190,11/20/2007 14:22:00
+10264,True,Technician,Hawkins,Julie,Julie Hawkins,Technician,jhawkins,2093718456,01/12/2019 10:59:00
+10265,True,Pharmacist,Dunn,Louis,Louis Dunn,Pharmacist,ldunn,1760294583,03/08/2016 16:36:00
+10266,True,Nurse,Perkins,Linda,Linda Perkins,Charge Nurse,lperkins,2827651049,05/04/2018 12:13:00
+10267,True,Physician,Johnson,Jerry,Jerry Johnson,Attending Physician,jerry.johnson,3594072768,06/30/2012 18:50:00
+10268,True,Pharmacist,Hudson,Christine,Christine Hudson,Pharmacist,chudson,1561438925,08/24/2016 9:27:00
+10269,True,Nurse,Reed,Albert,Albert Reed,Staff Nurse,areed,2728605143,10/18/2000 15:04:00
+10270,True,Nurse,Murphy,Jack,Jack Murphy,Staff Nurse,jmurphy,3895270617,12/12/2009 11:41:00
+10271,True,Technician,Cook,Donna,Donna Cook,Technician,dcook,2062439580,02/03/2002 17:18:00
+10272,True,Pharmacist,Rogers,Christine,Christine Rogers,Pharmacist,crogers,1729061834,03/29/2017 8:55:00
+10273,True,Nurse,Morgan,Raymond,Raymond Morgan,Charge Nurse,rmorgan,2895674021,05/25/2006 14:32:00
+10274,True,Physician,Peterson,Beverly,Beverly Peterson,Consultant,bpeterson,3762340895,07/21/2011 10:09:00
+10275,True,Pharmacist,Cooper,Frank,Frank Cooper,Pharmacist,frank.cooper,1528706349,09/14/2016 16:46:00
+10276,True,Nurse,Reed,Sandra,Sandra Reed,Staff Nurse,sreed,2795412608,11/08/2002 12:23:00
+10277,True,Nurse,Bailey,Eugene,Eugene Bailey,Staff Nurse,ebailey,3661875074,01/02/2018 18:00:00
+10278,True,Technician,Richardson,Ralph,Ralph Richardson,Technician,rrichardson2,2128340567,02/26/2003 9:37:00
+10279,True,Pharmacist,Cox,Carl,Carl Cox,Pharmacist,ccox,1894706253,04/22/2011 15:14:00
+10280,True,Nurse,Howard,Ann,Ann Howard,Charge Nurse,ahoward,2761380419,06/18/2003 11:51:00
+10281,False,Physician,Ward,Patricia,Patricia Ward,Attending Physician,pward,3527942076,08/12/2010 17:28:00
+10282,True,Pharmacist,Torres,Larry,Larry Torres,Pharmacist,larry.torres,1694573082,10/06/2011 8:05:00
+10283,True,Nurse,Flores,Patricia,Patricia Flores,Staff Nurse,pflores,2850194637,11/30/2003 14:42:00
+10284,True,Nurse,Simmons,Eugene,Eugene Simmons,Staff Nurse,esimmons,3717629084,01/22/2011 10:19:00
+10285,True,Technician,Foster,Gerald,Gerald Foster,Technician,gfoster,2084367519,03/18/2001 16:56:00
+10286,True,Pharmacist,Gonzales,Beverly,Beverly Gonzales,Pharmacist,bgonzales,1751092638,05/14/2004 12:33:00
+10287,True,Nurse,Bryant,Willie,Willie Bryant,Charge Nurse,wbryant,2817456093,07/10/2016 18:10:00
+10288,True,Physician,Alexander,Julia,Julia Alexander,Consultant,jalexander,3684720159,09/03/2019 9:47:00
+10289,True,Pharmacist,Russell,Harold,Harold Russell,Pharmacist,hrussell,1551384672,10/28/2013 15:24:00
+10290,True,Nurse,Griffin,Marilyn,Marilyn Griffin,Staff Nurse,mgriffin,2718039485,12/22/2015 11:01:00
+10291,True,Nurse,Diaz,Johnny,Johnny Diaz,Staff Nurse,jdiaz,3885674210,02/13/2018 17:38:00
+10292,True,Technician,Hayes,Dorothy,Dorothy Hayes,Technician,dhayes,2052439687,04/09/2017 8:15:00
+10293,True,Pharmacist,Johnson,Michael,Michael Johnson,Pharmacist,michael.johnson,1718962054,06/05/2002 14:52:00
+10294,True,Nurse,Myers,Carl,Carl Myers,Charge Nurse,cmyers,2876405381,08/01/2000 10:29:00
+10295,True,Physician,Ford,Nancy,Nancy Ford,Attending Physician,nford,3643078529,09/25/2009 16:06:00
+10296,True,Pharmacist,Hamilton,Roger,Roger Hamilton,Pharmacist,rhamilton,1509641872,11/19/2004 12:43:00
+10297,True,Nurse,Graham,Helen,Helen Graham,Staff Nurse,hgraham,2776204395,01/13/2015 18:20:00
+10298,True,Nurse,Sullivan,Frank,Frank Sullivan,Staff Nurse,fsullivan,3642867051,03/09/2015 9:57:00
+10299,True,Technician,Wallace,Susan,Susan Wallace,Technician,swallace,2109530786,05/05/2014 15:34:00
+10300,True,Pharmacist,Woods,Bobby,Bobby Woods,Pharmacist,bwoods,1876194320,07/01/2006 11:11:00
+10301,True,Nurse,Cole,Joan,Joan Cole,Charge Nurse,jcole,2943756108,08/25/2019 17:48:00
+10302,True,Physician,West,Dennis,Dennis West,Consultant,dwest,3710429567,10/19/2000 8:25:00
+10303,True,Pharmacist,Jordan,Martha,Martha Jordan,Pharmacist,mjordan,1577082394,12/13/2013 14:02:00
+10304,True,Nurse,Owens,Christopher,Christopher Owens,Staff Nurse,cowens,2834651029,02/04/2001 10:39:00
+10305,True,Nurse,Reynolds,Lois,Lois Reynolds,Staff Nurse,lreynolds,3601274856,03/30/2009 16:16:00
+10306,True,Technician,Fisher,Jonathan,Jonathan Fisher,Technician,jfisher,2168940573,05/26/2006 12:53:00
+10307,True,Pharmacist,Ellis,Julia,Julia Ellis,Pharmacist,jellis,1835602947,07/22/2015 18:30:00
+10308,True,Nurse,Harrison,Stephanie,Stephanie Harrison,Charge Nurse,sharrison,2702369081,09/15/2005 9:07:00
+10309,True,Physician,Gibson,Harold,Harold Gibson,Attending Physician,hgibson,3569074625,11/09/2017 15:44:00
+10310,True,Pharmacist,Mcdonald,Adam,Adam Mcdonald,Pharmacist,amcdonald,1635728094,01/01/2003 11:21:00
+10311,True,Nurse,Cruz,Judith,Judith Cruz,Staff Nurse,jcruz2,2702591483,02/25/2001 17:58:00
+10312,True,Nurse,Marshall,Norma,Norma Marshall,Staff Nurse,nmarshall,3869340756,04/23/2009 8:35:00
+10313,True,Technician,Freeman,Douglas,Douglas Freeman,Technician,dfreeman2,2036785149,06/19/2010 14:12:00
+10314,True,Pharmacist,Wells,Amy,Amy Wells,Pharmacist,awells,1703452867,08/13/2010 10:49:00
+10315,True,Nurse,Webb,Billy,Billy Webb,Charge Nurse,bwebb,2870196534,10/07/2002 16:26:00
+10316,True,Physician,Simpson,Marie,Marie Simpson,Consultant,msimpson,3736540821,12/01/2012 12:03:00
+10317,False,Pharmacist,Stevens,Patrick,Patrick Stevens,Pharmacist,pstevens,1603279485,01/23/2017 18:40:00
+10318,True,Nurse,Tucker,Diane,Diane Tucker,Staff Nurse,dtucker,2769841350,03/19/2010 9:17:00
+10319,True,Nurse,Porter,Jeremy,Jeremy Porter,Staff Nurse,jporter,3636074928,05/15/2003 15:54:00
+10320,True,Technician,Hunter,Sharon,Sharon Hunter,Technician,shunter,2103762459,07/11/2011 11:31:00
+10321,True,Pharmacist,Hicks,Russell,Russell Hicks,Pharmacist,rhicks2,1870329647,09/04/2018 17:08:00
+10322,True,Nurse,Crawford,Debra,Debra Crawford,Charge Nurse,dcrawford,2937586104,10/29/2014 8:45:00
+10323,True,Physician,Henry,Catherine,Catherine Henry,Attending Physician,chenry,3804251679,12/23/2001 14:22:00
+10324,True,Pharmacist,Boyd,Eugene,Eugene Boyd,Pharmacist,eboyd,1571693028,02/14/2016 10:59:00
+10325,True,Nurse,Ramirez,Jeremy,Jeremy Ramirez,Staff Nurse,jeremy.ramirez,2738450651,04/10/2006 16:36:00
+10326,True,Nurse,Mason,Tyler,Tyler Mason,Staff Nurse,tmason,3905274163,06/06/2016 12:13:00
+10327,True,Technician,Morales,Diana,Diana Morales,Technician,dmorales,2072639584,08/02/2004 18:50:00
+10328,True,Pharmacist,Kennedy,Jack,Jack Kennedy,Pharmacist,jkennedy2,1839407926,09/26/2009 9:27:00
+10329,True,Nurse,Dixon,Rose,Rose Dixon,Charge Nurse,rdixon,2806072513,11/20/2009 15:04:00
+10330,True,Physician,Ramos,Carl,Carl Ramos,Consultant,cramos,3672835049,01/14/2017 11:41:00
+10331,True,Pharmacist,Reyes,Beverly,Beverly Reyes,Pharmacist,breyes,1539201867,03/10/2003 17:18:00
+10332,True,Nurse,Burns,Nathan,Nathan Burns,Staff Nurse,nburns,2705674320,05/06/2012 8:55:00
+10333,True,Nurse,Gordon,Frances,Frances Gordon,Staff Nurse,fgordon,3872039458,07/02/2011 14:32:00
+10334,False,Technician,Shaw,Bobby,Bobby Shaw,Technician,bshaw,2139506271,08/26/2017 10:09:00
+10335,False,Pharmacist,Holmes,Joan,Joan Holmes,Pharmacist,jholmes,1806372694,10/20/2009 16:46:00
+10336,True,Nurse,Rice,Virginia,Virginia Rice,Charge Nurse,vrice,2973840157,12/14/2001 12:23:00
+10337,False,Physician,Robertson,Lawrence,Lawrence Robertson,Attending Physician,lrobertson,3540629483,02/05/2008 18:00:00
+10338,True,Pharmacist,Hunt,Ruth,Ruth Hunt,Pharmacist,rhunt,1607384592,03/31/2013 9:37:00
+10339,True,Nurse,Black,Roy,Roy Black,Staff Nurse,rblack,2774051628,05/27/2011 15:14:00
+10340,True,Nurse,Daniels,Ann,Ann Daniels,Staff Nurse,adaniels,3641786930,07/23/2010 11:51:00
+10341,True,Technician,Palmer,Howard,Howard Palmer,Technician,hpalmer,2108459376,09/16/2007 17:28:00
+10342,True,Pharmacist,Mills,George,George Mills,Pharmacist,gmills,1875230649,11/10/2007 8:05:00
+10343,True,Nurse,Nichols,Teresa,Teresa Nichols,Charge Nurse,tnichols,2941586072,01/02/2001 14:42:00
+10344,True,Physician,Grant,Jane,Jane Grant,Consultant,jgrant,3708349521,02/26/2006 10:19:00
+10345,True,Pharmacist,Knight,Peter,Peter Knight,Pharmacist,pknight,1574962085,04/24/2007 16:56:00
+10346,True,Nurse,Ferguson,Ashley,Ashley Ferguson,Staff Nurse,aferguson,2841673490,06/20/2014 12:33:00
+10347,True,Nurse,Stone,Wayne,Wayne Stone,Staff Nurse,wstone,3608029754,08/14/2001 18:10:00
+10348,True,Technician,Hawkins,Gloria,Gloria Hawkins,Technician,ghawkins,2075384619,10/08/2012 9:47:00
+10349,True,Pharmacist,Dunn,Arthur,Arthur Dunn,Pharmacist,adunn2,1742690358,12/02/2013 15:24:00
+10350,True,Nurse,Salazar,Richard,Richard Salazar,Charge Nurse,richard.salazar,2809456173,01/24/2010 11:01:00
+10351,True,Physician,Perkins,Julie,Julie Perkins,Attending Physician,jperkins,3675821049,03/20/2017 17:38:00
+10352,True,Pharmacist,Hudson,Louis,Louis Hudson,Pharmacist,lhudson,1542079683,05/16/2008 8:15:00
+10353,True,Nurse,Reed,Linda,Linda Reed,Staff Nurse,lreed,2708694527,07/12/2010 14:52:00
+10354,True,Nurse,Murphy,Christine,Christine Murphy,Staff Nurse,cmurphy,3875340961,09/05/2001 10:29:00
+10355,True,Technician,Cook,Albert,Albert Cook,Technician,acook,2042516738,10/31/2005 16:06:00
+10356,True,Pharmacist,Rogers,Jack,Jack Rogers,Pharmacist,jrogers,1709782395,12/25/2015 12:43:00
+10357,False,Nurse,Morgan,Donna,Donna Morgan,Charge Nurse,dmorgan,2876340152,02/16/2019 18:20:00
+10358,True,Physician,Peterson,Raymond,Raymond Peterson,Consultant,rpeterson2,3643095871,04/12/2018 9:57:00
+10359,True,Pharmacist,Cooper,Beverly,Beverly Cooper,Pharmacist,bcooper,1510627348,06/08/2014 15:34:00
+10360,True,Nurse,Reed,Frank,Frank Reed,Staff Nurse,freed,2777394060,08/04/2003 11:11:00
+10361,True,Nurse,Bailey,Sandra,Sandra Bailey,Staff Nurse,sbailey,3844079526,09/28/2015 17:48:00
+10362,False,Technician,Richardson,Eugene,Eugene Richardson,Technician,erichardson,2011754389,11/22/2019 8:25:00
+10363,True,Pharmacist,Cox,Carl,Carl Cox,Pharmacist,ccox2,1678590243,01/16/2009 14:02:00
+10364,True,Nurse,Howard,Patricia,Patricia Howard,Charge Nurse,phoward,2845172906,03/12/2008 10:39:00
+10365,True,Physician,Ward,Larry,Larry Ward,Attending Physician,lward,3712584069,05/08/2015 16:16:00
+10366,True,Pharmacist,Torres,Gerald,Gerald Torres,Pharmacist,gtorres,1579340627,07/04/2006 12:53:00
+10367,True,Nurse,Flores,Beverly,Beverly Flores,Staff Nurse,bflores,2746092581,08/30/2012 18:30:00
+10368,True,Nurse,Simmons,Willie,Willie Simmons,Staff Nurse,wsimmons,3812765094,10/24/2010 9:07:00
+10369,True,Technician,Foster,Julia,Julia Foster,Technician,jfoster,2079438652,12/18/2015 15:44:00
+10370,True,Pharmacist,Gonzales,Harold,Harold Gonzales,Pharmacist,hgonzales,1746501893,02/09/2008 11:21:00
+10371,True,Nurse,Bryant,Marilyn,Marilyn Bryant,Charge Nurse,mbryant,2813067450,04/05/2006 17:58:00
+10372,False,Physician,Alexander,Johnny,Johnny Alexander,Consultant,jalexander2,3679534128,06/01/2006 8:35:00
+10373,True,Pharmacist,Russell,Dorothy,Dorothy Russell,Pharmacist,drussell,1546290873,07/28/2018 14:12:00
+10374,True,Nurse,Griffin,Carl,Carl Griffin,Staff Nurse,cgriffin,2712865490,09/21/2006 10:49:00
+10375,False,Physician,Knapp,Kenneth,Kenneth Knapp,Attending Physician,kenneth.knapp,3879430165,11/15/2011 16:26:00
+10376,True,Technician,Diaz,Nancy,Nancy Diaz,Technician,ndiaz,2046172938,01/07/2017 12:03:00
+10377,True,Pharmacist,Hayes,Roger,Roger Hayes,Pharmacist,rhayes,1713584607,03/03/2009 18:40:00
+10378,False,Nurse,Myers,Helen,Helen Myers,Charge Nurse,hmyers,2880296174,04/29/2018 9:17:00
+10379,True,Nurse,Ford,Frank,Frank Ford,Staff Nurse,fford,3747051826,06/25/2004 15:54:00
+10380,True,Technician,Hamilton,Susan,Susan Hamilton,Technician,shamilton,2114683579,08/19/2008 11:31:00
+10381,True,Pharmacist,Graham,Bobby,Bobby Graham,Pharmacist,bgraham,1781429063,10/13/2019 17:08:00
+10382,True,Nurse,Smith,Katelyn,Katelyn Smith,Staff Nurse,katelyn.smith,2848076592,12/07/2002 8:45:00
+10383,True,Physician,Sullivan,Joan,Joan Sullivan,Attending Physician,jsullivan,3514639821,01/29/2005 14:22:00
+10384,True,Pharmacist,Wallace,Dennis,Dennis Wallace,Pharmacist,dwallace,1681205374,03/25/2006 10:59:00
+10385,True,Nurse,Walker,Justin,Justin Walker,Charge Nurse,justin.walker,2747860195,05/21/2002 16:36:00
+10386,True,Nurse,Woods,Martha,Martha Woods,Staff Nurse,mwoods,3814527603,07/17/2018 12:13:00
+10387,True,Technician,Cole,Christopher,Christopher Cole,Technician,ccole,2081394756,09/10/2014 18:50:00
+10388,True,Pharmacist,West,Lois,Lois West,Pharmacist,lwest,1748062139,11/04/2001 9:27:00
+10389,False,Nurse,Jordan,Jonathan,Jonathan Jordan,Staff Nurse,jjordan,2814735920,12/28/2011 15:04:00
+10390,True,Physician,Owens,Julia,Julia Owens,Consultant,jowens2,3681490257,02/19/2001 11:41:00
+10391,True,Pharmacist,Reynolds,Stephanie,Stephanie Reynolds,Pharmacist,sreynolds,1548206983,04/15/2007 17:18:00
+10392,True,Nurse,Fisher,Harold,Harold Fisher,Charge Nurse,hfisher,2715039648,06/11/2013 8:55:00
+10393,True,Nurse,Ellis,Adam,Adam Ellis,Staff Nurse,aellis,3881674025,08/05/2004 14:32:00
+10394,True,Technician,Harrison,Norma,Norma Harrison,Technician,nharrison,2048295731,09/29/2019 10:09:00
+10395,False,Pharmacist,Gibson,Douglas,Douglas Gibson,Pharmacist,dgibson,1714852069,11/23/2015 16:46:00
+10396,True,Nurse,Garcia,Shannon,Shannon Garcia,Staff Nurse,shannon.garcia,2881507436,01/15/2004 12:23:00
+10397,True,Physician,Mcdonald,Amy,Amy Mcdonald,Attending Physician,amcdonald2,3748163920,03/11/2009 18:00:00
+10398,True,Pharmacist,Cruz,Billy,Billy Cruz,Pharmacist,bcruz,1615729084,05/07/2015 9:37:00
+10399,True,Nurse,Marshall,Marie,Marie Marshall,Charge Nurse,mmarshall,2782394657,07/03/2005 15:14:00
+10400,True,Nurse,Freeman,Patrick,Patrick Freeman,Staff Nurse,pfreeman,3849067120,08/27/2017 11:51:00
+10401,True,Technician,Wells,Diane,Diane Wells,Technician,dwells,2116450738,10/21/2012 17:28:00
+10402,True,Pharmacist,Webb,Jeremy,Jeremy Webb,Pharmacist,jwebb,1783629051,12/15/2005 8:05:00
+10403,True,Nurse,Simpson,Sharon,Sharon Simpson,Staff Nurse,ssimpson,2850174936,02/06/2015 14:42:00
+10404,True,Physician,Stevens,Russell,Russell Stevens,Consultant,rstevens,3716840259,04/02/2010 10:19:00
+10405,True,Pharmacist,Tucker,Debra,Debra Tucker,Pharmacist,dtucker2,1583405672,05/29/2006 16:56:00
+10406,True,Nurse,Porter,Catherine,Catherine Porter,Charge Nurse,cporter,2749981503,07/25/2005 12:33:00
+10407,False,Nurse,Hunter,Eugene,Eugene Hunter,Staff Nurse,ehunter,3816527094,09/18/2000 18:10:00
+10408,True,Technician,Hicks,Tyler,Tyler Hicks,Technician,thicks,2083690457,11/12/2011 9:47:00
+10409,False,Pharmacist,Crawford,Diana,Diana Crawford,Pharmacist,dcrawford2,1750236819,01/04/2000 15:24:00
+10410,False,Nurse,Coleman,Shawn,Shawn Coleman,Staff Nurse,shawn.coleman,2817054386,02/28/2001 11:01:00
+10411,True,Physician,Bell,Rodney,Rodney Bell,Attending Physician,rodney.bell,3683471092,04/26/2008 17:38:00
+10412,True,Pharmacist,Henry,Jack,Jack Henry,Pharmacist,jhenry,1620584073,06/22/2014 8:15:00
+10413,True,Nurse,Boyd,Rose,Rose Boyd,Charge Nurse,rboyd,2786391540,08/16/2000 14:52:00
+10414,True,Nurse,Mason,Carl,Carl Mason,Staff Nurse,cmason,3853076428,10/10/2013 10:29:00
+10415,True,Technician,Morales,Beverly,Beverly Morales,Technician,bmorales2,2120649581,12/04/2008 16:06:00
+10416,True,Pharmacist,Kennedy,Nathan,Nathan Kennedy,Pharmacist,nkennedy,1787203659,01/26/2008 12:43:00
+10417,True,Nurse,Dixon,Frances,Frances Dixon,Staff Nurse,fdixon,2854067192,03/22/2004 18:20:00
+10418,True,Physician,Ramos,Bobby,Bobby Ramos,Consultant,bramos,3720584136,05/18/2011 9:57:00
+10419,True,Pharmacist,Reyes,Joan,Joan Reyes,Pharmacist,jreyes,1587340925,07/14/2012 15:34:00
+10420,True,Nurse,Burns,Virginia,Virginia Burns,Charge Nurse,vburns2,2753892467,09/07/2018 11:11:00
+10421,True,Nurse,Gordon,Lawrence,Lawrence Gordon,Staff Nurse,lgordon2,3820157394,11/01/2012 17:48:00
+10422,True,Technician,Shaw,Ruth,Ruth Shaw,Technician,rshaw2,2087629503,12/25/2000 8:25:00
+10423,True,Pharmacist,Holmes,Roy,Roy Holmes,Pharmacist,rholmes2,1754081629,02/16/2019 14:02:00
+10424,True,Nurse,Rice,Ann,Ann Rice,Staff Nurse,arice2,2820536074,04/12/2008 10:39:00
+10425,True,Physician,Robertson,Howard,Howard Robertson,Attending Physician,hrobertson2,3687294851,06/08/2004 16:16:00
+10426,True,Pharmacist,Hunt,George,George Hunt,Pharmacist,ghunt,1623759482,08/04/2003 12:53:00
+10427,True,Nurse,Black,Teresa,Teresa Black,Charge Nurse,tblack,2790142658,09/28/2013 18:30:00
+10428,True,Nurse,Daniels,Jane,Jane Daniels,Staff Nurse,jdaniels2,3856970314,11/22/2009 9:07:00
+10429,True,Technician,Palmer,Peter,Peter Palmer,Technician,ppalmer2,2124385079,01/14/2017 15:44:00
+10430,True,Pharmacist,Mills,Ashley,Ashley Mills,Pharmacist,amills2,1791468536,03/10/2004 11:21:00
+10431,True,Nurse,Nichols,Wayne,Wayne Nichols,Staff Nurse,wnichols2,2857620194,05/06/2005 17:58:00
+10432,True,Physician,Grant,Gloria,Gloria Grant,Consultant,ggrant2,3724083957,07/02/2001 8:35:00
+10433,True,Pharmacist,Knight,Arthur,Arthur Knight,Pharmacist,aknight2,1590752083,08/26/2008 14:12:00
+10434,True,Nurse,Ferguson,Julie,Julie Ferguson,Charge Nurse,jferguson2,2757304619,10/20/2017 10:49:00
+10435,True,Nurse,Stone,Louis,Louis Stone,Staff Nurse,lstone2,3823496075,12/14/2006 16:26:00
+10436,True,Technician,Hawkins,Linda,Linda Hawkins,Technician,lhawkins2,2091037648,02/05/2018 12:03:00
+10437,True,Pharmacist,Dunn,Albert,Albert Dunn,Pharmacist,adunn3,1758609201,03/31/2005 18:40:00
+10438,True,Nurse,Perkins,Christine,Christine Perkins,Staff Nurse,cperkins2,2824751469,05/27/2019 9:17:00
+10439,True,Physician,Hudson,Jack,Jack Hudson,Attending Physician,jhudson2,3691084526,07/23/2016 15:54:00
+10440,True,Pharmacist,Reed,Donna,Donna Reed,Pharmacist,dreed2,1627549083,09/16/2004 11:31:00
+10441,False,Nurse,Murphy,Sharon,Sharon Murphy,Charge Nurse,smurphy2,2794063517,11/10/2001 17:08:00
+10442,True,Nurse,Cook,Raymond,Raymond Cook,Staff Nurse,rcook2,3860571294,01/02/2011 8:45:00
+10443,True,Technician,Rogers,Beverly,Beverly Rogers,Technician,brogers2,2127984650,02/26/2012 14:22:00
+10444,True,Pharmacist,Morgan,Frank,Frank Morgan,Pharmacist,fmorgan2,1795327408,04/24/2007 10:59:00
+10445,True,Nurse,Peterson,Ralph,Ralph Peterson,Staff Nurse,rpeterson3,2861490573,06/20/2011 16:36:00
+10446,True,Physician,Cooper,Sandra,Sandra Cooper,Consultant,scooper2,3728052916,08/14/2004 12:13:00
+10447,True,Pharmacist,Reed,Eugene,Eugene Reed,Pharmacist,ereed2,1664183079,10/08/2008 18:50:00
+10448,True,Nurse,Bailey,Ann,Ann Bailey,Charge Nurse,abailey2,2830657142,12/02/2016 9:27:00
+10449,True,Nurse,Richardson,Carl,Carl Richardson,Staff Nurse,crichardson2,3897420685,01/24/2000 15:04:00
+10450,True,Technician,Cox,Patricia,Patricia Cox,Technician,pcox3,2164508371,03/20/2015 11:41:00
+10451,False,Pharmacist,Howard,Larry,Larry Howard,Pharmacist,lhoward2,1731869054,05/16/2009 17:18:00
+10452,True,Nurse,Ward,Beverly,Beverly Ward,Staff Nurse,bward2,2798234567,07/12/2009 8:55:00
+10453,True,Physician,Long,Robert,Robert Long,Attending Physician,robert.long,3765041829,09/05/2016 14:32:00
+10454,True,Pharmacist,Torres,Eugene,Eugene Torres,Pharmacist,etorres2,1632574093,10/31/2004 10:09:00
+10455,True,Nurse,Flores,Gerald,Gerald Flores,Charge Nurse,gflores2,2699807456,12/25/2009 16:46:00
+10456,True,Nurse,Simmons,Betty,Betty Simmons,Staff Nurse,bsimmons2,3832640175,02/14/2002 12:23:00
+10457,True,Technician,Foster,Willie,Willie Foster,Technician,wfoster2,2166285039,04/10/2016 18:00:00
+10458,True,Pharmacist,Gonzales,Julia,Julia Gonzales,Pharmacist,jgonzales2,1798451607,06/06/2017 9:37:00
+10459,True,Nurse,Bryant,Harold,Harold Bryant,Staff Nurse,hbryant2,2865094823,08/02/2008 15:14:00
+10460,True,Physician,Alexander,Marilyn,Marilyn Alexander,Consultant,malexander2,3731567489,09/26/2015 11:51:00
+10461,True,Pharmacist,Russell,Johnny,Johnny Russell,Pharmacist,jrussell2,1668230954,11/20/2018 17:28:00
+10462,False,Nurse,Griffin,Dorothy,Dorothy Griffin,Charge Nurse,dgriffin2,2834756081,01/12/2002 8:05:00
+10463,True,Nurse,Diaz,Carl,Carl Diaz,Staff Nurse,cdiaz2,3900283567,03/08/2008 14:42:00
+10464,True,Technician,Hayes,Nancy,Nancy Hayes,Technician,nhayes2,2173649250,05/04/2010 10:19:00
+10465,True,Pharmacist,Myers,Roger,Roger Myers,Pharmacist,rmyers2,1840175693,06/30/2010 16:56:00
+10466,True,Nurse,Edwards,Megan,Megan Edwards,Staff Nurse,megan.edwards,2707429816,08/24/2006 12:33:00
+10467,True,Physician,Ford,Helen,Helen Ford,Attending Physician,hford2,3773986042,10/18/2002 18:10:00
+10468,True,Pharmacist,Hamilton,Frank,Frank Hamilton,Pharmacist,fhamilton2,1635210789,12/12/2009 9:47:00
+10469,True,Nurse,Graham,Susan,Susan Graham,Charge Nurse,sgraham2,2801675934,02/03/2019 15:24:00
+10470,True,Nurse,Sullivan,Bobby,Bobby Sullivan,Staff Nurse,bsullivan2,3868240157,03/29/2004 11:01:00
+10471,True,Technician,Wallace,Joan,Joan Wallace,Technician,jwallace3,2140896523,05/25/2003 17:38:00
+10472,True,Pharmacist,Woods,Dennis,Dennis Woods,Pharmacist,dwoods2,1807452396,07/21/2004 8:15:00
+10473,True,Nurse,Cole,Martha,Martha Cole,Staff Nurse,mcole2,2774018659,09/14/2005 14:52:00
+10474,True,Physician,Bowman,Matthew,Matthew Bowman,Consultant,matthew.bowman,3840573012,11/08/2019 10:29:00
+10475,True,Pharmacist,West,Christopher,Christopher West,Pharmacist,cwest2,1673695248,01/01/2005 16:06:00
+10476,False,Nurse,Jordan,Lois,Lois Jordan,Charge Nurse,ljordan2,2840127583,02/25/2010 12:43:00
+10477,True,Nurse,Owens,Jonathan,Jonathan Owens,Staff Nurse,jowens3,3906754129,04/23/2019 18:20:00
+10478,True,Technician,Reynolds,Julia,Julia Reynolds,Technician,jreynolds2,2177408965,06/19/2002 9:57:00
+10479,True,Pharmacist,Fisher,Stephanie,Stephanie Fisher,Pharmacist,sfisher2,1843962570,08/13/2002 15:34:00
+10480,True,Nurse,Ellis,Harold,Harold Ellis,Staff Nurse,hellis2,2810635194,10/07/2004 11:11:00
+10481,True,Physician,Harrison,Judith,Judith Harrison,Attending Physician,jharrison2,3777201486,12/01/2014 17:48:00
+10482,True,Pharmacist,Gibson,Adam,Adam Gibson,Pharmacist,agibson2,1644578329,01/23/2014 8:25:00
+10483,True,Nurse,Mcdonald,Norma,Norma Mcdonald,Charge Nurse,nmcdonald2,2811096752,03/19/2012 14:02:00
+10484,True,Nurse,Cruz,Douglas,Douglas Cruz,Staff Nurse,dcruz2,3873469815,05/15/2012 10:39:00
+10485,True,Technician,Marshall,Amy,Amy Marshall,Technician,amarshall2,2180724368,07/11/2015 16:16:00
+10486,True,Pharmacist,Freeman,Billy,Billy Freeman,Pharmacist,bfreeman2,1847305921,09/04/2015 12:53:00
+10487,True,Nurse,Wells,Marie,Marie Wells,Staff Nurse,mwells2,2814572406,10/29/2012 18:30:00
+10488,True,Physician,Webb,Patrick,Patrick Webb,Consultant,pwebb2,3740825693,12/23/2018 9:07:00
+10489,True,Pharmacist,Simpson,Diane,Diane Simpson,Pharmacist,dsimpson2,1681460257,02/12/2010 15:44:00
+10490,True,Nurse,Stevens,Jeremy,Jeremy Stevens,Charge Nurse,jstevens2,2848017534,04/08/2012 11:21:00
+10491,False,Nurse,Tucker,Sharon,Sharon Tucker,Staff Nurse,stucker2,3905673820,06/04/2015 17:58:00
+10492,False,Technician,Porter,Russell,Russell Porter,Technician,rporter2,2215849067,07/30/2006 8:35:00
+10493,True,Pharmacist,Smith,Nancy,Nancy Smith,Pharmacist,nancy.smith,1782563914,09/23/2001 14:12:00
+10494,True,Nurse,Johnson,Marvin,Marvin Johnson,Staff Nurse,marvin.johnson,2849170758,11/17/2011 10:49:00
+10495,True,Physician,Hunter,Debra,Debra Hunter,Attending Physician,dhunter2,3772495083,01/09/2016 16:26:00
+10496,False,Pharmacist,Hicks,Catherine,Catherine Hicks,Pharmacist,chicks2,1649028571,03/05/2014 12:03:00
+10497,True,Nurse,Crawford,Eugene,Eugene Crawford,Charge Nurse,ecrawford2,2815694027,05/01/2002 18:40:00
+10498,False,Nurse,Henry,Tyler,Tyler Henry,Staff Nurse,thenry2,3881056743,06/27/2002 9:17:00
+10499,True,Technician,Boyd,Diana,Diana Boyd,Technician,dboyd2,2182470596,08/21/2017 15:54:00
+10500,True,Pharmacist,Mason,Jack,Jack Mason,Pharmacist,jmason2,1817389405,10/15/2019 11:31:00

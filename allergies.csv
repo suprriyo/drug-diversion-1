@@ -1,0 +1,1353 @@
+allergy_id,person_id,substance_type,reaction_class,allergy,severity,source_identifier,vocabulary,vocabulary_term,status,source_of_info,documented_dt_tm
+1,1712,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2023-08-03 18:32:36
+2,4302,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-02-11 00:31:39
+3,1764,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2023-07-09 00:50:47
+4,1658,Drug,Allergy,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Inactive,Clinical Documentation,2025-06-03 02:53:46
+5,2722,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2025-06-18 19:06:00
+6,934,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2023-10-10 04:33:34
+7,2468,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2021-07-06 05:32:15
+8,2023,Food,Allergy,Eggs,Mild,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2020-01-07 11:39:15
+9,2744,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Inactive,Clinical Documentation,2025-02-09 14:03:28
+10,3235,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2021-10-10 19:28:41
+11,1405,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2022-07-30 17:18:01
+12,2835,Food,Allergy,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Inactive,Clinical Documentation,2023-03-14 14:41:55
+13,3344,Food,Allergy,Milk,Life Threatening,425525006,SNOMED CT,SNOMED CT!425525006,Inactive,Clinical Documentation,2023-02-24 03:47:46
+14,2326,Drug,Intolerance,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2022-01-14 06:12:46
+15,616,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2025-06-26 03:00:54
+16,2477,Drug,Intolerance,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2024-01-02 15:33:28
+17,2315,Drug,Allergy,Metformin,Life Threatening,6809,RxNorm,RxNorm!6809,Inactive,Clinical Documentation,2024-12-23 23:07:53
+18,4404,Food,Intolerance,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2022-10-20 21:50:20
+19,373,Drug,Allergy,Metformin,Life Threatening,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2024-08-26 21:38:42
+20,728,Drug,Allergy,Penicillin,Severe,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2020-10-10 07:47:53
+21,1383,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2024-03-21 00:46:46
+22,2615,Drug,Adverse Reaction,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2025-07-04 17:23:10
+23,1164,Drug,Intolerance,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Inactive,Clinical Documentation,2025-06-10 23:54:56
+24,65,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2024-09-01 10:57:17
+25,199,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2020-06-27 04:51:57
+26,2366,Drug,Intolerance,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2025-01-27 15:29:22
+27,3334,Drug,Intolerance,Amoxicillin,Moderate,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2024-05-01 09:12:08
+28,906,Food,Allergy,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2024-01-09 07:20:33
+29,4992,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Inactive,Clinical Documentation,2024-07-21 21:26:46
+30,4615,Drug,Allergy,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Inactive,Clinical Documentation,2021-08-29 12:40:31
+31,1966,Drug,Allergy,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2024-09-27 08:47:20
+32,1289,Drug,Intolerance,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2024-02-15 10:52:48
+33,3609,Food,Intolerance,Eggs,Moderate,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2024-04-10 11:40:08
+34,2146,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Active,Clinical Documentation,2021-09-01 21:01:06
+35,1983,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2024-05-30 13:05:33
+36,3416,Drug,Adverse Reaction,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2022-09-17 21:14:05
+37,2584,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2025-03-16 14:58:39
+38,4640,Drug,Adverse Reaction,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2025-07-18 03:47:25
+39,2833,Drug,Allergy,Codeine,Life Threatening,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-06-07 22:28:35
+40,3167,Drug,Intolerance,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-03-08 04:25:21
+41,2498,Drug,Allergy,Contrast media (Iodine),Mild,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2024-12-24 22:06:57
+42,4112,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2025-01-11 07:22:31
+43,4048,Food,Allergy,Milk,Life Threatening,425525006,SNOMED CT,SNOMED CT!425525006,Inactive,Clinical Documentation,2022-08-19 11:07:28
+44,2695,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-07-18 10:12:21
+45,3473,Drug,Allergy,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2024-11-02 10:27:04
+46,951,Drug,Allergy,Penicillin,Moderate,7980,RxNorm,RxNorm!7980,Inactive,Clinical Documentation,2024-05-29 02:58:48
+47,4442,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2021-10-31 22:45:13
+48,3907,Food,Allergy,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2020-03-27 14:21:06
+49,1734,Food,Intolerance,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2023-07-26 00:16:41
+50,3588,Drug,Intolerance,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2024-08-16 19:51:33
+51,3455,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2025-02-24 21:01:22
+52,3194,Food,Allergy,Tree nuts,Moderate,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2022-04-22 05:36:30
+53,4258,Environmental,Allergy,Pet dander,Moderate,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2023-06-03 00:20:03
+54,4160,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2025-06-26 17:50:34
+55,4176,Drug,Allergy,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2024-10-12 04:33:39
+56,3655,Drug,Allergy,Morphine,Life Threatening,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2021-02-02 03:47:25
+57,3069,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-10-10 08:55:55
+58,4496,Drug,Intolerance,Metformin,Moderate,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2024-07-29 03:14:44
+59,4086,Drug,Intolerance,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2024-04-10 13:24:37
+60,3248,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2022-10-30 17:21:00
+61,3855,Food,Allergy,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2024-09-20 22:21:35
+62,1329,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2021-02-17 17:23:50
+63,2642,Drug,Allergy,Ciprofloxacin,Life Threatening,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2023-07-14 04:06:04
+64,4366,Drug,Allergy,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2023-05-26 01:18:59
+65,4011,Drug,Allergy,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2023-08-13 07:16:29
+66,836,Food,Allergy,Peanuts,Severe,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2020-09-23 22:02:54
+67,2130,Food,Allergy,Peanuts,Life Threatening,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2025-02-12 11:01:20
+68,15,Food,Allergy,Shellfish,Moderate,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2024-08-03 05:02:17
+69,2221,Food,Intolerance,Eggs,Moderate,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2021-10-20 21:43:21
+70,860,Drug,Intolerance,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2022-06-06 08:19:58
+71,3908,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2025-06-17 03:37:19
+72,2161,Drug,Adverse Reaction,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2024-03-29 16:41:07
+73,867,Drug,Adverse Reaction,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2022-04-07 13:04:22
+74,4753,Environmental,Allergy,Pollen,Moderate,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2024-10-02 05:15:54
+75,1344,Drug,Allergy,Lisinopril,Severe,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2020-03-16 23:16:28
+76,1752,Drug,Adverse Reaction,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2024-05-26 02:26:06
+77,3500,Drug,Allergy,Amoxicillin,Life Threatening,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2024-05-11 20:30:32
+78,1938,Food,Intolerance,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2023-06-02 08:13:42
+79,4368,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2023-03-27 14:28:17
+80,2260,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-02-04 10:29:12
+81,4438,Drug,Allergy,Amoxicillin,Moderate,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2021-04-16 14:53:40
+82,2412,Drug,Allergy,Penicillin,Moderate,7980,RxNorm,RxNorm!7980,Inactive,Clinical Documentation,2023-12-24 23:22:13
+83,172,Food,Allergy,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2025-03-21 19:20:02
+84,1168,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2020-02-19 01:06:56
+85,1373,Food,Allergy,Tree nuts,Life Threatening,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2022-07-19 06:28:15
+86,3879,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2021-06-19 01:26:51
+87,64,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2020-12-18 21:11:20
+88,1048,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2025-02-21 07:02:23
+89,3388,Food,Allergy,Peanuts,Life Threatening,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2023-08-11 23:39:04
+90,3876,Drug,Intolerance,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2020-10-13 13:01:12
+91,4051,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2020-02-19 06:41:36
+92,4999,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2024-08-15 02:35:02
+93,1971,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Inactive,Clinical Documentation,2022-07-14 22:57:07
+94,4981,Drug,Allergy,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2022-06-28 07:37:28
+95,3881,Drug,Intolerance,Metformin,Moderate,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2021-05-04 23:51:53
+96,1220,Food,Allergy,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-10-28 14:18:13
+97,396,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-07-30 13:14:06
+98,3803,Drug,Allergy,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2020-07-27 00:16:30
+99,774,Drug,Allergy,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Inactive,Clinical Documentation,2024-11-25 20:21:59
+100,163,Drug,Adverse Reaction,Aspirin,Severe,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2023-10-21 02:52:42
+101,1448,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2022-10-31 12:32:56
+102,3412,Drug,Allergy,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Inactive,Clinical Documentation,2020-03-03 00:07:14
+103,977,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-11-22 09:29:22
+104,3124,Food,Allergy,Milk,Moderate,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-05-25 16:11:02
+105,3775,Drug,Intolerance,Metformin,Moderate,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2024-03-03 00:04:11
+106,3390,Food,Intolerance,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2024-03-04 15:27:39
+107,198,Environmental,Allergy,Latex,Moderate,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2021-03-31 02:08:31
+108,4893,Drug,Intolerance,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Inactive,Clinical Documentation,2025-02-04 20:43:13
+109,2037,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2022-11-20 04:19:11
+110,3730,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2020-11-17 00:00:06
+111,4585,Drug,Adverse Reaction,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2022-08-16 20:33:00
+112,2430,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2020-04-02 10:57:44
+113,314,Drug,Adverse Reaction,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2024-05-07 09:35:25
+114,4803,Food,Allergy,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-06-01 09:34:42
+115,4692,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Inactive,Clinical Documentation,2025-02-26 02:56:18
+116,1391,Food,Allergy,Eggs,Moderate,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2024-04-29 13:56:11
+117,4914,Drug,Allergy,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2024-10-20 01:19:21
+118,384,Food,Allergy,Peanuts,Severe,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2022-09-29 01:25:50
+119,4689,Drug,Allergy,Penicillin,Moderate,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2024-12-13 11:15:34
+120,4735,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-10-15 02:10:42
+121,1232,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-11-14 22:07:54
+122,3091,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2021-10-25 23:50:21
+123,1742,Drug,Allergy,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2023-06-23 01:01:04
+124,2323,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2021-11-01 11:27:35
+125,1854,Drug,Allergy,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2024-11-29 18:32:45
+126,4827,Drug,Allergy,Penicillin,Life Threatening,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2025-04-15 08:54:57
+127,785,Food,Intolerance,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2024-08-12 09:32:02
+128,67,Drug,Allergy,Metformin,Life Threatening,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2020-05-23 22:52:48
+129,1572,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-06-07 06:08:45
+130,2185,Food,Allergy,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2024-08-04 05:04:40
+131,4278,Food,Allergy,Eggs,Mild,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2022-09-04 00:02:33
+132,1017,Food,Allergy,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2024-05-25 12:28:46
+133,3526,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-06-25 23:12:23
+134,784,Food,Intolerance,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-05-09 05:13:17
+135,3816,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2021-12-10 12:52:50
+136,1950,Food,Allergy,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2025-05-10 23:04:35
+137,369,Drug,Allergy,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2021-11-19 19:39:37
+138,3270,Food,Allergy,Eggs,Life Threatening,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2024-08-26 01:17:56
+139,3878,Food,Allergy,Fish,Severe,102264005,SNOMED CT,SNOMED CT!102264005,Inactive,Clinical Documentation,2025-04-05 18:58:30
+140,1231,Food,Allergy,Shellfish,Life Threatening,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2023-08-14 22:53:37
+141,3734,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2025-03-16 11:33:40
+142,1634,Environmental,Allergy,Latex,Life Threatening,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2023-06-02 09:25:25
+143,1922,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2022-07-06 10:24:54
+144,3620,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2025-05-18 13:54:07
+145,783,Drug,Adverse Reaction,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2022-10-26 04:36:57
+146,4454,Drug,Allergy,Penicillin,Life Threatening,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2023-04-07 17:43:24
+147,3380,Food,Allergy,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-02-25 17:00:02
+148,2523,Food,Intolerance,Eggs,Mild,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2021-08-05 10:30:23
+149,3658,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2023-10-18 21:59:32
+150,3474,Drug,Allergy,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Inactive,Clinical Documentation,2024-09-29 05:25:55
+151,4891,Food,Intolerance,Shellfish,Moderate,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2024-03-25 22:04:57
+152,2563,Food,Allergy,Wheat,Life Threatening,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2024-09-21 17:59:20
+153,4587,Food,Allergy,Wheat,Life Threatening,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2021-09-07 15:26:02
+154,2353,Food,Intolerance,Eggs,Moderate,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2025-05-22 20:53:29
+155,1696,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2025-02-27 16:36:40
+156,3722,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2025-01-02 12:25:03
+157,3504,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2023-11-25 16:41:44
+158,2637,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2021-09-24 17:36:01
+159,341,Drug,Allergy,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2024-01-18 10:06:54
+160,3992,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2024-07-06 19:43:46
+161,4393,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2023-07-20 06:00:46
+162,2059,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2020-06-23 05:39:55
+163,2305,Food,Intolerance,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2023-04-08 19:31:02
+164,3318,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-09-26 18:22:11
+165,481,Drug,Intolerance,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-06-03 11:38:58
+166,155,Food,Allergy,Fish,Mild,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2020-02-08 15:39:52
+167,431,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2025-06-10 06:28:11
+168,2986,Drug,Intolerance,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2021-02-16 11:22:42
+169,1885,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-05-14 12:40:13
+170,4312,Drug,Intolerance,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2025-04-21 23:46:24
+171,2918,Drug,Allergy,Penicillin,Moderate,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2020-01-22 06:53:36
+172,3208,Drug,Allergy,Contrast media (Iodine),Mild,81009,RxNorm,RxNorm!81009,Inactive,Clinical Documentation,2024-06-06 18:39:47
+173,3896,Food,Allergy,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2025-07-14 08:38:50
+174,2639,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2020-11-05 10:51:06
+175,2956,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2023-10-19 15:45:16
+176,266,Drug,Allergy,Morphine,Moderate,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2023-04-09 17:40:08
+177,1596,Food,Allergy,Eggs,Mild,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2022-08-25 16:47:09
+178,2113,Drug,Allergy,Morphine,Severe,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2023-08-03 03:44:00
+179,2886,Food,Allergy,Milk,Moderate,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-07-27 22:02:53
+180,1760,Food,Intolerance,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2022-09-22 18:38:28
+181,2457,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-06-18 22:15:33
+182,1693,Drug,Allergy,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2024-08-23 10:03:59
+183,2017,Drug,Allergy,Contrast media (Iodine),Mild,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2025-03-22 16:43:15
+184,433,Drug,Allergy,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2023-02-28 06:14:42
+185,2219,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2025-03-01 13:37:51
+186,1899,Food,Allergy,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2025-06-27 19:22:06
+187,405,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2024-12-26 08:24:19
+188,4192,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2022-11-09 06:37:26
+189,143,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Inactive,Clinical Documentation,2024-05-29 09:50:57
+190,3359,Drug,Allergy,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-04-27 10:41:02
+191,3115,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2021-09-09 02:17:01
+192,376,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-11-03 13:12:20
+193,611,Drug,Intolerance,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2025-01-25 01:44:35
+194,1590,Food,Intolerance,Eggs,Mild,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2025-02-23 20:01:06
+195,4553,Food,Allergy,Wheat,Life Threatening,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2024-01-14 01:06:37
+196,1093,Food,Allergy,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2022-06-19 19:00:31
+197,2698,Drug,Allergy,Metformin,Severe,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2024-05-05 10:16:46
+198,2359,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2021-07-26 15:50:47
+199,3912,Food,Allergy,Shellfish,Moderate,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2023-06-19 22:16:23
+200,4023,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2025-05-26 02:14:53
+201,1919,Food,Allergy,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2024-07-13 19:19:49
+202,2090,Drug,Allergy,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2025-07-04 14:17:45
+203,4906,Environmental,Allergy,Latex,Life Threatening,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2021-08-25 00:08:45
+204,3893,Environmental,Allergy,Latex,Life Threatening,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2025-03-14 07:45:58
+205,1717,Environmental,Allergy,Pet dander,Moderate,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2023-12-28 16:04:33
+206,1888,Drug,Adverse Reaction,Aspirin,Severe,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2025-03-07 19:04:30
+207,2119,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2021-05-19 06:31:54
+208,1024,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Inactive,Clinical Documentation,2024-08-19 21:43:12
+209,2258,Environmental,Allergy,Latex,Severe,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2024-07-27 01:10:22
+210,23,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-06-03 05:33:14
+211,1642,Food,Allergy,Peanuts,Severe,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2024-07-06 19:52:07
+212,2767,Drug,Allergy,Aspirin,Moderate,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2020-08-08 02:09:17
+213,4833,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Inactive,Clinical Documentation,2024-11-30 03:03:05
+214,1883,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2020-03-27 14:40:15
+215,4475,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2022-06-20 05:22:30
+216,2050,Food,Intolerance,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2024-05-11 07:46:02
+217,1671,Drug,Allergy,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Inactive,Clinical Documentation,2024-02-24 12:37:41
+218,1445,Drug,Allergy,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2024-01-23 15:10:01
+219,1253,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Inactive,Clinical Documentation,2022-12-07 19:55:58
+220,1730,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2025-02-03 17:27:04
+221,2781,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2024-04-08 03:34:13
+222,4345,Drug,Allergy,Aspirin,Moderate,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2024-04-16 13:52:40
+223,3330,Food,Intolerance,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2023-12-21 05:07:58
+224,4479,Food,Allergy,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2023-08-26 21:06:46
+225,2738,Drug,Intolerance,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2024-09-17 04:11:16
+226,890,Drug,Allergy,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2023-10-30 18:24:26
+227,1061,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-09-25 13:52:42
+228,4901,Food,Allergy,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2023-12-30 12:07:38
+229,3497,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-07-12 10:23:32
+230,830,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2022-10-24 02:28:11
+231,1514,Drug,Allergy,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2025-06-09 06:16:43
+232,2602,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-03-06 11:30:29
+233,2403,Drug,Intolerance,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2022-04-26 21:03:00
+234,3956,Food,Allergy,Wheat,Moderate,412071004,SNOMED CT,SNOMED CT!412071004,Inactive,Clinical Documentation,2025-03-05 21:10:53
+235,1620,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2024-07-26 16:55:07
+236,3742,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Inactive,Clinical Documentation,2025-04-17 05:39:10
+237,3630,Drug,Allergy,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-01-27 22:56:53
+238,2682,Food,Intolerance,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2025-03-08 21:20:50
+239,3708,Drug,Allergy,Sulfonamides,Severe,10180,RxNorm,RxNorm!10180,Inactive,Clinical Documentation,2024-10-15 16:37:52
+240,1343,Food,Intolerance,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Inactive,Clinical Documentation,2020-05-20 13:13:36
+241,1520,Drug,Adverse Reaction,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2025-04-15 05:20:08
+242,4915,Food,Allergy,Eggs,Moderate,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2024-09-29 02:21:24
+243,3384,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2023-03-09 22:10:46
+244,1647,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Inactive,Clinical Documentation,2025-05-23 10:38:23
+245,2726,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2022-08-09 19:31:24
+246,4064,Food,Allergy,Peanuts,Severe,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2020-01-06 01:16:01
+247,2084,Food,Intolerance,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2023-08-03 12:21:19
+248,2460,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Inactive,Clinical Documentation,2025-01-12 15:24:03
+249,625,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-10-04 12:36:06
+250,1894,Drug,Intolerance,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2024-05-10 18:47:34
+251,4611,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2021-11-25 13:10:43
+252,1533,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2022-11-11 12:48:38
+253,1137,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-08-29 14:57:20
+254,2094,Drug,Intolerance,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2024-10-04 13:30:45
+255,4744,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-06-22 05:22:25
+256,265,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2024-08-23 03:40:13
+257,1479,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2025-03-25 14:32:21
+258,1513,Food,Intolerance,Fish,Mild,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2024-01-24 13:44:07
+259,4264,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2024-12-18 13:21:43
+260,960,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2020-06-05 15:43:54
+261,3096,Drug,Intolerance,Aspirin,Moderate,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2024-11-21 19:08:15
+262,2281,Drug,Allergy,Contrast media (Iodine),Life Threatening,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2021-01-31 14:54:50
+263,2123,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-10-12 19:59:13
+264,3756,Drug,Intolerance,Metformin,Moderate,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2024-10-22 15:04:53
+265,574,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2025-02-02 09:04:03
+266,1451,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2022-07-24 19:03:24
+267,2671,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Active,Clinical Documentation,2024-09-23 11:04:18
+268,3351,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2025-05-01 06:57:48
+269,4881,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-10-04 10:35:00
+270,2302,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2024-08-19 09:08:56
+271,3650,Drug,Adverse Reaction,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2024-10-23 00:15:50
+272,3584,Drug,Allergy,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2025-03-12 14:54:28
+273,4187,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2024-09-09 17:24:52
+274,4656,Food,Allergy,Peanuts,Severe,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2023-01-11 19:54:49
+275,2051,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2025-02-09 00:37:23
+276,3768,Food,Intolerance,Milk,Moderate,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2023-07-01 11:22:01
+277,4185,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-10-24 13:53:34
+278,1951,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2022-09-22 07:16:27
+279,2654,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-07-05 08:56:27
+280,3748,Drug,Allergy,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2020-06-12 11:02:37
+281,1512,Drug,Adverse Reaction,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2021-07-05 12:35:59
+282,3186,Drug,Intolerance,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2022-10-06 05:56:26
+283,3670,Drug,Allergy,Metformin,Life Threatening,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2025-07-01 04:34:32
+284,577,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Inactive,Clinical Documentation,2020-03-12 11:19:53
+285,986,Drug,Allergy,Metformin,Life Threatening,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2025-06-22 04:06:26
+286,3272,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-06-11 17:19:42
+287,1075,Food,Allergy,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2023-06-18 07:32:01
+288,4548,Food,Intolerance,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2025-01-09 04:16:24
+289,1715,Drug,Allergy,Metformin,Life Threatening,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2024-12-10 06:49:36
+290,4486,Drug,Intolerance,Morphine,Mild,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2023-12-15 07:47:03
+291,1201,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2021-10-26 17:52:53
+292,1385,Drug,Intolerance,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2021-01-02 19:07:50
+293,4100,Drug,Intolerance,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Inactive,Clinical Documentation,2020-06-01 18:45:19
+294,4009,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2025-03-15 15:14:05
+295,2286,Food,Allergy,Wheat,Moderate,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2025-02-25 04:15:09
+296,653,Food,Allergy,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2020-11-28 10:30:36
+297,347,Drug,Allergy,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2025-05-08 03:52:03
+298,426,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-12-16 21:37:12
+299,156,Drug,Allergy,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2024-02-17 13:55:27
+300,4762,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2022-08-30 07:42:05
+301,2826,Drug,Intolerance,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2025-01-18 02:38:37
+302,838,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2025-03-28 16:51:37
+303,1304,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2023-12-30 23:51:37
+304,3242,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2020-05-15 23:58:35
+305,3483,Drug,Allergy,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2022-11-28 09:58:41
+306,4179,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Inactive,Clinical Documentation,2025-03-20 21:25:43
+307,337,Drug,Adverse Reaction,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2025-04-29 16:07:49
+308,1063,Drug,Allergy,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-10-07 22:26:36
+309,2579,Food,Allergy,Milk,Severe,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-08-11 21:29:33
+310,2131,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Inactive,Clinical Documentation,2024-10-15 08:14:51
+311,2770,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Inactive,Clinical Documentation,2022-08-03 01:27:40
+312,1369,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-01-04 01:06:18
+313,2298,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2025-03-04 13:02:30
+314,2949,Drug,Allergy,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2024-11-18 19:16:38
+315,3809,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2024-11-18 08:07:59
+316,2163,Food,Intolerance,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2023-03-11 07:53:14
+317,4071,Food,Allergy,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Inactive,Clinical Documentation,2023-07-02 05:41:39
+318,318,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2025-06-05 02:52:27
+319,2989,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Inactive,Clinical Documentation,2021-03-28 03:50:02
+320,3149,Drug,Intolerance,Morphine,Mild,7052,RxNorm,RxNorm!7052,Inactive,Clinical Documentation,2024-10-01 15:59:16
+321,2424,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-04-25 01:51:43
+322,2054,Food,Allergy,Milk,Moderate,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2025-07-08 02:54:29
+323,2822,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-11-13 21:15:48
+324,1450,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-01-15 11:29:09
+325,2819,Food,Intolerance,Fish,Mild,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2024-12-12 04:55:29
+326,3841,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2024-11-29 21:59:22
+327,2441,Drug,Allergy,Codeine,Severe,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2021-12-24 00:42:40
+328,3161,Drug,Allergy,Sulfonamides,Life Threatening,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2022-01-09 09:02:20
+329,4158,Environmental,Allergy,Pollen,Moderate,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2023-12-14 02:00:06
+330,3032,Environmental,Allergy,Pet dander,Moderate,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2023-05-19 13:07:35
+331,2472,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-01-29 02:33:54
+332,1016,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Inactive,Clinical Documentation,2023-10-26 18:30:38
+333,1822,Food,Allergy,Fish,Mild,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2025-04-05 21:14:04
+334,1118,Drug,Allergy,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Inactive,Clinical Documentation,2023-06-16 04:29:52
+335,4020,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Inactive,Clinical Documentation,2024-09-08 20:05:00
+336,811,Food,Allergy,Milk,Life Threatening,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2025-07-18 02:13:44
+337,4941,Drug,Allergy,Contrast media (Iodine),Mild,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2025-07-02 09:15:45
+338,2450,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-02-10 20:16:37
+339,2304,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-05-15 14:50:49
+340,3259,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-08-23 09:16:42
+341,3890,Food,Intolerance,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2022-12-30 01:33:11
+342,4515,Drug,Adverse Reaction,Aspirin,Moderate,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2023-04-15 17:02:24
+343,581,Food,Allergy,Milk,Severe,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2025-04-22 22:05:27
+344,4337,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2023-09-23 19:40:56
+345,2561,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2020-04-28 00:34:28
+346,3517,Drug,Allergy,Penicillin,Life Threatening,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2021-03-16 15:00:35
+347,2247,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2021-04-19 05:27:15
+348,941,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-06-15 13:59:21
+349,572,Food,Intolerance,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2022-05-19 14:05:17
+350,4083,Food,Allergy,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2021-04-07 06:40:18
+351,4301,Environmental,Allergy,Dust mites,Moderate,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2022-11-15 14:26:35
+352,2398,Food,Allergy,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Inactive,Clinical Documentation,2025-07-14 13:39:31
+353,2103,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2024-07-01 03:07:17
+354,3849,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-10-30 01:21:34
+355,3994,Drug,Allergy,Ciprofloxacin,Severe,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2021-10-19 02:41:19
+356,3778,Food,Allergy,Tree nuts,Moderate,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2020-06-01 11:56:21
+357,16,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-05-08 10:31:45
+358,4279,Drug,Allergy,Penicillin,Life Threatening,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2023-03-16 17:51:48
+359,575,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2022-08-28 03:41:48
+360,3939,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-11-16 05:31:57
+361,4850,Drug,Allergy,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2025-02-04 09:34:43
+362,1892,Food,Allergy,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2024-10-18 05:32:32
+363,2047,Food,Allergy,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2024-09-16 18:43:53
+364,2011,Environmental,Allergy,Dust mites,Moderate,232347008,SNOMED CT,SNOMED CT!232347008,Inactive,Clinical Documentation,2023-09-25 12:38:02
+365,201,Food,Allergy,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2023-03-21 12:00:21
+366,1880,Drug,Intolerance,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Inactive,Clinical Documentation,2025-01-25 22:48:41
+367,531,Drug,Allergy,Ciprofloxacin,Life Threatening,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2023-12-30 16:55:00
+368,4036,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-12-14 17:39:51
+369,2894,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2024-12-18 19:40:42
+370,4501,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-01-20 03:08:54
+371,746,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2021-04-09 06:32:37
+372,2290,Food,Allergy,Milk,Moderate,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-10-16 19:50:17
+373,1711,Drug,Allergy,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2021-01-13 20:27:06
+374,4396,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2021-10-25 16:37:57
+375,3567,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2021-09-26 22:59:35
+376,2885,Drug,Allergy,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2023-10-07 18:01:33
+377,3503,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2023-11-03 21:22:34
+378,4498,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2025-04-04 13:13:31
+379,2295,Environmental,Allergy,Pollen,Moderate,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2024-05-15 00:19:39
+380,3966,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-12-23 18:37:43
+381,4621,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-06-06 13:43:53
+382,4738,Drug,Intolerance,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2023-12-06 09:44:13
+383,3084,Drug,Allergy,Penicillin,Moderate,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2025-06-13 05:08:09
+384,2896,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2024-04-22 21:58:00
+385,649,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2023-10-17 04:38:43
+386,707,Drug,Allergy,Codeine,Life Threatening,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-06-12 18:27:48
+387,3463,Food,Allergy,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Inactive,Clinical Documentation,2025-05-05 11:41:51
+388,3286,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Active,Clinical Documentation,2024-03-10 08:43:24
+389,4995,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-07-02 17:55:59
+390,4106,Environmental,Allergy,Pollen,Moderate,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2024-10-27 09:40:34
+391,270,Drug,Allergy,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2024-12-11 00:09:02
+392,1035,Drug,Allergy,Aspirin,Moderate,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2023-07-21 02:05:38
+393,3744,Drug,Allergy,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2025-02-09 05:48:43
+394,4311,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-10-02 13:52:31
+395,351,Drug,Adverse Reaction,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2024-12-13 23:59:22
+396,2428,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2025-06-20 23:59:07
+397,854,Food,Allergy,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2024-09-23 07:18:54
+398,1256,Drug,Adverse Reaction,Aspirin,Severe,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2023-04-24 03:28:56
+399,1698,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2023-10-26 15:58:07
+400,1206,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2023-02-13 17:04:29
+401,4953,Food,Allergy,Eggs,Mild,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2021-05-27 11:51:48
+402,244,Food,Allergy,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2022-09-18 21:49:51
+403,1166,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2020-12-04 23:12:18
+404,2310,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-06-01 09:38:10
+405,4832,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2020-12-08 09:18:42
+406,195,Food,Intolerance,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2022-09-09 03:12:51
+407,4798,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-06-11 07:20:38
+408,38,Drug,Allergy,Aspirin,Severe,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2024-07-08 01:59:53
+409,1538,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2023-12-27 03:40:59
+410,3677,Food,Allergy,Fish,Mild,102264005,SNOMED CT,SNOMED CT!102264005,Inactive,Clinical Documentation,2021-07-01 11:34:05
+411,2897,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2021-08-13 03:26:08
+412,3621,Food,Allergy,Wheat,Moderate,412071004,SNOMED CT,SNOMED CT!412071004,Inactive,Clinical Documentation,2024-06-11 06:42:44
+413,1714,Drug,Allergy,Morphine,Moderate,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2025-01-10 11:19:49
+414,3028,Drug,Allergy,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2023-12-28 08:12:59
+415,2009,Drug,Allergy,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-03-15 23:09:00
+416,1430,Drug,Intolerance,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Inactive,Clinical Documentation,2023-11-13 06:32:54
+417,2012,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2022-03-01 00:18:46
+418,4626,Environmental,Allergy,Latex,Moderate,1003755004,SNOMED CT,SNOMED CT!1003755004,Inactive,Clinical Documentation,2025-04-11 23:07:59
+419,357,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-01-09 07:02:39
+420,4034,Food,Intolerance,Eggs,Moderate,102263004,SNOMED CT,SNOMED CT!102263004,Inactive,Clinical Documentation,2022-04-20 11:53:54
+421,1476,Drug,Adverse Reaction,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2024-01-30 22:03:51
+422,1802,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Inactive,Clinical Documentation,2022-11-13 06:36:17
+423,3141,Drug,Allergy,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2023-04-08 22:51:10
+424,4430,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2022-12-21 15:17:28
+425,3528,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2024-03-29 07:14:37
+426,2490,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2023-11-25 00:33:17
+427,1036,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Inactive,Clinical Documentation,2021-01-16 03:24:37
+428,2352,Drug,Allergy,Penicillin,Moderate,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2020-07-12 20:21:34
+429,1367,Environmental,Allergy,Pollen,Moderate,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2024-07-22 03:09:41
+430,2034,Drug,Adverse Reaction,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2024-01-14 13:03:28
+431,895,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2024-06-13 23:06:14
+432,3281,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-07-04 10:30:45
+433,3111,Food,Allergy,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2021-01-08 17:53:25
+434,1915,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2022-08-01 08:11:42
+435,931,Drug,Allergy,Aspirin,Severe,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2022-04-17 10:27:54
+436,3303,Food,Allergy,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Inactive,Clinical Documentation,2023-09-04 07:04:45
+437,2478,Environmental,Allergy,Latex,Severe,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2023-08-25 09:43:11
+438,3051,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-04-15 03:21:28
+439,2225,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2024-01-28 05:02:59
+440,2399,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-02-03 14:19:04
+441,4895,Drug,Adverse Reaction,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Inactive,Clinical Documentation,2022-10-21 09:24:28
+442,3092,Drug,Intolerance,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2022-08-28 01:24:14
+443,4417,Food,Intolerance,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2023-09-24 19:33:16
+444,4641,Drug,Intolerance,Morphine,Moderate,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2024-12-06 11:57:07
+445,1706,Food,Allergy,Peanuts,Life Threatening,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2025-04-14 22:41:41
+446,4482,Food,Allergy,Fish,Life Threatening,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2023-12-21 18:39:38
+447,2438,Drug,Adverse Reaction,Aspirin,Severe,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2024-02-26 18:02:47
+448,2404,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Active,Clinical Documentation,2023-01-25 14:03:19
+449,3644,Drug,Adverse Reaction,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Inactive,Clinical Documentation,2022-12-05 19:54:37
+450,3909,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2024-04-15 13:17:58
+451,3834,Drug,Allergy,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2024-07-13 10:38:21
+452,4578,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2023-07-25 23:45:44
+453,2021,Food,Allergy,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2024-08-28 14:36:47
+454,4620,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2025-03-26 05:06:58
+455,121,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2025-03-09 22:09:08
+456,1305,Food,Intolerance,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2022-11-08 21:00:17
+457,893,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2024-07-25 03:32:31
+458,387,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Inactive,Clinical Documentation,2024-04-15 12:16:15
+459,2996,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2025-07-05 02:32:23
+460,2462,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Inactive,Clinical Documentation,2024-08-30 18:40:24
+461,429,Drug,Allergy,Aspirin,Severe,1191,RxNorm,RxNorm!1191,Inactive,Clinical Documentation,2025-01-05 03:00:16
+462,2746,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-03-06 00:42:14
+463,606,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2025-05-10 00:31:00
+464,1623,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2024-04-09 22:31:17
+465,2036,Food,Intolerance,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2023-05-04 09:14:52
+466,3612,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Inactive,Clinical Documentation,2020-10-07 18:35:42
+467,4328,Drug,Allergy,Contrast media (Iodine),Life Threatening,81009,RxNorm,RxNorm!81009,Inactive,Clinical Documentation,2024-01-09 18:45:00
+468,4921,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2025-06-23 05:07:18
+469,2183,Drug,Allergy,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2022-10-22 15:43:39
+470,1252,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Inactive,Clinical Documentation,2022-01-07 15:44:02
+471,2005,Food,Allergy,Eggs,Severe,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2024-11-30 19:08:18
+472,1065,Environmental,Allergy,Pollen,Moderate,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2021-11-30 17:21:14
+473,3709,Drug,Adverse Reaction,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2022-04-11 22:38:29
+474,1296,Drug,Intolerance,Morphine,Mild,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2020-05-24 23:29:39
+475,913,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2025-01-27 19:49:20
+476,1539,Drug,Allergy,Amoxicillin,Severe,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2021-01-05 11:41:10
+477,3061,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2024-04-14 00:18:51
+478,539,Drug,Allergy,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-06-23 06:53:00
+479,556,Drug,Adverse Reaction,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2023-11-15 14:18:22
+480,1858,Food,Intolerance,Eggs,Mild,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2024-08-22 07:32:53
+481,4698,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-06-25 18:36:25
+482,4684,Drug,Adverse Reaction,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2020-10-17 22:12:57
+483,1492,Drug,Allergy,Morphine,Mild,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2024-07-10 22:44:18
+484,322,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Active,Clinical Documentation,2024-08-04 12:12:01
+485,3682,Food,Intolerance,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2023-08-17 00:35:54
+486,3363,Food,Allergy,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2022-11-16 20:14:10
+487,4525,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-05-06 14:55:58
+488,316,Food,Allergy,Fish,Life Threatening,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2024-10-01 10:17:46
+489,4964,Drug,Allergy,Morphine,Mild,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2025-04-05 02:19:38
+490,4948,Drug,Allergy,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Inactive,Clinical Documentation,2022-09-11 16:26:27
+491,4380,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2022-08-11 11:04:52
+492,1797,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2025-01-28 06:08:47
+493,3357,Food,Intolerance,Eggs,Mild,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2021-07-25 01:56:39
+494,3944,Drug,Allergy,Aspirin,Moderate,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2023-09-25 09:09:22
+495,4896,Food,Allergy,Shellfish,Life Threatening,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2024-10-04 08:51:24
+496,4387,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2025-06-24 16:06:38
+497,3901,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2020-01-31 12:50:51
+498,1825,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2022-11-10 01:08:29
+499,1025,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Inactive,Clinical Documentation,2025-07-03 11:01:11
+500,1140,Drug,Allergy,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2025-02-18 14:08:26
+501,1712,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-08-03 18:26:36
+502,4302,Drug,Allergy,Ciprofloxacin,Life Threatening,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2025-02-11 00:27:39
+503,1764,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2023-07-09 00:45:47
+504,1658,Food,Allergy,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2025-06-03 03:04:46
+505,2722,Drug,Allergy,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2025-06-18 19:05:00
+506,934,Drug,Allergy,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2023-10-10 04:30:34
+507,2468,Drug,Adverse Reaction,Erythromycin,Severe,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2021-07-06 05:21:15
+508,2023,Drug,Allergy,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2020-01-07 11:30:15
+509,2744,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-02-09 14:02:28
+511,1405,Drug,Allergy,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2022-07-30 17:13:01
+512,2835,Food,Allergy,Fish,Life Threatening,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2023-03-14 14:30:55
+513,3344,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-02-24 03:59:46
+514,2326,Food,Allergy,Fish,Life Threatening,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2022-01-14 06:05:46
+515,616,Food,Allergy,Eggs,Life Threatening,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2025-06-26 03:01:54
+516,2477,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-01-02 15:41:28
+517,2315,Drug,Intolerance,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Inactive,Clinical Documentation,2024-12-23 23:13:53
+518,4404,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2022-10-20 21:50:20
+519,373,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-08-26 21:39:42
+520,728,Food,Allergy,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Inactive,Clinical Documentation,2020-10-10 07:49:53
+521,1383,Drug,Intolerance,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Inactive,Clinical Documentation,2024-03-21 00:47:46
+522,2615,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Inactive,Clinical Documentation,2025-07-04 17:19:10
+523,1164,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Inactive,Clinical Documentation,2025-06-10 23:45:56
+524,65,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2024-09-01 10:44:17
+525,199,Food,Intolerance,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2020-06-27 04:58:57
+526,2366,Food,Allergy,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2025-01-27 15:31:22
+527,3334,Drug,Allergy,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Inactive,Clinical Documentation,2024-05-01 09:15:08
+528,906,Food,Allergy,Fish,Mild,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2024-01-09 07:18:33
+529,4992,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-07-21 21:29:46
+530,4615,Drug,Allergy,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2021-08-29 12:43:31
+531,1966,Drug,Adverse Reaction,Erythromycin,Severe,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2024-09-27 08:53:20
+532,1289,Food,Allergy,Eggs,Moderate,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2024-02-15 10:56:48
+533,3609,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Inactive,Clinical Documentation,2024-04-10 11:43:08
+534,2146,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Inactive,Clinical Documentation,2021-09-01 20:58:06
+535,1983,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-05-30 13:07:33
+536,3416,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2022-09-17 21:17:05
+537,2584,Drug,Intolerance,Amoxicillin,Moderate,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2025-03-16 14:56:39
+538,4640,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2025-07-18 03:39:25
+539,2833,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-06-07 22:30:35
+540,3167,Environmental,Allergy,Latex,Moderate,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2025-03-08 04:27:21
+541,2498,Drug,Intolerance,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-12-24 22:05:57
+542,4112,Food,Allergy,Shellfish,Moderate,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2025-01-11 07:16:31
+543,4048,Food,Intolerance,Tree nuts,Moderate,782415009,SNOMED CT,SNOMED CT!782415009,Inactive,Clinical Documentation,2022-08-19 11:09:28
+544,2695,Food,Allergy,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2024-07-18 10:18:21
+545,3473,Drug,Intolerance,Morphine,Mild,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2024-11-02 10:18:04
+546,951,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Inactive,Clinical Documentation,2024-05-29 03:05:48
+547,4442,Food,Intolerance,Wheat,Moderate,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2021-10-31 22:48:13
+548,3907,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2020-03-27 14:11:06
+549,1734,Drug,Allergy,Sulfonamides,Life Threatening,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2023-07-26 00:28:41
+550,3588,Food,Allergy,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2024-08-16 19:50:33
+551,3455,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-02-24 21:03:22
+552,3194,Food,Allergy,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2022-04-22 05:49:30
+553,4258,Food,Intolerance,Milk,Moderate,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2023-06-03 00:23:03
+554,4160,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-06-26 17:53:34
+555,4176,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2024-10-12 04:35:39
+556,3655,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2021-02-02 03:37:25
+557,3069,Environmental,Allergy,Pet dander,Moderate,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2023-10-10 08:59:55
+558,4496,Drug,Intolerance,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Inactive,Clinical Documentation,2024-07-29 03:16:44
+559,4086,Food,Allergy,Eggs,Moderate,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2024-04-10 13:32:37
+560,3248,Food,Allergy,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Inactive,Clinical Documentation,2022-10-30 17:21:00
+561,3855,Drug,Allergy,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-09-20 22:15:35
+562,1329,Drug,Intolerance,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2021-02-17 17:28:50
+563,2642,Food,Intolerance,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2023-07-14 04:08:04
+564,4366,Drug,Intolerance,Metformin,Moderate,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2023-05-26 01:18:59
+565,4011,Drug,Adverse Reaction,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2023-08-13 07:10:29
+566,836,Food,Intolerance,Tree nuts,Moderate,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2020-09-23 22:07:54
+567,2130,Food,Intolerance,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2025-02-12 11:00:20
+568,15,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-08-03 05:01:17
+569,2221,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2021-10-20 21:43:21
+570,860,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-06-06 08:21:58
+571,3908,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2025-06-17 03:27:19
+572,2161,Drug,Intolerance,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2024-03-29 16:40:07
+573,867,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2022-04-07 13:03:22
+574,4753,Food,Intolerance,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2024-10-02 05:16:54
+575,1344,Drug,Allergy,Contrast media (Iodine),Life Threatening,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2020-03-16 23:22:28
+576,1752,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2024-05-26 02:28:06
+577,3500,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-05-11 20:27:32
+578,1938,Drug,Allergy,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2023-06-02 08:16:42
+579,4368,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-03-27 14:19:17
+580,2260,Food,Allergy,Fish,Life Threatening,102264005,SNOMED CT,SNOMED CT!102264005,Inactive,Clinical Documentation,2024-02-04 10:25:12
+581,4438,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2021-04-16 15:00:40
+582,2412,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2023-12-24 23:16:13
+583,172,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-03-21 19:13:02
+584,1168,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2020-02-19 01:05:56
+585,1373,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2022-07-19 06:24:15
+586,3879,Food,Allergy,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Inactive,Clinical Documentation,2021-06-19 01:33:51
+587,64,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Inactive,Clinical Documentation,2020-12-18 21:21:20
+588,1048,Drug,Allergy,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Inactive,Clinical Documentation,2025-02-21 07:04:23
+589,3388,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2023-08-11 23:32:04
+590,3876,Drug,Adverse Reaction,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2020-10-13 12:50:12
+592,4999,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-08-15 02:41:02
+593,1971,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Inactive,Clinical Documentation,2022-07-14 22:57:07
+594,4981,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2022-06-28 07:49:28
+595,3881,Food,Allergy,Eggs,Mild,102263004,SNOMED CT,SNOMED CT!102263004,Inactive,Clinical Documentation,2021-05-05 00:05:53
+596,1220,Drug,Allergy,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2024-10-28 14:03:13
+597,396,Food,Intolerance,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2023-07-30 13:10:06
+598,3803,Drug,Allergy,Penicillin,Severe,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2020-07-27 00:23:30
+599,774,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-11-25 20:19:59
+600,163,Drug,Adverse Reaction,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Inactive,Clinical Documentation,2023-10-21 02:57:42
+601,1448,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-10-31 12:33:56
+602,3412,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2020-03-03 00:05:14
+603,977,Food,Allergy,Fish,Mild,102264005,SNOMED CT,SNOMED CT!102264005,Inactive,Clinical Documentation,2022-11-22 09:19:22
+604,3124,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-05-25 16:08:02
+605,3775,Drug,Allergy,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-03-02 23:59:11
+606,3390,Drug,Allergy,Ibuprofen,Mild,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2024-03-04 15:25:39
+607,198,Drug,Allergy,Codeine,Severe,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2021-03-31 02:12:31
+608,4893,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2025-02-04 20:40:13
+609,2037,Drug,Intolerance,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Inactive,Clinical Documentation,2022-11-20 04:33:11
+610,3730,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2020-11-17 00:06:06
+611,4585,Environmental,Allergy,Latex,Moderate,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2022-08-16 20:46:00
+612,2430,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2020-04-02 11:12:44
+613,314,Food,Intolerance,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2024-05-07 09:28:25
+614,4803,Drug,Allergy,Amoxicillin,Severe,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2024-06-01 09:29:42
+615,4692,Drug,Allergy,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2025-02-26 02:58:18
+616,1391,Drug,Intolerance,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2024-04-29 14:01:11
+617,4914,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-10-20 01:23:21
+618,384,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2022-09-29 01:22:50
+619,4689,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-12-13 11:12:34
+620,4735,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2024-10-15 02:06:42
+621,1232,Food,Allergy,Milk,Moderate,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-11-14 21:59:54
+622,3091,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2021-10-25 23:49:21
+623,1742,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2023-06-23 01:01:04
+624,2323,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2021-11-01 11:26:35
+625,1854,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-11-29 18:32:45
+626,4827,Food,Allergy,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2025-04-15 09:06:57
+627,785,Drug,Allergy,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2024-08-12 09:47:02
+628,67,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2020-05-23 22:45:48
+629,1572,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2024-06-07 05:59:45
+630,2185,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2024-08-04 05:04:40
+631,4278,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2022-09-03 23:54:33
+632,1017,Drug,Intolerance,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2024-05-25 12:19:46
+633,3526,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2025-06-25 23:07:23
+634,784,Drug,Intolerance,Aspirin,Moderate,1191,RxNorm,RxNorm!1191,Inactive,Clinical Documentation,2024-05-09 05:07:17
+635,3816,Drug,Adverse Reaction,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2021-12-10 12:46:50
+636,1950,Drug,Allergy,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-05-10 23:07:35
+637,369,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2021-11-19 19:39:37
+638,3270,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Inactive,Clinical Documentation,2024-08-26 01:18:56
+639,3878,Drug,Intolerance,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-04-05 18:55:30
+640,1231,Drug,Allergy,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2023-08-14 22:47:37
+641,3734,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-03-16 11:36:40
+642,1634,Drug,Allergy,Morphine,Moderate,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2023-06-02 09:18:25
+643,1922,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2022-07-06 10:27:54
+644,3620,Environmental,Allergy,Latex,Moderate,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2025-05-18 13:51:07
+645,783,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2022-10-26 04:30:57
+646,4454,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2023-04-07 17:49:24
+647,3380,Drug,Allergy,Lisinopril,Severe,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2024-02-25 16:53:02
+648,2523,Drug,Intolerance,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2021-08-05 10:43:23
+649,3658,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-10-18 22:00:32
+650,3474,Food,Intolerance,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Inactive,Clinical Documentation,2024-09-29 05:29:55
+651,4891,Drug,Intolerance,Morphine,Moderate,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2024-03-25 21:59:57
+652,2563,Environmental,Allergy,Latex,Moderate,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2024-09-21 17:59:20
+653,4587,Drug,Adverse Reaction,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2021-09-07 15:20:02
+654,2353,Food,Allergy,Tree nuts,Moderate,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2025-05-22 20:50:29
+655,1696,Food,Allergy,Shellfish,Life Threatening,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2025-02-27 16:39:40
+656,3722,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2025-01-02 12:29:03
+657,3504,Drug,Allergy,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2023-11-25 16:32:44
+658,2637,Drug,Allergy,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2021-09-24 17:35:01
+659,341,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2024-01-18 10:02:54
+660,3992,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-07-06 19:36:46
+661,4393,Drug,Allergy,Morphine,Moderate,7052,RxNorm,RxNorm!7052,Inactive,Clinical Documentation,2023-07-20 06:04:46
+662,2059,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2020-06-23 05:34:55
+663,2305,Drug,Allergy,Ciprofloxacin,Life Threatening,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2023-04-08 19:18:02
+664,3318,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2024-09-26 18:23:11
+665,481,Food,Allergy,Milk,Moderate,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2025-06-03 11:34:58
+666,155,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2020-02-08 15:44:52
+667,431,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Inactive,Clinical Documentation,2025-06-10 06:32:11
+668,2986,Drug,Allergy,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2021-02-16 11:23:42
+669,1885,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2022-05-14 12:33:13
+670,4312,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-04-21 23:35:24
+671,2918,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Inactive,Clinical Documentation,2020-01-22 06:50:36
+672,3208,Drug,Adverse Reaction,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Inactive,Clinical Documentation,2024-06-06 18:43:47
+673,3896,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-07-14 08:27:50
+674,2639,Food,Intolerance,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2020-11-05 10:54:06
+675,2956,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2023-10-19 15:43:16
+676,266,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-04-09 17:37:08
+677,1596,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-08-25 17:01:09
+678,2113,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Inactive,Clinical Documentation,2023-08-03 03:34:00
+679,2886,Drug,Allergy,Amoxicillin,Life Threatening,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2024-07-27 21:59:53
+680,1760,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-09-22 18:33:28
+681,2457,Food,Allergy,Fish,Life Threatening,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2025-06-18 22:13:33
+682,1693,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2024-08-23 09:59:59
+683,2017,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-03-22 16:52:15
+684,433,Environmental,Allergy,Latex,Life Threatening,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2023-02-28 06:01:42
+685,2219,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Inactive,Clinical Documentation,2025-03-01 13:47:51
+686,1899,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2025-06-27 19:18:06
+687,405,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2024-12-26 08:24:19
+688,4192,Food,Allergy,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2022-11-09 06:42:26
+689,143,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Inactive,Clinical Documentation,2024-05-29 09:47:57
+690,3359,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Inactive,Clinical Documentation,2025-04-27 10:42:02
+691,3115,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Inactive,Clinical Documentation,2021-09-09 02:07:01
+692,376,Drug,Allergy,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2024-11-03 13:10:20
+693,611,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2025-01-25 01:50:35
+694,1590,Drug,Allergy,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2025-02-23 20:07:06
+695,4553,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-01-14 01:05:37
+696,1093,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-06-19 18:47:31
+697,2698,Food,Allergy,Shellfish,Moderate,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2024-05-05 10:24:46
+698,2359,Drug,Adverse Reaction,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Inactive,Clinical Documentation,2021-07-26 15:58:47
+699,3912,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Inactive,Clinical Documentation,2023-06-19 22:17:23
+701,1919,Food,Allergy,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2024-07-13 19:21:49
+702,2090,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2025-07-04 14:06:45
+703,4906,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2021-08-25 00:07:45
+704,3893,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2025-03-14 07:36:58
+705,1717,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2023-12-28 15:54:33
+707,2119,Environmental,Allergy,Pet dander,Moderate,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2021-05-19 06:32:54
+708,1024,Drug,Allergy,Ibuprofen,Mild,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2024-08-19 21:46:12
+709,2258,Drug,Allergy,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-07-27 00:59:22
+710,23,Drug,Allergy,Penicillin,Moderate,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2025-06-03 05:36:14
+711,1642,Food,Allergy,Wheat,Moderate,412071004,SNOMED CT,SNOMED CT!412071004,Inactive,Clinical Documentation,2024-07-06 19:52:07
+712,2767,Food,Allergy,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2020-08-08 02:18:17
+713,4833,Drug,Allergy,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-11-30 03:04:05
+714,1883,Drug,Adverse Reaction,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2020-03-27 14:41:15
+715,4475,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2022-06-20 05:14:30
+716,2050,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2024-05-11 07:48:02
+717,1671,Drug,Allergy,Morphine,Moderate,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2024-02-24 12:32:41
+718,1445,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2024-01-23 15:11:01
+719,1253,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2022-12-07 20:00:58
+720,1730,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-02-03 17:31:04
+724,4479,Drug,Allergy,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2023-08-26 21:06:46
+725,2738,Drug,Allergy,Morphine,Severe,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2024-09-17 04:05:16
+726,890,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-10-30 18:23:26
+727,1061,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2023-09-25 13:45:42
+728,4901,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-12-30 12:08:38
+729,3497,Drug,Adverse Reaction,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2025-07-12 10:25:32
+730,830,Food,Intolerance,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2022-10-24 02:33:11
+731,1514,Drug,Allergy,Penicillin,Moderate,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2025-06-09 06:10:43
+732,2602,Drug,Intolerance,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Inactive,Clinical Documentation,2024-03-06 11:21:29
+733,2403,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2022-04-26 21:04:00
+734,3956,Drug,Allergy,Ibuprofen,Mild,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2025-03-05 21:10:53
+735,1620,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-07-26 16:57:07
+736,3742,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-04-17 05:43:10
+737,3630,Drug,Allergy,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-01-27 22:54:53
+738,2682,Drug,Allergy,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2025-03-08 21:26:50
+739,3708,Drug,Allergy,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-10-15 16:31:52
+740,1343,Drug,Allergy,Penicillin,Moderate,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2020-05-20 13:14:36
+741,1520,Food,Allergy,Eggs,Life Threatening,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2025-04-15 05:18:08
+742,4915,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2024-09-29 02:22:24
+743,3384,Drug,Allergy,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2023-03-09 22:01:46
+744,1647,Drug,Allergy,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2025-05-23 10:28:23
+745,2726,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2022-08-09 19:19:24
+746,4064,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2020-01-06 01:16:01
+747,2084,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-08-03 12:08:19
+748,2460,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-01-12 15:13:03
+750,1894,Drug,Adverse Reaction,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2024-05-10 18:38:34
+751,4611,Drug,Allergy,Morphine,Mild,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2021-11-25 13:07:43
+752,1533,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-11-11 12:57:38
+753,1137,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2022-08-29 14:52:20
+754,2094,Drug,Allergy,Contrast media (Iodine),Mild,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2024-10-04 13:26:45
+755,4744,Drug,Adverse Reaction,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2024-06-22 05:33:25
+756,265,Drug,Adverse Reaction,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2024-08-23 03:40:13
+757,1479,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2025-03-25 14:44:21
+758,1513,Food,Allergy,Milk,Life Threatening,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-01-24 13:48:07
+759,4264,Drug,Intolerance,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2024-12-18 13:29:43
+760,960,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2020-06-05 15:46:54
+761,3096,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-11-21 19:12:15
+762,2281,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Inactive,Clinical Documentation,2021-01-31 14:54:50
+763,2123,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Inactive,Clinical Documentation,2024-10-12 20:00:13
+764,3756,Environmental,Allergy,Pet dander,Moderate,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2024-10-22 15:13:53
+765,574,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2025-02-02 08:57:03
+766,1451,Drug,Allergy,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Inactive,Clinical Documentation,2022-07-24 19:12:24
+767,2671,Food,Allergy,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Inactive,Clinical Documentation,2024-09-23 11:12:18
+768,3351,Food,Allergy,Fish,Mild,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2025-05-01 06:55:48
+769,4881,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-10-04 10:49:00
+770,2302,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2024-08-19 09:09:56
+771,3650,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-10-23 00:24:50
+772,3584,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-03-12 15:05:28
+773,4187,Drug,Intolerance,Morphine,Mild,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2024-09-09 17:22:52
+774,4656,Food,Allergy,Shellfish,Life Threatening,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2023-01-11 20:05:49
+775,2051,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2025-02-09 00:35:23
+776,3768,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2023-07-01 11:28:01
+777,4185,Environmental,Allergy,Dust mites,Moderate,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2023-10-24 13:51:34
+778,1951,Food,Allergy,Wheat,Life Threatening,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2022-09-22 07:25:27
+779,2654,Drug,Allergy,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2024-07-05 08:52:27
+780,3748,Food,Allergy,Tree nuts,Life Threatening,782415009,SNOMED CT,SNOMED CT!782415009,Inactive,Clinical Documentation,2020-06-12 11:01:37
+781,1512,Drug,Adverse Reaction,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2021-07-05 12:44:59
+782,3186,Drug,Adverse Reaction,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2022-10-06 06:07:26
+783,3670,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2025-07-01 04:31:32
+784,577,Food,Allergy,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2020-03-12 11:16:53
+785,986,Environmental,Allergy,Dust mites,Moderate,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2025-06-22 04:06:26
+787,1075,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2023-06-18 07:42:01
+788,4548,Drug,Intolerance,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2025-01-09 04:15:24
+789,1715,Food,Intolerance,Wheat,Moderate,412071004,SNOMED CT,SNOMED CT!412071004,Inactive,Clinical Documentation,2024-12-10 06:41:36
+790,4486,Environmental,Allergy,Dust mites,Moderate,232347008,SNOMED CT,SNOMED CT!232347008,Inactive,Clinical Documentation,2023-12-15 08:01:03
+791,1201,Food,Allergy,Peanuts,Life Threatening,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2021-10-26 17:57:53
+792,1385,Drug,Allergy,Penicillin,Moderate,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2021-01-02 19:07:50
+793,4100,Drug,Allergy,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Inactive,Clinical Documentation,2020-06-01 18:36:19
+794,4009,Food,Allergy,Eggs,Mild,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2025-03-15 15:14:05
+795,2286,Environmental,Allergy,Latex,Moderate,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2025-02-25 04:16:09
+796,653,Food,Allergy,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2020-11-28 10:24:36
+797,347,Food,Intolerance,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2025-05-08 03:49:03
+798,426,Food,Allergy,Tree nuts,Moderate,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2024-12-16 21:25:12
+799,156,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2024-02-17 13:55:27
+800,4762,Drug,Adverse Reaction,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2022-08-30 07:37:05
+801,2826,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2025-01-18 02:34:37
+802,838,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-03-28 16:44:37
+803,1304,Drug,Allergy,Metformin,Life Threatening,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2023-12-30 23:42:37
+804,3242,Drug,Allergy,Metformin,Life Threatening,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2020-05-15 23:44:35
+805,3483,Food,Intolerance,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2022-11-28 09:49:41
+806,4179,Food,Allergy,Eggs,Severe,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2025-03-20 21:28:43
+807,337,Drug,Allergy,Codeine,Severe,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-04-29 15:56:49
+808,1063,Food,Intolerance,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2024-10-07 22:20:36
+809,2579,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2024-08-11 21:17:33
+810,2131,Food,Allergy,Eggs,Mild,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2024-10-15 08:12:51
+811,2770,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Active,Clinical Documentation,2022-08-03 01:14:40
+812,1369,Drug,Adverse Reaction,Aspirin,Severe,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2025-01-04 01:10:18
+813,2298,Drug,Intolerance,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Inactive,Clinical Documentation,2025-03-04 12:56:30
+814,2949,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2024-11-18 19:19:38
+815,3809,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2024-11-18 08:03:59
+816,2163,Food,Allergy,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2023-03-11 07:45:14
+817,4071,Drug,Allergy,Ibuprofen,Mild,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2023-07-02 05:53:39
+818,318,Drug,Allergy,Sulfonamides,Severe,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2025-06-05 02:50:27
+819,2989,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2021-03-28 03:58:02
+820,3149,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-10-01 15:45:16
+821,2424,Environmental,Allergy,Dust mites,Moderate,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2024-04-25 01:47:43
+822,2054,Drug,Allergy,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2025-07-08 02:50:29
+823,2822,Drug,Allergy,Contrast media (Iodine),Life Threatening,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2024-11-13 21:10:48
+824,1450,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Inactive,Clinical Documentation,2025-01-15 11:28:09
+825,2819,Drug,Allergy,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Inactive,Clinical Documentation,2024-12-12 04:54:29
+826,3841,Environmental,Allergy,Dust mites,Moderate,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2024-11-29 21:47:22
+827,2441,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2021-12-24 00:48:40
+828,3161,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2022-01-09 09:05:20
+829,4158,Drug,Allergy,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2023-12-14 01:53:06
+830,3032,Food,Allergy,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2023-05-19 13:15:35
+831,2472,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2025-01-29 02:30:54
+832,1016,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2023-10-26 18:38:38
+833,1822,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-04-05 21:20:04
+834,1118,Environmental,Allergy,Pet dander,Moderate,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2023-06-16 04:35:52
+835,4020,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2024-09-08 20:18:00
+836,811,Drug,Adverse Reaction,Aspirin,Moderate,1191,RxNorm,RxNorm!1191,Inactive,Clinical Documentation,2025-07-18 02:20:44
+837,4941,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2025-07-02 09:17:45
+838,2450,Drug,Allergy,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2023-02-10 20:16:37
+839,2304,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2025-05-15 14:48:49
+840,3259,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2023-08-23 09:06:42
+841,3890,Drug,Allergy,Codeine,Life Threatening,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2022-12-30 01:32:11
+842,4515,Drug,Allergy,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2023-04-15 17:03:24
+843,581,Drug,Allergy,Codeine,Severe,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-04-22 22:03:27
+844,4337,Drug,Allergy,Sulfonamides,Life Threatening,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2023-09-23 19:31:56
+845,2561,Environmental,Allergy,Dust mites,Moderate,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2020-04-28 00:39:28
+846,3517,Drug,Adverse Reaction,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2021-03-16 15:03:35
+847,2247,Drug,Allergy,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2021-04-19 05:30:15
+848,941,Drug,Allergy,Codeine,Life Threatening,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-06-15 13:59:21
+849,572,Food,Allergy,Peanuts,Life Threatening,91935009,SNOMED CT,SNOMED CT!91935009,Inactive,Clinical Documentation,2022-05-19 14:15:17
+850,4083,Drug,Intolerance,Morphine,Mild,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2021-04-07 06:49:18
+851,4301,Food,Intolerance,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2022-11-15 14:26:35
+852,2398,Food,Allergy,Fish,Life Threatening,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2025-07-14 13:39:31
+853,2103,Drug,Intolerance,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-07-01 03:06:17
+854,3849,Food,Allergy,Eggs,Life Threatening,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2024-10-30 01:26:34
+855,3994,Food,Allergy,Wheat,Moderate,412071004,SNOMED CT,SNOMED CT!412071004,Inactive,Clinical Documentation,2021-10-19 02:41:19
+856,3778,Environmental,Allergy,Pet dander,Moderate,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2020-06-01 11:54:21
+857,16,Food,Allergy,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2022-05-08 10:33:45
+858,4279,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2023-03-16 17:41:48
+859,575,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2022-08-28 03:43:48
+860,3939,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2024-11-16 05:34:57
+861,4850,Drug,Allergy,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-02-04 09:32:43
+862,1892,Food,Allergy,Milk,Life Threatening,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-10-18 05:28:32
+863,2047,Food,Allergy,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-09-16 18:38:53
+864,2011,Drug,Allergy,Amoxicillin,Moderate,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2023-09-25 12:36:02
+865,201,Drug,Adverse Reaction,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2023-03-21 11:56:21
+866,1880,Environmental,Allergy,Dust mites,Moderate,232347008,SNOMED CT,SNOMED CT!232347008,Inactive,Clinical Documentation,2025-01-25 22:52:41
+867,531,Drug,Adverse Reaction,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2023-12-30 17:08:00
+868,4036,Food,Intolerance,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2022-12-14 17:30:51
+869,2894,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Inactive,Clinical Documentation,2024-12-18 19:35:42
+870,4501,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2025-01-20 03:12:54
+871,746,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2021-04-09 06:42:37
+872,2290,Food,Allergy,Fish,Mild,102264005,SNOMED CT,SNOMED CT!102264005,Inactive,Clinical Documentation,2024-10-16 19:57:17
+873,1711,Environmental,Allergy,Pollen,Moderate,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2021-01-13 20:17:06
+874,4396,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2021-10-25 16:33:57
+875,3567,Food,Intolerance,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2021-09-26 22:54:35
+876,2885,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2023-10-07 18:10:33
+877,3503,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-11-03 21:13:34
+878,4498,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2025-04-04 13:08:31
+879,2295,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2024-05-15 00:10:39
+880,3966,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2024-12-23 18:26:43
+881,4621,Drug,Allergy,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2024-06-06 13:55:53
+882,4738,Drug,Allergy,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2023-12-06 09:57:13
+883,3084,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2025-06-13 05:01:09
+884,2896,Drug,Allergy,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2024-04-22 21:56:00
+885,649,Environmental,Allergy,Latex,Moderate,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2023-10-17 04:27:43
+886,707,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-06-12 18:35:48
+887,3463,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2025-05-05 11:37:51
+889,4995,Drug,Allergy,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Inactive,Clinical Documentation,2024-07-02 17:47:59
+890,4106,Drug,Allergy,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-10-27 09:43:34
+891,270,Environmental,Allergy,Latex,Life Threatening,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2024-12-11 00:08:02
+892,1035,Drug,Allergy,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2023-07-21 01:57:38
+893,3744,Drug,Intolerance,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2025-02-09 05:42:43
+894,4311,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2024-10-02 13:52:31
+895,351,Drug,Allergy,Amoxicillin,Moderate,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2024-12-14 00:01:22
+896,2428,Drug,Allergy,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2025-06-21 00:05:07
+897,854,Food,Intolerance,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2024-09-23 07:19:54
+898,1256,Food,Allergy,Milk,Life Threatening,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2023-04-24 03:30:56
+899,1698,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2023-10-26 15:44:07
+900,1206,Drug,Allergy,Morphine,Life Threatening,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2023-02-13 17:02:29
+901,4953,Drug,Intolerance,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2021-05-27 12:05:48
+902,244,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-09-18 22:00:51
+903,1166,Food,Intolerance,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Inactive,Clinical Documentation,2020-12-04 23:16:18
+904,2310,Food,Allergy,Eggs,Mild,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2024-06-01 09:40:10
+905,4832,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2020-12-08 09:12:42
+906,195,Drug,Intolerance,Amoxicillin,Moderate,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2022-09-09 03:02:51
+907,4798,Drug,Adverse Reaction,Aspirin,Severe,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2023-06-11 07:07:38
+908,38,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Inactive,Clinical Documentation,2024-07-08 02:06:53
+909,1538,Drug,Adverse Reaction,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Inactive,Clinical Documentation,2023-12-27 03:46:59
+910,3677,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2021-07-01 11:27:05
+911,2897,Drug,Intolerance,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2021-08-13 03:21:08
+912,3621,Food,Allergy,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2024-06-11 06:43:44
+913,1714,Food,Allergy,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2025-01-10 11:17:49
+914,3028,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2023-12-28 08:20:59
+916,1430,Drug,Intolerance,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Inactive,Clinical Documentation,2023-11-13 06:33:54
+917,2012,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2022-03-01 00:09:46
+918,4626,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2025-04-11 23:02:59
+919,357,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2022-01-09 06:49:39
+920,4034,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2022-04-20 11:55:54
+921,1476,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2024-01-30 22:04:51
+922,1802,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Inactive,Clinical Documentation,2022-11-13 06:30:17
+923,3141,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2023-04-08 22:48:10
+924,4430,Food,Allergy,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2022-12-21 15:05:28
+925,3528,Drug,Allergy,Ciprofloxacin,Life Threatening,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2024-03-29 07:03:37
+926,2490,Drug,Adverse Reaction,Aspirin,Severe,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2023-11-25 00:34:17
+927,1036,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Active,Clinical Documentation,2021-01-16 03:22:37
+928,2352,Drug,Allergy,Morphine,Life Threatening,7052,RxNorm,RxNorm!7052,Inactive,Clinical Documentation,2020-07-12 20:22:34
+929,1367,Drug,Allergy,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-07-22 03:12:41
+930,2034,Food,Allergy,Wheat,Life Threatening,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2024-01-14 12:56:28
+931,895,Drug,Intolerance,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Inactive,Clinical Documentation,2024-06-13 23:06:14
+932,3281,Food,Allergy,Eggs,Life Threatening,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2022-07-04 10:25:45
+933,3111,Drug,Intolerance,Metformin,Moderate,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2021-01-08 18:02:25
+934,1915,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2022-08-01 08:16:42
+935,931,Drug,Intolerance,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2022-04-17 10:23:54
+936,3303,Drug,Intolerance,Amoxicillin,Moderate,723,RxNorm,RxNorm!723,Inactive,Clinical Documentation,2023-09-04 07:06:45
+937,2478,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2023-08-25 09:53:11
+938,3051,Drug,Allergy,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2022-04-15 03:15:28
+940,2399,Food,Allergy,Fish,Life Threatening,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2023-02-03 14:16:04
+941,4895,Food,Allergy,Fish,Mild,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2022-10-21 09:38:28
+942,3092,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2022-08-28 01:13:14
+943,4417,Drug,Adverse Reaction,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2023-09-24 19:36:16
+944,4641,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-12-06 11:56:07
+945,1706,Drug,Allergy,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-04-14 22:39:41
+946,4482,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-12-21 18:46:38
+947,2438,Environmental,Allergy,Pet dander,Moderate,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2024-02-26 18:09:47
+948,2404,Drug,Allergy,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Inactive,Clinical Documentation,2023-01-25 14:12:19
+949,3644,Drug,Allergy,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2022-12-05 20:01:37
+950,3909,Food,Allergy,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2024-04-15 13:13:58
+951,3834,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Inactive,Clinical Documentation,2024-07-13 10:39:21
+952,4578,Drug,Allergy,Penicillin,Moderate,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2023-07-25 23:38:44
+953,2021,Drug,Allergy,Penicillin,Severe,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2024-08-28 14:39:47
+954,4620,Drug,Allergy,Penicillin,Life Threatening,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2025-03-26 05:07:58
+955,121,Food,Allergy,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Inactive,Clinical Documentation,2025-03-09 22:22:08
+956,1305,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Inactive,Clinical Documentation,2022-11-08 20:59:17
+957,893,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-07-25 03:43:31
+958,387,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2024-04-15 12:13:15
+959,2996,Food,Intolerance,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2025-07-05 02:45:23
+960,2462,Food,Allergy,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Inactive,Clinical Documentation,2024-08-30 18:33:24
+961,429,Environmental,Allergy,Latex,Life Threatening,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2025-01-05 03:11:16
+962,2746,Food,Allergy,Milk,Life Threatening,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-03-06 00:27:14
+963,606,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2025-05-10 00:23:00
+964,1623,Food,Allergy,Shellfish,Moderate,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2024-04-09 22:24:17
+965,2036,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2023-05-04 09:16:52
+966,3612,Food,Allergy,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2020-10-07 18:32:42
+967,4328,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2024-01-09 18:47:00
+968,4921,Food,Allergy,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Inactive,Clinical Documentation,2025-06-23 05:15:18
+969,2183,Food,Intolerance,Eggs,Moderate,102263004,SNOMED CT,SNOMED CT!102263004,Inactive,Clinical Documentation,2022-10-22 15:34:39
+970,1252,Food,Allergy,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2022-01-07 15:42:02
+972,1065,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Inactive,Clinical Documentation,2021-11-30 17:19:14
+973,3709,Drug,Allergy,Amoxicillin,Life Threatening,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2022-04-11 22:34:29
+974,1296,Environmental,Allergy,Pollen,Moderate,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2020-05-24 23:29:39
+975,913,Drug,Allergy,Aspirin,Severe,1191,RxNorm,RxNorm!1191,Inactive,Clinical Documentation,2025-01-27 19:46:20
+976,1539,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2021-01-05 11:44:10
+977,3061,Food,Intolerance,Shellfish,Moderate,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2024-04-14 00:27:51
+978,539,Food,Intolerance,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2025-06-23 06:45:00
+979,556,Food,Allergy,Shellfish,Severe,300913006,SNOMED CT,SNOMED CT!300913006,Inactive,Clinical Documentation,2023-11-15 14:16:22
+980,1858,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-08-22 07:44:53
+981,4698,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-06-25 18:50:25
+982,4684,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2020-10-17 22:05:57
+983,1492,Food,Allergy,Shellfish,Moderate,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2024-07-10 22:51:18
+984,322,Drug,Intolerance,Morphine,Mild,7052,RxNorm,RxNorm!7052,Inactive,Clinical Documentation,2024-08-04 12:12:01
+985,3682,Drug,Allergy,Penicillin,Moderate,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2023-08-17 00:27:54
+986,3363,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2022-11-16 20:12:10
+987,4525,Food,Allergy,Peanuts,Severe,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2024-05-06 14:45:58
+988,316,Drug,Allergy,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2024-10-01 10:25:46
+989,4964,Drug,Allergy,Aspirin,Moderate,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2025-04-05 02:11:38
+990,4948,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Inactive,Clinical Documentation,2022-09-11 16:22:27
+991,4380,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-08-11 11:15:52
+992,1797,Food,Intolerance,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2025-01-28 06:09:47
+993,3357,Food,Allergy,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Inactive,Clinical Documentation,2021-07-25 01:56:39
+994,3944,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2023-09-25 09:17:22
+995,4896,Environmental,Allergy,Latex,Moderate,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2024-10-04 08:47:24
+996,4387,Drug,Intolerance,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2025-06-24 15:58:38
+997,3901,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2020-01-31 12:52:51
+998,1825,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-11-10 01:06:29
+999,1025,Drug,Allergy,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2025-07-03 10:56:11
+1000,1140,Environmental,Allergy,Dust mites,Moderate,232347008,SNOMED CT,SNOMED CT!232347008,Inactive,Clinical Documentation,2025-02-18 14:08:26
+1001,1712,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2023-08-03 18:26:36
+1002,4302,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2025-02-11 00:31:39
+1003,1764,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2023-07-09 00:46:47
+1004,1658,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2025-06-03 03:02:46
+1005,2722,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-06-18 19:00:00
+1006,934,Food,Allergy,Wheat,Severe,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2023-10-10 04:30:34
+1007,2468,Drug,Allergy,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2021-07-06 05:31:15
+1008,2023,Food,Allergy,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2020-01-07 11:26:15
+1009,2744,Drug,Allergy,Contrast media (Iodine),Life Threatening,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2025-02-09 13:55:28
+1010,3235,Drug,Allergy,Penicillin,Life Threatening,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2021-10-10 19:43:41
+1011,1405,Food,Intolerance,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2022-07-30 17:20:01
+1012,2835,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2023-03-14 14:27:55
+1013,3344,Drug,Adverse Reaction,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2023-02-24 03:51:46
+1014,2326,Food,Allergy,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2022-01-14 06:15:46
+1015,616,Drug,Allergy,Codeine,Severe,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-06-26 02:55:54
+1016,2477,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2024-01-02 15:35:28
+1017,2315,Food,Intolerance,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2024-12-23 23:10:53
+1018,4404,Food,Allergy,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2022-10-20 21:50:20
+1019,373,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Inactive,Clinical Documentation,2024-08-26 21:32:42
+1020,728,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2020-10-10 07:57:53
+1021,1383,Drug,Intolerance,Morphine,Moderate,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2024-03-21 00:45:46
+1022,2615,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2025-07-04 17:11:10
+1023,1164,Environmental,Allergy,Latex,Severe,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2025-06-10 23:48:56
+1024,65,Drug,Adverse Reaction,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2024-09-01 10:53:17
+1025,199,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2020-06-27 04:57:57
+1026,2366,Drug,Allergy,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Inactive,Clinical Documentation,2025-01-27 15:32:22
+1027,3334,Food,Allergy,Peanuts,Life Threatening,91935009,SNOMED CT,SNOMED CT!91935009,Inactive,Clinical Documentation,2024-05-01 09:17:08
+1028,906,Drug,Allergy,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2024-01-09 07:27:33
+1029,4992,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2024-07-21 21:18:46
+1030,4615,Drug,Allergy,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2021-08-29 12:50:31
+1031,1966,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2024-09-27 08:59:20
+1032,1289,Food,Allergy,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2024-02-15 10:54:48
+1033,3609,Food,Allergy,Fish,Mild,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2024-04-10 11:36:08
+1035,1983,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-05-30 13:13:33
+1036,3416,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-09-17 21:11:05
+1037,2584,Food,Allergy,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Inactive,Clinical Documentation,2025-03-16 14:52:39
+1038,4640,Drug,Allergy,Morphine,Life Threatening,7052,RxNorm,RxNorm!7052,Inactive,Clinical Documentation,2025-07-18 03:40:25
+1039,2833,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-06-07 22:30:35
+1040,3167,Drug,Allergy,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2025-03-08 04:27:21
+1041,2498,Drug,Allergy,Amoxicillin,Life Threatening,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2024-12-24 21:59:57
+1042,4112,Food,Intolerance,Tree nuts,Moderate,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2025-01-11 07:11:31
+1043,4048,Drug,Intolerance,Amoxicillin,Moderate,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2022-08-19 11:04:28
+1044,2695,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2024-07-18 10:09:21
+1045,3473,Drug,Adverse Reaction,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2024-11-02 10:24:04
+1048,3907,Food,Allergy,Eggs,Life Threatening,102263004,SNOMED CT,SNOMED CT!102263004,Inactive,Clinical Documentation,2020-03-27 14:18:06
+1049,1734,Drug,Allergy,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2023-07-26 00:15:41
+1050,3588,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2024-08-16 19:49:33
+1051,3455,Food,Allergy,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2025-02-24 21:06:22
+1052,3194,Drug,Allergy,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2022-04-22 05:42:30
+1053,4258,Drug,Allergy,Morphine,Life Threatening,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2023-06-03 00:28:03
+1054,4160,Environmental,Allergy,Pollen,Moderate,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2025-06-26 17:58:34
+1055,4176,Drug,Intolerance,Aspirin,Mild,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2024-10-12 04:37:39
+1056,3655,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2021-02-02 03:45:25
+1057,3069,Food,Intolerance,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Inactive,Clinical Documentation,2023-10-10 08:59:55
+1058,4496,Drug,Adverse Reaction,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Inactive,Clinical Documentation,2024-07-29 03:08:44
+1059,4086,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-04-10 13:32:37
+1060,3248,Food,Intolerance,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2022-10-30 17:17:00
+1062,1329,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2021-02-17 17:25:50
+1063,2642,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-07-14 03:58:04
+1064,4366,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Inactive,Clinical Documentation,2023-05-26 01:31:59
+1065,4011,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2023-08-13 07:04:29
+1066,836,Drug,Adverse Reaction,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Inactive,Clinical Documentation,2020-09-23 22:06:54
+1067,2130,Drug,Intolerance,Morphine,Mild,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2025-02-12 11:09:20
+1068,15,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2024-08-03 05:03:17
+1069,2221,Drug,Allergy,Codeine,Life Threatening,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2021-10-20 21:47:21
+1070,860,Food,Allergy,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Inactive,Clinical Documentation,2022-06-06 08:19:58
+1071,3908,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-06-17 03:31:19
+1072,2161,Drug,Allergy,Contrast media (Iodine),Life Threatening,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2024-03-29 16:48:07
+1073,867,Food,Allergy,Eggs,Life Threatening,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2022-04-07 12:51:22
+1074,4753,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Inactive,Clinical Documentation,2024-10-02 05:19:54
+1075,1344,Drug,Allergy,Amoxicillin,Life Threatening,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2020-03-16 23:25:28
+1076,1752,Food,Intolerance,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Inactive,Clinical Documentation,2024-05-26 02:23:06
+1077,3500,Food,Intolerance,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-05-11 20:27:32
+1078,1938,Food,Allergy,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2023-06-02 08:07:42
+1079,4368,Drug,Allergy,Amoxicillin,Severe,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2023-03-27 14:27:17
+1080,2260,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2024-02-04 10:23:12
+1081,4438,Environmental,Allergy,Pollen,Moderate,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2021-04-16 14:55:40
+1083,172,Drug,Allergy,Morphine,Life Threatening,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2025-03-21 19:07:02
+1084,1168,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Inactive,Clinical Documentation,2020-02-19 01:07:56
+1086,3879,Food,Allergy,Tree nuts,Life Threatening,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2021-06-19 01:25:51
+1088,1048,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2025-02-21 07:11:23
+1089,3388,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-08-11 23:40:04
+1090,3876,Food,Allergy,Milk,Life Threatening,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2020-10-13 12:52:12
+1091,4051,Drug,Allergy,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2020-02-19 06:40:36
+1093,1971,Food,Intolerance,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2022-07-14 23:04:07
+1095,3881,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2021-05-04 23:56:53
+1096,1220,Drug,Allergy,Morphine,Moderate,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2024-10-28 14:17:13
+1097,396,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2023-07-30 13:14:06
+1098,3803,Drug,Allergy,Codeine,Life Threatening,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2020-07-27 00:19:30
+1099,774,Food,Allergy,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2024-11-25 20:19:59
+1100,163,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Inactive,Clinical Documentation,2023-10-21 03:03:42
+1101,1448,Drug,Intolerance,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2022-10-31 12:32:56
+1103,977,Food,Allergy,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2022-11-22 09:30:22
+1104,3124,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2024-05-25 16:11:02
+1105,3775,Food,Allergy,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2024-03-03 00:10:11
+1106,3390,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-03-04 15:26:39
+1107,198,Food,Allergy,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2021-03-31 02:12:31
+1108,4893,Drug,Allergy,Penicillin,Severe,7980,RxNorm,RxNorm!7980,Inactive,Clinical Documentation,2025-02-04 20:41:13
+1109,2037,Food,Allergy,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2022-11-20 04:20:11
+1110,3730,Drug,Allergy,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2020-11-17 00:11:06
+1111,4585,Drug,Allergy,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2022-08-16 20:37:00
+1112,2430,Food,Intolerance,Fish,Mild,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2020-04-02 11:11:44
+1113,314,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-05-07 09:33:25
+1114,4803,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-06-01 09:32:42
+1115,4692,Drug,Allergy,Amoxicillin,Moderate,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2025-02-26 02:55:18
+1116,1391,Food,Allergy,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2024-04-29 13:56:11
+1117,4914,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2024-10-20 01:14:21
+1118,384,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2022-09-29 01:14:50
+1119,4689,Drug,Intolerance,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2024-12-13 11:16:34
+1120,4735,Food,Allergy,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2024-10-15 02:17:42
+1121,1232,Drug,Allergy,Morphine,Life Threatening,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2024-11-14 22:01:54
+1122,3091,Environmental,Allergy,Pollen,Moderate,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2021-10-25 23:39:21
+1123,1742,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2023-06-23 01:04:04
+1124,2323,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Inactive,Clinical Documentation,2021-11-01 11:24:35
+1125,1854,Drug,Allergy,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-11-29 18:28:45
+1126,4827,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2025-04-15 08:57:57
+1127,785,Drug,Allergy,Morphine,Moderate,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2024-08-12 09:36:02
+1128,67,Drug,Allergy,Penicillin,Moderate,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2020-05-23 22:58:48
+1129,1572,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Inactive,Clinical Documentation,2024-06-07 06:11:45
+1130,2185,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2024-08-04 05:14:40
+1131,4278,Food,Allergy,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2022-09-03 23:52:33
+1132,1017,Food,Allergy,Fish,Life Threatening,102264005,SNOMED CT,SNOMED CT!102264005,Inactive,Clinical Documentation,2024-05-25 12:25:46
+1133,3526,Food,Allergy,Milk,Severe,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2025-06-25 23:02:23
+1134,784,Drug,Intolerance,Metformin,Moderate,6809,RxNorm,RxNorm!6809,Inactive,Clinical Documentation,2024-05-09 05:11:17
+1135,3816,Drug,Allergy,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2021-12-10 12:46:50
+1136,1950,Drug,Intolerance,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2025-05-10 23:09:35
+1137,369,Food,Allergy,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2021-11-19 19:32:37
+1138,3270,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2024-08-26 01:10:56
+1139,3878,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-04-05 19:08:30
+1140,1231,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2023-08-14 22:51:37
+1141,3734,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2025-03-16 11:29:40
+1143,1922,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2022-07-06 10:22:54
+1144,3620,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Inactive,Clinical Documentation,2025-05-18 13:41:07
+1145,783,Drug,Allergy,Morphine,Mild,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2022-10-26 04:36:57
+1146,4454,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2023-04-07 17:42:24
+1147,3380,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2024-02-25 16:55:02
+1148,2523,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2021-08-05 10:43:23
+1149,3658,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2023-10-18 22:13:32
+1150,3474,Drug,Allergy,Ciprofloxacin,Life Threatening,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2024-09-29 05:26:55
+1151,4891,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Inactive,Clinical Documentation,2024-03-25 21:57:57
+1152,2563,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2024-09-21 18:01:20
+1153,4587,Drug,Allergy,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2021-09-07 15:20:02
+1154,2353,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2025-05-22 20:50:29
+1155,1696,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2025-02-27 16:32:40
+1156,3722,Drug,Allergy,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2025-01-02 12:30:03
+1157,3504,Drug,Allergy,Contrast media (Iodine),Life Threatening,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2023-11-25 16:33:44
+1158,2637,Drug,Allergy,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Inactive,Clinical Documentation,2021-09-24 17:27:01
+1159,341,Food,Allergy,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Inactive,Clinical Documentation,2024-01-18 09:53:54
+1160,3992,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2024-07-06 19:37:46
+1161,4393,Food,Intolerance,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2023-07-20 06:05:46
+1162,2059,Food,Allergy,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2020-06-23 05:31:55
+1163,2305,Food,Allergy,Eggs,Moderate,102263004,SNOMED CT,SNOMED CT!102263004,Inactive,Clinical Documentation,2023-04-08 19:21:02
+1164,3318,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2024-09-26 18:21:11
+1165,481,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2025-06-03 11:38:58
+1166,155,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2020-02-08 15:49:52
+1167,431,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2025-06-10 06:24:11
+1168,2986,Drug,Allergy,Penicillin,Moderate,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2021-02-16 11:23:42
+1169,1885,Drug,Allergy,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2022-05-14 12:30:13
+1170,4312,Food,Allergy,Eggs,Life Threatening,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2025-04-21 23:44:24
+1171,2918,Food,Allergy,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2020-01-22 06:47:36
+1172,3208,Food,Allergy,Eggs,Life Threatening,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2024-06-06 18:39:47
+1173,3896,Drug,Adverse Reaction,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2025-07-14 08:37:50
+1174,2639,Drug,Intolerance,Aspirin,Moderate,1191,RxNorm,RxNorm!1191,Inactive,Clinical Documentation,2020-11-05 11:04:06
+1175,2956,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Inactive,Clinical Documentation,2023-10-19 15:45:16
+1176,266,Drug,Allergy,Amoxicillin,Severe,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2023-04-09 17:40:08
+1177,1596,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2022-08-25 16:50:09
+1179,2886,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-07-27 21:52:53
+1180,1760,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2022-09-22 18:41:28
+1181,2457,Drug,Allergy,Sulfonamides,Severe,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2025-06-18 22:15:33
+1182,1693,Food,Allergy,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Inactive,Clinical Documentation,2024-08-23 09:57:59
+1184,433,Food,Intolerance,Shellfish,Moderate,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2023-02-28 06:01:42
+1185,2219,Food,Allergy,Eggs,Mild,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2025-03-01 13:45:51
+1186,1899,Drug,Intolerance,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2025-06-27 19:29:06
+1187,405,Drug,Allergy,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-12-26 08:18:19
+1188,4192,Drug,Intolerance,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2022-11-09 06:41:26
+1189,143,Drug,Allergy,Penicillin,Severe,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2024-05-29 09:55:57
+1190,3359,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Inactive,Clinical Documentation,2025-04-27 10:31:02
+1191,3115,Food,Allergy,Shellfish,Moderate,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2021-09-09 02:06:01
+1193,611,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2025-01-25 01:53:35
+1195,4553,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2024-01-14 00:58:37
+1196,1093,Food,Allergy,Fish,Life Threatening,102264005,SNOMED CT,SNOMED CT!102264005,Inactive,Clinical Documentation,2022-06-19 18:56:31
+1197,2698,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Inactive,Clinical Documentation,2024-05-05 10:12:46
+1198,2359,Food,Intolerance,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2021-07-26 15:50:47
+1199,3912,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2023-06-19 22:08:23
+1200,4023,Drug,Allergy,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-05-26 02:11:53
+1201,1919,Food,Allergy,Fish,Severe,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2024-07-13 19:23:49
+1202,2090,Food,Intolerance,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2025-07-04 14:10:45
+1205,1717,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2023-12-28 16:01:33
+1206,1888,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2025-03-07 19:06:30
+1207,2119,Food,Intolerance,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2021-05-19 06:32:54
+1208,1024,Food,Allergy,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2024-08-19 21:51:12
+1209,2258,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2024-07-27 01:13:22
+1210,23,Drug,Allergy,Morphine,Mild,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2025-06-03 05:43:14
+1211,1642,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-07-06 19:52:07
+1212,2767,Food,Intolerance,Fish,Moderate,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2020-08-08 02:17:17
+1214,1883,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2020-03-27 14:32:15
+1215,4475,Drug,Intolerance,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2022-06-20 05:10:30
+1216,2050,Drug,Intolerance,Morphine,Mild,7052,RxNorm,RxNorm!7052,Inactive,Clinical Documentation,2024-05-11 07:36:02
+1217,1671,Food,Intolerance,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2024-02-24 12:30:41
+1218,1445,Food,Allergy,Tree nuts,Life Threatening,782415009,SNOMED CT,SNOMED CT!782415009,Inactive,Clinical Documentation,2024-01-23 15:05:01
+1219,1253,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2022-12-07 20:04:58
+1220,1730,Food,Allergy,Milk,Severe,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2025-02-03 17:35:04
+1221,2781,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-04-08 03:40:13
+1222,4345,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2024-04-16 13:46:40
+1223,3330,Drug,Allergy,Ciprofloxacin,Severe,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2023-12-21 05:09:58
+1224,4479,Drug,Allergy,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2023-08-26 21:06:46
+1225,2738,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-09-17 04:10:16
+1226,890,Food,Intolerance,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Inactive,Clinical Documentation,2023-10-30 18:19:26
+1228,4901,Food,Intolerance,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2023-12-30 12:09:38
+1229,3497,Drug,Adverse Reaction,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Inactive,Clinical Documentation,2025-07-12 10:25:32
+1231,1514,Drug,Allergy,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2025-06-09 06:12:43
+1232,2602,Food,Allergy,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2024-03-06 11:20:29
+1234,3956,Drug,Allergy,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Inactive,Clinical Documentation,2025-03-05 21:18:53
+1235,1620,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2024-07-26 16:59:07
+1236,3742,Drug,Allergy,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2025-04-17 05:33:10
+1237,3630,Drug,Allergy,Morphine,Life Threatening,7052,RxNorm,RxNorm!7052,Active,Clinical Documentation,2024-01-27 22:49:53
+1238,2682,Drug,Allergy,Metformin,Life Threatening,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2025-03-08 21:17:50
+1239,3708,Drug,Adverse Reaction,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Inactive,Clinical Documentation,2024-10-15 16:24:52
+1240,1343,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2020-05-20 13:13:36
+1241,1520,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2025-04-15 05:30:08
+1242,4915,Drug,Allergy,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-09-29 02:08:24
+1243,3384,Drug,Allergy,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2023-03-09 22:04:46
+1244,1647,Drug,Allergy,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Inactive,Clinical Documentation,2025-05-23 10:35:23
+1245,2726,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Inactive,Clinical Documentation,2022-08-09 19:26:24
+1247,2084,Drug,Allergy,Ciprofloxacin,Severe,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2023-08-03 12:16:19
+1248,2460,Drug,Allergy,Cephalexin,Mild,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2025-01-12 15:12:03
+1249,625,Drug,Allergy,Lisinopril,Mild,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2024-10-04 12:34:06
+1250,1894,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2024-05-10 18:46:34
+1251,4611,Drug,Allergy,Ciprofloxacin,Life Threatening,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2021-11-25 13:17:43
+1252,1533,Drug,Intolerance,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2022-11-11 12:47:38
+1253,1137,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2022-08-29 14:50:20
+1254,2094,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-10-04 13:31:45
+1255,4744,Environmental,Allergy,Latex,Moderate,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2024-06-22 05:22:25
+1256,265,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2024-08-23 03:31:13
+1257,1479,Food,Allergy,Eggs,Severe,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2025-03-25 14:47:21
+1258,1513,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-01-24 13:45:07
+1259,4264,Drug,Intolerance,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Inactive,Clinical Documentation,2024-12-18 13:30:43
+1260,960,Drug,Allergy,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Active,Clinical Documentation,2020-06-05 15:41:54
+1261,3096,Food,Allergy,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Inactive,Clinical Documentation,2024-11-21 19:05:15
+1262,2281,Food,Allergy,Eggs,Life Threatening,102263004,SNOMED CT,SNOMED CT!102263004,Active,Clinical Documentation,2021-01-31 14:48:50
+1263,2123,Food,Allergy,Wheat,Moderate,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2024-10-12 19:54:13
+1264,3756,Food,Allergy,Soy,Mild,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2024-10-22 15:12:53
+1265,574,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2025-02-02 08:59:03
+1266,1451,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2022-07-24 19:06:24
+1267,2671,Drug,Allergy,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Inactive,Clinical Documentation,2024-09-23 11:14:18
+1268,3351,Food,Allergy,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2025-05-01 06:46:48
+1271,3650,Environmental,Allergy,Pollen,Mild,21719001,SNOMED CT,SNOMED CT!21719001,Active,Clinical Documentation,2024-10-23 00:14:50
+1272,3584,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2025-03-12 15:01:28
+1273,4187,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2024-09-09 17:26:52
+1274,4656,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Inactive,Clinical Documentation,2023-01-11 20:00:49
+1275,2051,Drug,Allergy,Penicillin,Severe,7980,RxNorm,RxNorm!7980,Inactive,Clinical Documentation,2025-02-09 00:27:23
+1276,3768,Drug,Allergy,Ibuprofen,Mild,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2023-07-01 11:27:01
+1277,4185,Drug,Adverse Reaction,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2023-10-24 13:51:34
+1278,1951,Drug,Intolerance,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Inactive,Clinical Documentation,2022-09-22 07:11:27
+1280,3748,Food,Allergy,Shellfish,Severe,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2020-06-12 11:02:37
+1281,1512,Drug,Allergy,Contrast media (Iodine),Life Threatening,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2021-07-05 12:41:59
+1282,3186,Drug,Allergy,Penicillin,Life Threatening,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2022-10-06 06:00:26
+1283,3670,Food,Intolerance,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2025-07-01 04:30:32
+1284,577,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2020-03-12 11:21:53
+1285,986,Food,Intolerance,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2025-06-22 03:57:26
+1286,3272,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-06-11 17:15:42
+1287,1075,Environmental,Allergy,Latex,Moderate,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2023-06-18 07:41:01
+1289,1715,Drug,Allergy,Lisinopril,Moderate,29046,RxNorm,RxNorm!29046,Active,Clinical Documentation,2024-12-10 06:50:36
+1290,4486,Drug,Intolerance,Codeine,Moderate,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2023-12-15 07:52:03
+1291,1201,Drug,Allergy,Codeine,Life Threatening,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2021-10-26 17:46:53
+1292,1385,Environmental,Allergy,Pet dander,Moderate,232350006,SNOMED CT,SNOMED CT!232350006,Inactive,Clinical Documentation,2021-01-02 19:00:50
+1293,4100,Food,Allergy,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Inactive,Clinical Documentation,2020-06-01 18:34:19
+1294,4009,Drug,Allergy,Contrast media (Iodine),Life Threatening,81009,RxNorm,RxNorm!81009,Inactive,Clinical Documentation,2025-03-15 15:11:05
+1297,347,Drug,Intolerance,Morphine,Mild,7052,RxNorm,RxNorm!7052,Inactive,Clinical Documentation,2025-05-08 03:54:03
+1298,426,Drug,Allergy,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2024-12-16 21:31:12
+1299,156,Drug,Allergy,Codeine,Life Threatening,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-02-17 13:59:27
+1301,2826,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2025-01-18 02:37:37
+1303,1304,Food,Intolerance,Soy,Moderate,226553002,SNOMED CT,SNOMED CT!226553002,Active,Clinical Documentation,2023-12-30 23:42:37
+1304,3242,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Active,Clinical Documentation,2020-05-15 23:53:35
+1305,3483,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2022-11-28 09:52:41
+1306,4179,Food,Allergy,Wheat,Mild,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2025-03-20 21:28:43
+1307,337,Environmental,Allergy,Latex,Life Threatening,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2025-04-29 16:07:49
+1308,1063,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2024-10-07 22:25:36
+1309,2579,Drug,Allergy,Sulfonamides,Life Threatening,10180,RxNorm,RxNorm!10180,Inactive,Clinical Documentation,2024-08-11 21:29:33
+1310,2131,Food,Allergy,Fish,Life Threatening,102264005,SNOMED CT,SNOMED CT!102264005,Active,Clinical Documentation,2024-10-15 08:19:51
+1313,2298,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-03-04 13:02:30
+1314,2949,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-11-18 19:13:38
+1315,3809,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-11-18 08:09:59
+1316,2163,Environmental,Allergy,Pet dander,Moderate,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2023-03-11 07:59:14
+1317,4071,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-07-02 05:47:39
+1318,318,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2025-06-05 02:59:27
+1319,2989,Environmental,Allergy,Mold,Moderate,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2021-03-28 03:56:02
+1320,3149,Drug,Intolerance,Cephalexin,Moderate,2176,RxNorm,RxNorm!2176,Inactive,Clinical Documentation,2024-10-01 15:54:16
+1322,2054,Drug,Allergy,Warfarin,Moderate,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2025-07-08 03:00:29
+1323,2822,Environmental,Allergy,Latex,Life Threatening,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2024-11-13 21:06:48
+1324,1450,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2025-01-15 11:20:09
+1325,2819,Environmental,Allergy,Pollen,Moderate,21719001,SNOMED CT,SNOMED CT!21719001,Inactive,Clinical Documentation,2024-12-12 05:04:29
+1326,3841,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-11-29 21:57:22
+1327,2441,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2021-12-24 00:37:40
+1328,3161,Environmental,Allergy,Dust mites,Mild,232347008,SNOMED CT,SNOMED CT!232347008,Inactive,Clinical Documentation,2022-01-09 09:03:20
+1329,4158,Drug,Allergy,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2023-12-14 01:50:06
+1330,3032,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Inactive,Clinical Documentation,2023-05-19 13:12:35
+1331,2472,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Inactive,Clinical Documentation,2025-01-29 02:29:54
+1332,1016,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-10-26 18:31:38
+1333,1822,Food,Intolerance,Peanuts,Mild,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2025-04-05 21:14:04
+1334,1118,Food,Allergy,Shellfish,Moderate,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2023-06-16 04:38:52
+1335,4020,Food,Allergy,Shellfish,Mild,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2024-09-08 20:18:00
+1336,811,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2025-07-18 02:07:44
+1337,4941,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Inactive,Clinical Documentation,2025-07-02 09:07:45
+1338,2450,Drug,Allergy,Ciprofloxacin,Life Threatening,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2023-02-10 20:14:37
+1339,2304,Food,Intolerance,Shellfish,Moderate,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2025-05-15 14:43:49
+1340,3259,Drug,Allergy,Aspirin,Severe,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2023-08-23 09:12:42
+1341,3890,Drug,Intolerance,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2022-12-30 01:44:11
+1342,4515,Food,Allergy,Milk,Life Threatening,425525006,SNOMED CT,SNOMED CT!425525006,Inactive,Clinical Documentation,2023-04-15 17:05:24
+1343,581,Drug,Adverse Reaction,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Inactive,Clinical Documentation,2025-04-22 22:10:27
+1344,4337,Drug,Intolerance,Erythromycin,Moderate,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2023-09-23 19:40:56
+1345,2561,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2020-04-28 00:29:28
+1346,3517,Food,Intolerance,Milk,Moderate,425525006,SNOMED CT,SNOMED CT!425525006,Inactive,Clinical Documentation,2021-03-16 15:00:35
+1347,2247,Food,Allergy,Wheat,Moderate,412071004,SNOMED CT,SNOMED CT!412071004,Active,Clinical Documentation,2021-04-19 05:25:15
+1348,941,Drug,Allergy,Contrast media (Iodine),Moderate,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2025-06-15 14:11:21
+1349,572,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2022-05-19 14:14:17
+1350,4083,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2021-04-07 06:53:18
+1351,4301,Drug,Allergy,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Inactive,Clinical Documentation,2022-11-15 14:28:35
+1353,2103,Drug,Allergy,Ibuprofen,Mild,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2024-07-01 03:16:17
+1355,3994,Drug,Allergy,Contrast media (Iodine),Life Threatening,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2021-10-19 02:42:19
+1356,3778,Environmental,Allergy,Latex,Severe,1003755004,SNOMED CT,SNOMED CT!1003755004,Active,Clinical Documentation,2020-06-01 11:59:21
+1357,16,Drug,Allergy,Sulfonamides,Mild,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2022-05-08 10:26:45
+1358,4279,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2023-03-16 17:40:48
+1359,575,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2022-08-28 03:50:48
+1361,4850,Drug,Intolerance,Amoxicillin,Mild,723,RxNorm,RxNorm!723,Active,Clinical Documentation,2025-02-04 09:32:43
+1362,1892,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-10-18 05:40:32
+1363,2047,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2024-09-16 18:51:53
+1364,2011,Food,Allergy,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2023-09-25 12:41:02
+1365,201,Drug,Adverse Reaction,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Inactive,Clinical Documentation,2023-03-21 12:01:21
+1366,1880,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Active,Clinical Documentation,2025-01-25 22:49:41
+1368,4036,Environmental,Allergy,Latex,Mild,1003755004,SNOMED CT,SNOMED CT!1003755004,Inactive,Clinical Documentation,2022-12-14 17:33:51
+1369,2894,Environmental,Allergy,Pet dander,Mild,232350006,SNOMED CT,SNOMED CT!232350006,Active,Clinical Documentation,2024-12-18 19:37:42
+1370,4501,Drug,Allergy,Codeine,Life Threatening,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2025-01-20 03:22:54
+1371,746,Food,Allergy,Wheat,Life Threatening,412071004,SNOMED CT,SNOMED CT!412071004,Inactive,Clinical Documentation,2021-04-09 06:43:37
+1372,2290,Drug,Allergy,Ibuprofen,Moderate,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2024-10-16 20:00:17
+1373,1711,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2021-01-13 20:17:06
+1374,4396,Drug,Intolerance,Metformin,Moderate,6809,RxNorm,RxNorm!6809,Inactive,Clinical Documentation,2021-10-25 16:36:57
+1375,3567,Drug,Allergy,Aspirin,Severe,1191,RxNorm,RxNorm!1191,Active,Clinical Documentation,2021-09-26 22:50:35
+1376,2885,Food,Allergy,Tree nuts,Mild,782415009,SNOMED CT,SNOMED CT!782415009,Active,Clinical Documentation,2023-10-07 18:10:33
+1377,3503,Drug,Allergy,Sulfonamides,Moderate,10180,RxNorm,RxNorm!10180,Active,Clinical Documentation,2023-11-03 21:22:34
+1378,4498,Drug,Intolerance,Metformin,Mild,6809,RxNorm,RxNorm!6809,Active,Clinical Documentation,2025-04-04 13:10:31
+1379,2295,Drug,Adverse Reaction,Ibuprofen,Severe,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2024-05-15 00:25:39
+1380,3966,Drug,Allergy,Contrast media (Iodine),Severe,81009,RxNorm,RxNorm!81009,Active,Clinical Documentation,2024-12-23 18:31:43
+1381,4621,Food,Allergy,Shellfish,Life Threatening,300913006,SNOMED CT,SNOMED CT!300913006,Active,Clinical Documentation,2024-06-06 13:50:53
+1382,4738,Drug,Adverse Reaction,Warfarin,Severe,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2023-12-06 09:49:13
+1383,3084,Food,Allergy,Milk,Mild,425525006,SNOMED CT,SNOMED CT!425525006,Active,Clinical Documentation,2025-06-13 05:13:09
+1384,2896,Drug,Allergy,Morphine,Life Threatening,7052,RxNorm,RxNorm!7052,Inactive,Clinical Documentation,2024-04-22 22:08:00
+1385,649,Drug,Intolerance,Erythromycin,Mild,4053,RxNorm,RxNorm!4053,Active,Clinical Documentation,2023-10-17 04:36:43
+1386,707,Drug,Intolerance,Ciprofloxacin,Moderate,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2024-06-12 18:23:48
+1388,3286,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Inactive,Clinical Documentation,2024-03-10 08:45:24
+1389,4995,Drug,Allergy,Aspirin,Severe,1191,RxNorm,RxNorm!1191,Inactive,Clinical Documentation,2024-07-02 17:54:59
+1390,4106,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2024-10-27 09:39:34
+1391,270,Drug,Allergy,Ciprofloxacin,Mild,2551,RxNorm,RxNorm!2551,Active,Clinical Documentation,2024-12-11 00:08:02
+1392,1035,Food,Allergy,Peanuts,Moderate,91935009,SNOMED CT,SNOMED CT!91935009,Active,Clinical Documentation,2023-07-21 02:06:38
+1393,3744,Drug,Allergy,Warfarin,Mild,11289,RxNorm,RxNorm!11289,Active,Clinical Documentation,2025-02-09 05:45:43
+1394,4311,Drug,Intolerance,Codeine,Mild,2670,RxNorm,RxNorm!2670,Active,Clinical Documentation,2024-10-02 14:00:31
+1395,351,Drug,Intolerance,Morphine,Moderate,7052,RxNorm,RxNorm!7052,Inactive,Clinical Documentation,2024-12-13 23:59:22
+1396,2428,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2025-06-21 00:04:07
+1397,854,Environmental,Allergy,Mold,Mild,84489001,SNOMED CT,SNOMED CT!84489001,Active,Clinical Documentation,2024-09-23 07:29:54
+1398,1256,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2023-04-24 03:24:56
+1399,1698,Drug,Allergy,Ibuprofen,Mild,5640,RxNorm,RxNorm!5640,Active,Clinical Documentation,2023-10-26 15:45:07
+1400,1206,Drug,Intolerance,Azithromycin,Mild,18631,RxNorm,RxNorm!18631,Inactive,Clinical Documentation,2023-02-13 16:53:29
+1401,4953,Drug,Allergy,Penicillin,Mild,7980,RxNorm,RxNorm!7980,Active,Clinical Documentation,2021-05-27 11:51:48
+1402,244,Drug,Allergy,Azithromycin,Moderate,18631,RxNorm,RxNorm!18631,Active,Clinical Documentation,2022-09-18 21:58:51
+1403,1166,Drug,No Known Allergies,NKDA,,409137002,SNOMED CT,SNOMED CT!409137002,Inactive,Clinical Documentation,2020-12-04 23:14:18

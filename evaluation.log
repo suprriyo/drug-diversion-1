@@ -1,0 +1,183 @@
+2025-10-05 13:46:44,174 - __main__ - INFO - ============================================================
+2025-10-05 13:46:44,175 - __main__ - INFO - STARTING COMPREHENSIVE DIVERSION DETECTION EVALUATION
+2025-10-05 13:46:44,175 - __main__ - INFO - ============================================================
+2025-10-05 13:46:44,176 - __main__ - INFO - STEP 1: Loading existing risk assessments...
+2025-10-05 13:46:44,176 - __main__ - INFO - Loading existing risk assessments from provider_diversion_risk_scores.csv
+2025-10-05 13:46:44,216 - __main__ - INFO - Successfully loaded 500 risk assessments
+2025-10-05 13:46:44,217 - __main__ - INFO - Risk score statistics:
+2025-10-05 13:46:44,217 - __main__ - INFO -   - Mean: 19.8
+2025-10-05 13:46:44,217 - __main__ - INFO -   - Min: 0.0
+2025-10-05 13:46:44,218 - __main__ - INFO -   - Max: 100.0
+2025-10-05 13:46:44,218 - __main__ - INFO -   - Anomalies detected: 50 (10.0%)
+2025-10-05 13:46:44,218 - __main__ - INFO - STEP 2: Initializing evaluation system...
+2025-10-05 13:46:44,219 - __main__ - INFO - STEP 3: Evaluating performance against ground truth...
+2025-10-05 13:46:44,219 - evaluation_system - INFO - === EVALUATING MODEL PERFORMANCE ===
+2025-10-05 13:46:44,219 - evaluation_system - INFO - Loading ground truth data from provider_features_basic.csv
+2025-10-05 13:46:44,238 - evaluation_system - INFO - Ground truth statistics:
+2025-10-05 13:46:44,238 - evaluation_system - INFO -   - Total providers: 500
+2025-10-05 13:46:44,238 - evaluation_system - INFO -   - Suspicious providers (with injections): 51
+2025-10-05 13:46:44,239 - evaluation_system - INFO -   - Normal providers: 449
+2025-10-05 13:46:44,239 - evaluation_system - INFO -   - Injection rate: 10.2%
+2025-10-05 13:46:44,239 - evaluation_system - INFO -   - injected_high_waste: 292 providers
+2025-10-05 13:46:44,239 - evaluation_system - INFO -   - injected_larger_pull: 0 providers
+2025-10-05 13:46:44,240 - evaluation_system - INFO -   - injected_post_discharge: 30 providers
+2025-10-05 13:46:44,240 - evaluation_system - INFO -   - injected_delayed_admin: 0 providers
+2025-10-05 13:46:44,240 - evaluation_system - INFO - Loading predictions for 500 providers
+2025-10-05 13:46:44,243 - evaluation_system - INFO - Prediction statistics:
+2025-10-05 13:46:44,243 - evaluation_system - INFO -   - Total predictions: 500
+2025-10-05 13:46:44,244 - evaluation_system - INFO -   - Predicted anomalies: 50
+2025-10-05 13:46:44,244 - evaluation_system - INFO -   - Predicted anomaly rate: 10.0%
+2025-10-05 13:46:44,254 - evaluation_system - INFO - Evaluating 500 providers with both ground truth and predictions
+2025-10-05 13:46:44,280 - evaluation_system - INFO - === EVALUATION RESULTS ===
+2025-10-05 13:46:44,280 - evaluation_system - INFO - Precision: 0.680
+2025-10-05 13:46:44,280 - evaluation_system - INFO - Recall: 0.667
+2025-10-05 13:46:44,281 - evaluation_system - INFO - F1-Score: 0.673
+2025-10-05 13:46:44,281 - evaluation_system - INFO - Accuracy: 0.934
+2025-10-05 13:46:44,281 - evaluation_system - INFO - ROC AUC: 0.943
+2025-10-05 13:46:44,281 - evaluation_system - INFO - Average Precision: 0.703
+2025-10-05 13:46:44,281 - evaluation_system - INFO - 
+Confusion Matrix:
+2025-10-05 13:46:44,282 - evaluation_system - INFO -                  Predicted
+2025-10-05 13:46:44,282 - evaluation_system - INFO - Actual    Normal  Suspicious
+2025-10-05 13:46:44,282 - evaluation_system - INFO - Normal       433        16
+2025-10-05 13:46:44,282 - evaluation_system - INFO - Suspicious    17        34
+2025-10-05 13:46:44,282 - evaluation_system - INFO - 
+Classification Report:
+2025-10-05 13:46:44,283 - evaluation_system - INFO -               precision    recall  f1-score   support
+
+      Normal       0.96      0.96      0.96       449
+  Suspicious       0.68      0.67      0.67        51
+
+    accuracy                           0.93       500
+   macro avg       0.82      0.82      0.82       500
+weighted avg       0.93      0.93      0.93       500
+
+2025-10-05 13:46:44,283 - evaluation_system - INFO - 
+Provider Analysis:
+2025-10-05 13:46:44,283 - evaluation_system - INFO - True Positives (34): [10027, 10054, 10060, 10074, 10075, 10091, 10103, 10108, 10118, 10120]...
+2025-10-05 13:46:44,283 - evaluation_system - INFO - False Positives (16): [10101, 10113, 10154, 10177, 10187, 10196, 10198, 10265, 10281, 10418]...
+2025-10-05 13:46:44,283 - evaluation_system - INFO - False Negatives (17): [10023, 10051, 10129, 10139, 10163, 10206, 10223, 10307, 10380, 10382]...
+2025-10-05 13:46:44,284 - evaluation_system - INFO - 
+=== FALSE POSITIVE ANALYSIS ===
+2025-10-05 13:46:44,286 - evaluation_system - INFO - Analyzing 16 false positive providers:
+2025-10-05 13:46:44,288 - evaluation_system - INFO -   Provider 10467: Risk=74.0, Model Score=-0.611
+2025-10-05 13:46:44,288 - evaluation_system - INFO -   Provider 10196: Risk=70.8, Model Score=-0.599
+2025-10-05 13:46:44,289 - evaluation_system - INFO -   Provider 10500: Risk=63.6, Model Score=-0.573
+2025-10-05 13:46:44,289 - evaluation_system - INFO -   Provider 10459: Risk=59.6, Model Score=-0.558
+2025-10-05 13:46:44,290 - evaluation_system - INFO -   Provider 10265: Risk=56.9, Model Score=-0.549
+2025-10-05 13:46:44,290 - evaluation_system - INFO - False Positive Risk Score Stats:
+2025-10-05 13:46:44,290 - evaluation_system - INFO -   - Mean: 53.5
+2025-10-05 13:46:44,291 - evaluation_system - INFO -   - Median: 50.5
+2025-10-05 13:46:44,292 - evaluation_system - INFO -   - Min: 44.3
+2025-10-05 13:46:44,293 - evaluation_system - INFO -   - Max: 74.0
+2025-10-05 13:46:44,293 - evaluation_system - INFO - 
+=== FALSE NEGATIVE ANALYSIS ===
+2025-10-05 13:46:44,294 - evaluation_system - INFO - Analyzing 17 false negative providers:
+2025-10-05 13:46:44,294 - evaluation_system - INFO -   Provider 10023: Risk=31.1, Injections=['post_discharge']
+2025-10-05 13:46:44,295 - evaluation_system - INFO -   Provider 10051: Risk=24.7, Injections=['high_waste']
+2025-10-05 13:46:44,295 - evaluation_system - INFO -   Provider 10129: Risk=23.3, Injections=['high_waste']
+2025-10-05 13:46:44,295 - evaluation_system - INFO -   Provider 10139: Risk=31.4, Injections=['post_discharge']
+2025-10-05 13:46:44,296 - evaluation_system - INFO -   Provider 10163: Risk=39.2, Injections=['post_discharge']
+2025-10-05 13:46:44,296 - evaluation_system - INFO -   Provider 10206: Risk=27.3, Injections=['high_waste']
+2025-10-05 13:46:44,296 - evaluation_system - INFO -   Provider 10223: Risk=33.2, Injections=['post_discharge']
+2025-10-05 13:46:44,297 - evaluation_system - INFO -   Provider 10307: Risk=30.3, Injections=['post_discharge']
+2025-10-05 13:46:44,298 - evaluation_system - INFO -   Provider 10380: Risk=27.1, Injections=['high_waste']
+2025-10-05 13:46:44,300 - evaluation_system - INFO -   Provider 10382: Risk=39.7, Injections=['high_waste']
+2025-10-05 13:46:44,300 - evaluation_system - INFO -   Provider 10385: Risk=32.2, Injections=['high_waste']
+2025-10-05 13:46:44,301 - evaluation_system - INFO -   Provider 10398: Risk=41.8, Injections=['post_discharge']
+2025-10-05 13:46:44,301 - evaluation_system - INFO -   Provider 10422: Risk=36.0, Injections=['high_waste']
+2025-10-05 13:46:44,302 - evaluation_system - INFO -   Provider 10433: Risk=14.0, Injections=['high_waste']
+2025-10-05 13:46:44,302 - evaluation_system - INFO -   Provider 10478: Risk=26.1, Injections=['high_waste']
+2025-10-05 13:46:44,302 - evaluation_system - INFO -   Provider 10486: Risk=33.0, Injections=['post_discharge']
+2025-10-05 13:46:44,303 - evaluation_system - INFO -   Provider 10493: Risk=40.2, Injections=['high_waste']
+2025-10-05 13:46:44,303 - evaluation_system - INFO - False Negative Risk Score Stats:
+2025-10-05 13:46:44,303 - evaluation_system - INFO -   - Mean: 31.2
+2025-10-05 13:46:44,304 - evaluation_system - INFO -   - Median: 31.4
+2025-10-05 13:46:44,304 - evaluation_system - INFO -   - Min: 14.0
+2025-10-05 13:46:44,307 - evaluation_system - INFO -   - Max: 41.8
+2025-10-05 13:46:44,307 - __main__ - INFO - STEP 4: Validating suspicious provider identification...
+2025-10-05 13:46:44,307 - evaluation_system - INFO - === VALIDATING SUSPICIOUS PROVIDER IDENTIFICATION ===
+2025-10-05 13:46:44,308 - evaluation_system - INFO - Loading ground truth data from provider_features_basic.csv
+2025-10-05 13:46:44,319 - evaluation_system - INFO - Ground truth statistics:
+2025-10-05 13:46:44,319 - evaluation_system - INFO -   - Total providers: 500
+2025-10-05 13:46:44,319 - evaluation_system - INFO -   - Suspicious providers (with injections): 51
+2025-10-05 13:46:44,319 - evaluation_system - INFO -   - Normal providers: 449
+2025-10-05 13:46:44,321 - evaluation_system - INFO -   - Injection rate: 10.2%
+2025-10-05 13:46:44,321 - evaluation_system - INFO -   - injected_high_waste: 292 providers
+2025-10-05 13:46:44,321 - evaluation_system - INFO -   - injected_larger_pull: 0 providers
+2025-10-05 13:46:44,321 - evaluation_system - INFO -   - injected_post_discharge: 30 providers
+2025-10-05 13:46:44,322 - evaluation_system - INFO -   - injected_delayed_admin: 0 providers
+2025-10-05 13:46:44,323 - evaluation_system - INFO - Loading predictions for 500 providers
+2025-10-05 13:46:44,324 - evaluation_system - INFO - Prediction statistics:
+2025-10-05 13:46:44,324 - evaluation_system - INFO -   - Total predictions: 500
+2025-10-05 13:46:44,324 - evaluation_system - INFO -   - Predicted anomalies: 50
+2025-10-05 13:46:44,325 - evaluation_system - INFO -   - Predicted anomaly rate: 10.0%
+2025-10-05 13:46:44,363 - evaluation_system - INFO - Validation Results:
+2025-10-05 13:46:44,364 - evaluation_system - INFO -   - Total known suspicious providers: 51
+2025-10-05 13:46:44,364 - evaluation_system - INFO -   - Correctly identified in top 50: 34
+2025-10-05 13:46:44,364 - evaluation_system - INFO -   - Identification rate: 66.7%
+2025-10-05 13:46:44,364 - evaluation_system - INFO -   - Median rank of suspicious providers: 36.0
+2025-10-05 13:46:44,365 - evaluation_system - INFO - 
+Top 10 Known Suspicious Providers by Model Ranking:
+2025-10-05 13:46:44,365 - evaluation_system - INFO -    1. Provider 10372: Rank=  1, Risk=100.0, Injections=['high_waste', 'post_discharge']
+2025-10-05 13:46:44,365 - evaluation_system - INFO -    2. Provider 10123: Rank=  2, Risk=88.9, Injections=['post_discharge']
+2025-10-05 13:46:44,365 - evaluation_system - INFO -    3. Provider 10338: Rank=  3, Risk=87.2, Injections=['high_waste']
+2025-10-05 13:46:44,365 - evaluation_system - INFO -    4. Provider 10060: Rank=  4, Risk=83.8, Injections=['high_waste', 'post_discharge']
+2025-10-05 13:46:44,366 - evaluation_system - INFO -    5. Provider 10397: Rank=  5, Risk=80.3, Injections=['high_waste']
+2025-10-05 13:46:44,366 - evaluation_system - INFO -    6. Provider 10074: Rank=  6, Risk=79.1, Injections=['high_waste']
+2025-10-05 13:46:44,366 - evaluation_system - INFO -    7. Provider 10075: Rank=  7, Risk=76.6, Injections=['high_waste']
+2025-10-05 13:46:44,366 - evaluation_system - INFO -    8. Provider 10271: Rank=  8, Risk=76.0, Injections=['post_discharge']
+2025-10-05 13:46:44,367 - evaluation_system - INFO -    9. Provider 10200: Rank= 11, Risk=69.2, Injections=['post_discharge']
+2025-10-05 13:46:44,367 - evaluation_system - INFO -   10. Provider 10256: Rank= 12, Risk=68.5, Injections=['high_waste']
+2025-10-05 13:46:44,367 - __main__ - INFO - STEP 5: Creating evaluation visualizations...
+2025-10-05 13:46:44,367 - evaluation_system - INFO - Creating evaluation visualizations...
+2025-10-05 13:46:46,449 - evaluation_system - INFO - Created 2 visualization files
+2025-10-05 13:46:46,450 - __main__ - INFO - STEP 6: Exporting evaluation report...
+2025-10-05 13:46:46,450 - evaluation_system - INFO - Exporting evaluation report to diversion_detection_evaluation_report.txt
+2025-10-05 13:46:46,451 - evaluation_system - INFO - Evaluation report exported to diversion_detection_evaluation_report.txt
+2025-10-05 13:46:46,451 - __main__ - INFO - STEP 7: Generating summary and recommendations...
+2025-10-05 13:46:46,451 - __main__ - INFO - ========================================
+2025-10-05 13:46:46,452 - __main__ - INFO - EVALUATION SUMMARY AND RECOMMENDATIONS
+2025-10-05 13:46:46,452 - __main__ - INFO - ========================================
+2025-10-05 13:46:46,452 - __main__ - INFO - PERFORMANCE ASSESSMENT:
+2025-10-05 13:46:46,462 - __main__ - INFO - 
+RECOMMENDATIONS:
+2025-10-05 13:46:46,462 - __main__ - INFO - • Investigate 16 false positive cases for pattern analysis
+2025-10-05 13:46:46,463 - __main__ - INFO - • Analyze 17 false negative cases to improve detection
+2025-10-05 13:46:46,463 - __main__ - INFO - 
+NEXT STEPS:
+2025-10-05 13:46:46,463 - __main__ - INFO - 1. Review detailed evaluation report for specific provider analysis
+2025-10-05 13:46:46,463 - __main__ - INFO - 2. Examine visualization plots for pattern insights
+2025-10-05 13:46:46,463 - __main__ - INFO - 3. Consider model tuning based on performance metrics
+2025-10-05 13:46:46,464 - __main__ - INFO - 4. Validate results with domain experts
+2025-10-05 13:46:46,464 - __main__ - INFO - 5. Plan deployment strategy based on performance assessment
+2025-10-05 13:46:46,464 - __main__ - INFO - STEP 8: Exporting detailed evaluation results...
+2025-10-05 13:46:46,464 - evaluation_system - INFO - Loading ground truth data from provider_features_basic.csv
+2025-10-05 13:46:46,485 - evaluation_system - INFO - Ground truth statistics:
+2025-10-05 13:46:46,485 - evaluation_system - INFO -   - Total providers: 500
+2025-10-05 13:46:46,485 - evaluation_system - INFO -   - Suspicious providers (with injections): 51
+2025-10-05 13:46:46,487 - evaluation_system - INFO -   - Normal providers: 449
+2025-10-05 13:46:46,492 - evaluation_system - INFO -   - Injection rate: 10.2%
+2025-10-05 13:46:46,493 - evaluation_system - INFO -   - injected_high_waste: 292 providers
+2025-10-05 13:46:46,498 - evaluation_system - INFO -   - injected_larger_pull: 0 providers
+2025-10-05 13:46:46,498 - evaluation_system - INFO -   - injected_post_discharge: 30 providers
+2025-10-05 13:46:46,499 - evaluation_system - INFO -   - injected_delayed_admin: 0 providers
+2025-10-05 13:46:46,499 - evaluation_system - INFO - Loading predictions for 500 providers
+2025-10-05 13:46:46,504 - evaluation_system - INFO - Prediction statistics:
+2025-10-05 13:46:46,504 - evaluation_system - INFO -   - Total predictions: 500
+2025-10-05 13:46:46,504 - evaluation_system - INFO -   - Predicted anomalies: 50
+2025-10-05 13:46:46,505 - evaluation_system - INFO -   - Predicted anomaly rate: 10.0%
+2025-10-05 13:46:46,535 - __main__ - INFO - Exported detailed results for 500 providers to detailed_evaluation_results.csv
+2025-10-05 13:46:46,541 - __main__ - INFO - Evaluation category breakdown:
+2025-10-05 13:46:46,542 - __main__ - INFO -   - True Negative: 433
+2025-10-05 13:46:46,542 - __main__ - INFO -   - True Positive: 34
+2025-10-05 13:46:46,544 - __main__ - INFO -   - False Negative: 17
+2025-10-05 13:46:46,545 - __main__ - INFO -   - False Positive: 16
+2025-10-05 13:46:46,546 - __main__ - INFO - ============================================================
+2025-10-05 13:46:46,546 - __main__ - INFO - EVALUATION COMPLETED SUCCESSFULLY
+2025-10-05 13:46:46,546 - __main__ - INFO - ============================================================
+2025-10-05 13:46:46,547 - __main__ - INFO - Generated files:
+2025-10-05 13:46:46,547 - __main__ - INFO -   - Evaluation report: diversion_detection_evaluation_report.txt
+2025-10-05 13:46:46,547 - __main__ - INFO -   - Detailed results: detailed_evaluation_results.csv
+2025-10-05 13:46:46,547 - __main__ - INFO -   - Visualizations: ./confusion_matrix.png, ./performance_metrics.png
+2025-10-05 13:46:46,547 - __main__ - INFO -   - Log file: evaluation.log

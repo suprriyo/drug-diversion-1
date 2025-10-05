@@ -1,0 +1,60 @@
+DIVERSION PATTERN DETECTION - EVALUATION REPORT
+============================================================
+
+PERFORMANCE METRICS
+--------------------
+Precision:         0.820
+Recall:            0.804
+F1-Score:          0.812
+Accuracy:          0.962
+ROC AUC:           0.985
+Average Precision: 0.898
+
+CONFUSION MATRIX
+----------------
+                 Predicted
+Actual    Normal  Suspicious
+Normal       440         9
+Suspicious    10        41
+
+CLASSIFICATION REPORT
+---------------------
+              precision    recall  f1-score   support
+
+      Normal       0.98      0.98      0.98       449
+  Suspicious       0.82      0.80      0.81        51
+
+    accuracy                           0.96       500
+   macro avg       0.90      0.89      0.90       500
+weighted avg       0.96      0.96      0.96       500
+
+PROVIDER ANALYSIS
+-----------------
+True Positives (41): [10027, 10054, 10060, 10074, 10075, 10091, 10103, 10108, 10118, 10120, 10123, 10124, 10133, 10134, 10139, 10163, 10192, 10200, 10216, 10223, 10245, 10256, 10271, 10275, 10276, 10292, 10302, 10306, 10307, 10338, 10343, 10372, 10382, 10383, 10388, 10397, 10398, 10426, 10431, 10465, 10493]
+False Positives (9): [10101, 10154, 10196, 10198, 10265, 10452, 10459, 10467, 10500]
+False Negatives (10): [10023, 10051, 10129, 10206, 10380, 10385, 10422, 10433, 10478, 10486]
+
+SUSPICIOUS PROVIDER VALIDATION
+------------------------------
+Total known suspicious providers: 51
+Correctly identified in top 20: 20
+Identification rate: 39.2%
+Median rank of suspicious providers: 28.0
+
+TOP SUSPICIOUS PROVIDER RANKINGS
+---------------------------------
+ 1. Provider 10372: Rank=  1, Risk=100.0, Injections=['high_waste', 'post_discharge']
+ 2. Provider 10060: Rank=  2, Risk=97.9, Injections=['high_waste', 'post_discharge']
+ 3. Provider 10123: Rank=  3, Risk=92.6, Injections=['post_discharge']
+ 4. Provider 10338: Rank=  4, Risk=90.9, Injections=['high_waste']
+ 5. Provider 10075: Rank=  5, Risk=89.7, Injections=['high_waste']
+ 6. Provider 10074: Rank=  6, Risk=85.8, Injections=['high_waste']
+ 7. Provider 10397: Rank=  7, Risk=84.6, Injections=['high_waste']
+ 8. Provider 10256: Rank=  8, Risk=81.9, Injections=['high_waste']
+ 9. Provider 10120: Rank=  9, Risk=78.3, Injections=['high_waste']
+10. Provider 10465: Rank= 10, Risk=78.1, Injections=['post_discharge']
+11. Provider 10200: Rank= 11, Risk=75.6, Injections=['post_discharge']
+12. Provider 10388: Rank= 12, Risk=74.6, Injections=['high_waste', 'post_discharge']
+13. Provider 10271: Rank= 13, Risk=73.4, Injections=['post_discharge']
+14. Provider 10134: Rank= 14, Risk=72.5, Injections=['post_discharge']
+15. Provider 10192: Rank= 15, Risk=72.2, Injections=['post_discharge']

@@ -1,0 +1,97 @@
+synonym_id,catalog_cd,primary_name,synonym_name,dnum_cki,cnum_cki,synonym_type
+1,11001,Morphine,Morphine Sulfate,DNUM!2000001,CNUM!3000001,Generic
+2,11002,Morphine,Morphine Sulfate,DNUM!2000002,CNUM!3000002,Generic
+3,11003,Morphine,Morphine Sulfate,DNUM!2000003,CNUM!3000003,Generic
+4,11004,Morphine,MS Contin,DNUM!2000004,CNUM!3000004,Brand ER
+5,11005,Morphine,MS Contin,DNUM!2000005,CNUM!3000005,Brand ER
+6,11006,Morphine,MS Contin,DNUM!2000006,CNUM!3000006,Brand ER
+7,11007,Morphine,MS Contin,DNUM!2000007,CNUM!3000007,Brand ER
+8,11008,Fentanyl,Duragesic,DNUM!2000008,CNUM!3000008,Brand
+9,11009,Fentanyl,Duragesic,DNUM!2000009,CNUM!3000009,Brand
+10,11010,Fentanyl,Duragesic,DNUM!2000010,CNUM!3000010,Brand
+11,11011,Fentanyl,Duragesic,DNUM!2000011,CNUM!3000011,Brand
+12,11012,Fentanyl,Duragesic,DNUM!2000012,CNUM!3000012,Brand
+13,11013,Fentanyl,Sublimaze,DNUM!2000013,CNUM!3000013,Brand
+14,11014,Oxycodone,Roxicodone,DNUM!2000014,CNUM!3000014,Brand
+15,11015,Oxycodone,Roxicodone,DNUM!2000015,CNUM!3000015,Brand
+16,11016,Oxycodone,Roxicodone,DNUM!2000016,CNUM!3000016,Brand
+17,11017,Oxycodone,OxyContin,DNUM!2000017,CNUM!3000017,Brand ER
+18,11018,Oxycodone,Roxicodone,DNUM!2000018,CNUM!3000018,Brand
+19,11019,Hydromorphone,Dilaudid,DNUM!2000019,CNUM!3000019,Brand
+20,11020,Hydromorphone,Dilaudid,DNUM!2000020,CNUM!3000020,Brand
+21,11021,Hydromorphone,Dilaudid,DNUM!2000021,CNUM!3000021,Brand
+22,11022,Hydromorphone,Dilaudid,DNUM!2000022,CNUM!3000022,Brand
+23,11023,Hydromorphone,Dilaudid,DNUM!2000023,CNUM!3000023,Brand
+24,11024,Hydromorphone,Dilaudid,DNUM!2000024,CNUM!3000024,Brand
+25,11025,Hydrocodone,Norco,DNUM!2000025,CNUM!3000025,Combination Brand
+26,11026,Hydrocodone,Norco,DNUM!2000026,CNUM!3000026,Combination Brand
+27,11027,Hydrocodone,Norco,DNUM!2000027,CNUM!3000027,Combination Brand
+28,11028,Tramadol,Ultram,DNUM!2000028,CNUM!3000028,Brand
+29,11029,Tramadol,Ultram ER,DNUM!2000029,CNUM!3000029,Brand ER
+30,11030,Codeine,Codeine Sulfate,DNUM!2000030,CNUM!3000030,Generic
+31,11031,Codeine,Codeine Sulfate,DNUM!2000031,CNUM!3000031,Generic
+32,11032,Codeine,Codeine Sulfate,DNUM!2000032,CNUM!3000032,Generic
+33,11033,Buprenorphine,Subutex,DNUM!2000033,CNUM!3000033,Brand
+34,11034,Buprenorphine,Subutex,DNUM!2000034,CNUM!3000034,Brand
+35,11035,Buprenorphine,Butrans,DNUM!2000035,CNUM!3000035,Brand
+36,11036,Buprenorphine,Butrans,DNUM!2000036,CNUM!3000036,Brand
+37,11037,Buprenorphine,Butrans,DNUM!2000037,CNUM!3000037,Brand
+38,11038,Ketamine,Ketalar,DNUM!2000038,CNUM!3000038,Brand
+39,11039,Ketamine,Ketalar,DNUM!2000039,CNUM!3000039,Brand
+40,11040,Diazepam,Valium,DNUM!2000040,CNUM!3000040,Brand
+41,11041,Diazepam,Valium,DNUM!2000041,CNUM!3000041,Brand
+42,11042,Diazepam,Valium,DNUM!2000042,CNUM!3000042,Brand
+43,11043,Diazepam,Valium,DNUM!2000043,CNUM!3000043,Brand
+44,11044,Lorazepam,Ativan,DNUM!2000044,CNUM!3000044,Brand
+45,11045,Lorazepam,Ativan,DNUM!2000045,CNUM!3000045,Brand
+46,11046,Lorazepam,Ativan,DNUM!2000046,CNUM!3000046,Brand
+47,11047,Lorazepam,Ativan,DNUM!2000047,CNUM!3000047,Brand
+48,11048,Lorazepam,Ativan,DNUM!2000048,CNUM!3000048,Brand
+49,11049,Midazolam,Versed,DNUM!2000049,CNUM!3000049,Brand
+50,11050,Midazolam,Versed,DNUM!2000050,CNUM!3000050,Brand
+51,11051,Midazolam,Versed,DNUM!2000051,CNUM!3000051,Brand
+52,11052,Clonazepam,Klonopin,DNUM!2000052,CNUM!3000052,Brand
+53,11053,Clonazepam,Klonopin,DNUM!2000053,CNUM!3000053,Brand
+54,11054,Clonazepam,Klonopin,DNUM!2000054,CNUM!3000054,Brand
+55,11055,Alprazolam,Xanax,DNUM!2000055,CNUM!3000055,Brand
+56,11056,Alprazolam,Xanax,DNUM!2000056,CNUM!3000056,Brand
+57,11057,Alprazolam,Xanax,DNUM!2000057,CNUM!3000057,Brand
+58,11058,Alprazolam,Xanax,DNUM!2000058,CNUM!3000058,Brand
+59,11059,Zolpidem,Ambien,DNUM!2000059,CNUM!3000059,Brand
+60,11060,Zolpidem,Ambien,DNUM!2000060,CNUM!3000060,Brand
+61,11061,Dextroamphetamine,Dexedrine,DNUM!2000061,CNUM!3000061,Brand
+62,11062,Dextroamphetamine,Dexedrine,DNUM!2000062,CNUM!3000062,Brand
+63,11063,Amphetamine-Dextroamphetamine,Adderall,DNUM!2000063,CNUM!3000063,Brand
+64,11064,Amphetamine-Dextroamphetamine,Adderall,DNUM!2000064,CNUM!3000064,Brand
+65,11065,Amphetamine-Dextroamphetamine,Adderall,DNUM!2000065,CNUM!3000065,Brand
+66,11066,Amphetamine-Dextroamphetamine,Adderall,DNUM!2000066,CNUM!3000066,Brand
+67,11067,Methylphenidate,Ritalin,DNUM!2000067,CNUM!3000067,Brand
+68,11068,Methylphenidate,Ritalin,DNUM!2000068,CNUM!3000068,Brand
+69,11069,Methylphenidate,Ritalin,DNUM!2000069,CNUM!3000069,Brand
+70,11070,Meperidine,Pethidine,DNUM!2000070,CNUM!3000070,Generic
+71,11071,Meperidine,Pethidine,DNUM!2000071,CNUM!3000071,Generic
+72,11072,Meperidine,Pethidine,DNUM!2000072,CNUM!3000072,Generic
+73,11073,Meperidine,Pethidine,DNUM!2000073,CNUM!3000073,Generic
+74,11074,Pentobarbital,Nembutal,DNUM!2000074,CNUM!3000074,Brand
+75,11075,Secobarbital,Seconal,DNUM!2000075,CNUM!3000075,Brand
+76,11076,Phenobarbital,Luminal,DNUM!2000076,CNUM!3000076,Brand
+77,11077,Phenobarbital,Luminal,DNUM!2000077,CNUM!3000077,Brand
+78,11078,Phenobarbital,Luminal,DNUM!2000078,CNUM!3000078,Brand
+79,11079,Phenobarbital,Luminal,DNUM!2000079,CNUM!3000079,Brand
+80,11080,Butalbital,Fioricet,DNUM!2000080,CNUM!3000080,Combination Brand
+81,11081,Carisoprodol,Soma,DNUM!2000081,CNUM!3000081,Brand
+82,11082,Pregabalin,Lyrica,DNUM!2000082,CNUM!3000082,Brand
+83,11083,Pregabalin,Lyrica,DNUM!2000083,CNUM!3000083,Brand
+84,11084,Pregabalin,Lyrica,DNUM!2000084,CNUM!3000084,Brand
+85,11085,Pregabalin,Lyrica,DNUM!2000085,CNUM!3000085,Brand
+86,11086,Pregabalin,Lyrica,DNUM!2000086,CNUM!3000086,Brand
+87,11087,Pregabalin,Lyrica,DNUM!2000087,CNUM!3000087,Brand
+88,11088,Pregabalin,Lyrica,DNUM!2000088,CNUM!3000088,Brand
+89,11089,Gabapentin,Neurontin,DNUM!2000089,CNUM!3000089,Brand
+90,11090,Gabapentin,Neurontin,DNUM!2000090,CNUM!3000090,Brand
+91,11091,Gabapentin,Neurontin,DNUM!2000091,CNUM!3000091,Brand
+92,11092,Gabapentin,Neurontin,DNUM!2000092,CNUM!3000092,Brand
+93,11093,Gabapentin,Neurontin,DNUM!2000093,CNUM!3000093,Brand
+94,11094,Sodium Chloride,Normal Saline,DNUM!2000094,CNUM!3000094,Generic
+95,11095,Sodium Chloride,Half Normal Saline,DNUM!2000095,CNUM!3000095,Generic
+96,11096,Sodium Chloride,Hypertonic Saline,DNUM!2000096,CNUM!3000096,Generic

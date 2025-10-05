@@ -1,0 +1,69 @@
+DIVERSION PATTERN DETECTION ANALYSIS REPORT
+============================================================
+
+EXECUTIVE SUMMARY
+-----------------
+Total Providers Analyzed: 500
+Providers Flagged for Review: 50 (10.0%)
+Average Risk Score: 19.92
+Risk Score Range: 0.00 - 100.00
+
+TOP 10 HIGHEST RISK PROVIDERS
+------------------------------
+Rank | Provider ID | Risk Score | Flagged | Key Concerns
+-----------------------------------------------------------------
+   1 |       10372 |     100.00 | Yes     | Late-night activity, High waste ratio, Missing co-signatures
+   2 |       10060 |      97.90 | Yes     | Late-night activity, Missing co-signatures
+   3 |       10123 |      92.56 | Yes     | Late-night activity, High waste ratio, Missing co-signatures
+   4 |       10338 |      90.92 | Yes     | Late-night activity, High waste ratio
+   5 |       10075 |      89.70 | Yes     | Late-night activity, High waste ratio, Missing co-signatures
+   6 |       10074 |      85.77 | Yes     | Late-night activity, High waste ratio
+   7 |       10397 |      84.59 | Yes     | Late-night activity, High waste ratio, Missing co-signatures
+   8 |       10256 |      81.93 | Yes     | High CS usage, Late-night activity, Missing co-signatures
+   9 |       10120 |      78.27 | Yes     | Late-night activity, High waste ratio, Missing co-signatures
+  10 |       10465 |      78.08 | Yes     | High CS usage, Late-night activity, Missing co-signatures
+
+DIVERSION PATTERN FEATURE ANALYSIS
+-----------------------------------
+Average Feature Values (Flagged vs Normal Providers):
+
+Feature                   Flagged      Normal       Difference  
+-----------------------------------------------------------------
+Cs Total Admins           92.680       74.667       18.013      
+Late Night Ratio          0.378        0.373        0.006       
+Cancelled Admin Pct       0.000        0.000        0.000       
+Waste Ratio               0.463        0.339        0.124       
+Dose Escalation Pct       0.024        0.010        0.014       
+Missing Cosign Pct        0.557        0.675        -0.118      
+Adc Only Pull Pct         0.060        0.001        0.059       
+Pain Not Decreased Pct    0.262        0.190        0.072       
+Qty Excess Ratio          0.073        0.000        0.073       
+Delay Mean                33.041       28.398       4.643       
+Post Discharge Pull Pct   0.009        0.000        0.008       
+Waste Volume Total        1504.619     460.390      1044.229    
+Injected High Waste       5.300        0.060        5.240       
+Injected Larger Pull      0.000        0.000        0.000       
+Injected Post Discharge   0.560        0.004        0.556       
+Injected Delayed Admin    0.000        0.000        0.000       
+
+RISK CATEGORY BREAKDOWN
+-----------------------
+High Risk (>=80):        8 providers (1.6%)
+Medium Risk (50-79):   36 providers (7.2%)
+Low Risk (<50):       456 providers (91.2%)
+
+RECOMMENDATIONS
+---------------
+1. Immediate Review: Focus on providers with risk scores >=80
+2. Secondary Review: Investigate providers with risk scores 60-79
+3. Pattern Analysis: Review common features among flagged providers
+4. Trend Monitoring: Establish ongoing monitoring for identified patterns
+5. Process Improvement: Address systemic issues identified in the analysis
+
+TECHNICAL DETAILS
+-----------------
+Model: Isolation Forest Anomaly Detection
+Features: 12 diversion pattern indicators
+Normalization: StandardScaler (z-score)
+Risk Scoring: Normalized 0-100 scale
+Analysis Date: 2025-10-05 14:18:41

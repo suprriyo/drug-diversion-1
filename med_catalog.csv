@@ -1,0 +1,97 @@
+catalog_cd,primary_name,dnum_cki,csa_schedule,therapeutic_classes
+11001,Morphine,DNUM!2000001,2,"Analgesics, Opioid"
+11002,Morphine,DNUM!2000002,2,"Analgesics, Opioid"
+11003,Morphine,DNUM!2000003,2,"Analgesics, Opioid"
+11004,Morphine,DNUM!2000004,2,"Analgesics, Opioid"
+11005,Morphine,DNUM!2000005,2,"Analgesics, Opioid"
+11006,Morphine,DNUM!2000006,2,"Analgesics, Opioid"
+11007,Morphine,DNUM!2000007,2,"Analgesics, Opioid"
+11008,Fentanyl,DNUM!2000008,2,"Analgesics, Opioid"
+11009,Fentanyl,DNUM!2000009,2,"Analgesics, Opioid"
+11010,Fentanyl,DNUM!2000010,2,"Analgesics, Opioid"
+11011,Fentanyl,DNUM!2000011,2,"Analgesics, Opioid"
+11012,Fentanyl,DNUM!2000012,2,"Analgesics, Opioid"
+11013,Fentanyl,DNUM!2000013,2,"Analgesics, Opioid"
+11014,Oxycodone,DNUM!2000014,2,"Analgesics, Opioid"
+11015,Oxycodone,DNUM!2000015,2,"Analgesics, Opioid"
+11016,Oxycodone,DNUM!2000016,2,"Analgesics, Opioid"
+11017,Oxycodone,DNUM!2000017,2,"Analgesics, Opioid"
+11018,Oxycodone,DNUM!2000018,2,"Analgesics, Opioid"
+11019,Hydromorphone,DNUM!2000019,2,"Analgesics, Opioid"
+11020,Hydromorphone,DNUM!2000020,2,"Analgesics, Opioid"
+11021,Hydromorphone,DNUM!2000021,2,"Analgesics, Opioid"
+11022,Hydromorphone,DNUM!2000022,2,"Analgesics, Opioid"
+11023,Hydromorphone,DNUM!2000023,2,"Analgesics, Opioid"
+11024,Hydromorphone,DNUM!2000024,2,"Analgesics, Opioid"
+11025,Hydrocodone,DNUM!2000025,2,"Analgesics, Opioid"
+11026,Hydrocodone,DNUM!2000026,2,"Analgesics, Opioid"
+11027,Hydrocodone,DNUM!2000027,2,"Analgesics, Opioid"
+11028,Tramadol,DNUM!2000028,4,"Analgesics, Opioid"
+11029,Tramadol,DNUM!2000029,4,"Analgesics, Opioid"
+11030,Codeine,DNUM!2000030,2,"Analgesics, Opioid"
+11031,Codeine,DNUM!2000031,2,"Analgesics, Opioid"
+11032,Codeine,DNUM!2000032,2,"Analgesics, Opioid"
+11033,Buprenorphine,DNUM!2000033,3,"Analgesics, Opioid"
+11034,Buprenorphine,DNUM!2000034,3,"Analgesics, Opioid"
+11035,Buprenorphine,DNUM!2000035,3,"Analgesics, Opioid"
+11036,Buprenorphine,DNUM!2000036,3,"Analgesics, Opioid"
+11037,Buprenorphine,DNUM!2000037,3,"Analgesics, Opioid"
+11038,Ketamine,DNUM!2000038,3,"Anesthetics, General"
+11039,Ketamine,DNUM!2000039,3,"Anesthetics, General"
+11040,Diazepam,DNUM!2000040,4,"Anxiolytics, Sedatives, and Hypnotics"
+11041,Diazepam,DNUM!2000041,4,"Anxiolytics, Sedatives, and Hypnotics"
+11042,Diazepam,DNUM!2000042,4,"Anxiolytics, Sedatives, and Hypnotics"
+11043,Diazepam,DNUM!2000043,4,"Anxiolytics, Sedatives, and Hypnotics"
+11044,Lorazepam,DNUM!2000044,4,"Anxiolytics, Sedatives, and Hypnotics"
+11045,Lorazepam,DNUM!2000045,4,"Anxiolytics, Sedatives, and Hypnotics"
+11046,Lorazepam,DNUM!2000046,4,"Anxiolytics, Sedatives, and Hypnotics"
+11047,Lorazepam,DNUM!2000047,4,"Anxiolytics, Sedatives, and Hypnotics"
+11048,Lorazepam,DNUM!2000048,4,"Anxiolytics, Sedatives, and Hypnotics"
+11049,Midazolam,DNUM!2000049,4,"Anxiolytics, Sedatives, and Hypnotics"
+11050,Midazolam,DNUM!2000050,4,"Anxiolytics, Sedatives, and Hypnotics"
+11051,Midazolam,DNUM!2000051,4,"Anxiolytics, Sedatives, and Hypnotics"
+11052,Clonazepam,DNUM!2000052,4,"Anticonvulsants; Anxiolytics, Sedatives, and Hypnotics"
+11053,Clonazepam,DNUM!2000053,4,"Anticonvulsants; Anxiolytics, Sedatives, and Hypnotics"
+11054,Clonazepam,DNUM!2000054,4,"Anticonvulsants; Anxiolytics, Sedatives, and Hypnotics"
+11055,Alprazolam,DNUM!2000055,4,"Anxiolytics, Sedatives, and Hypnotics"
+11056,Alprazolam,DNUM!2000056,4,"Anxiolytics, Sedatives, and Hypnotics"
+11057,Alprazolam,DNUM!2000057,4,"Anxiolytics, Sedatives, and Hypnotics"
+11058,Alprazolam,DNUM!2000058,4,"Anxiolytics, Sedatives, and Hypnotics"
+11059,Zolpidem,DNUM!2000059,4,"Anxiolytics, Sedatives, and Hypnotics"
+11060,Zolpidem,DNUM!2000060,4,"Anxiolytics, Sedatives, and Hypnotics"
+11061,Dextroamphetamine,DNUM!2000061,2,Central Nervous System Stimulants
+11062,Dextroamphetamine,DNUM!2000062,2,Central Nervous System Stimulants
+11063,Amphetamine-Dextroamphetamine,DNUM!2000063,2,Central Nervous System Stimulants
+11064,Amphetamine-Dextroamphetamine,DNUM!2000064,2,Central Nervous System Stimulants
+11065,Amphetamine-Dextroamphetamine,DNUM!2000065,2,Central Nervous System Stimulants
+11066,Amphetamine-Dextroamphetamine,DNUM!2000066,2,Central Nervous System Stimulants
+11067,Methylphenidate,DNUM!2000067,2,Central Nervous System Stimulants
+11068,Methylphenidate,DNUM!2000068,2,Central Nervous System Stimulants
+11069,Methylphenidate,DNUM!2000069,2,Central Nervous System Stimulants
+11070,Meperidine,DNUM!2000070,2,"Analgesics, Opioid"
+11071,Meperidine,DNUM!2000071,2,"Analgesics, Opioid"
+11072,Meperidine,DNUM!2000072,2,"Analgesics, Opioid"
+11073,Meperidine,DNUM!2000073,2,"Analgesics, Opioid"
+11074,Pentobarbital,DNUM!2000074,2,"Anxiolytics, Sedatives, and Hypnotics"
+11075,Secobarbital,DNUM!2000075,2,"Anxiolytics, Sedatives, and Hypnotics"
+11076,Phenobarbital,DNUM!2000076,4,"Anticonvulsants; Anxiolytics, Sedatives, and Hypnotics"
+11077,Phenobarbital,DNUM!2000077,4,"Anticonvulsants; Anxiolytics, Sedatives, and Hypnotics"
+11078,Phenobarbital,DNUM!2000078,4,"Anticonvulsants; Anxiolytics, Sedatives, and Hypnotics"
+11079,Phenobarbital,DNUM!2000079,4,"Anticonvulsants; Anxiolytics, Sedatives, and Hypnotics"
+11080,Butalbital,DNUM!2000080,3,"Anxiolytics, Sedatives, and Hypnotics"
+11081,Carisoprodol,DNUM!2000081,4,Muscle Relaxants
+11082,Pregabalin,DNUM!2000082,5,Anticonvulsants
+11083,Pregabalin,DNUM!2000083,5,Anticonvulsants
+11084,Pregabalin,DNUM!2000084,5,Anticonvulsants
+11085,Pregabalin,DNUM!2000085,5,Anticonvulsants
+11086,Pregabalin,DNUM!2000086,5,Anticonvulsants
+11087,Pregabalin,DNUM!2000087,5,Anticonvulsants
+11088,Pregabalin,DNUM!2000088,5,Anticonvulsants
+11089,Gabapentin,DNUM!2000089,5,Anticonvulsants
+11090,Gabapentin,DNUM!2000090,5,Anticonvulsants
+11091,Gabapentin,DNUM!2000091,5,Anticonvulsants
+11092,Gabapentin,DNUM!2000092,5,Anticonvulsants
+11093,Gabapentin,DNUM!2000093,5,Anticonvulsants
+11094,Sodium Chloride,DNUM!2000094,,Intravenous Solutions
+11095,Sodium Chloride,DNUM!2000095,,Intravenous Solutions
+11096,Sodium Chloride,DNUM!2000096,,Intravenous Solutions

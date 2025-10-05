@@ -1,0 +1,83 @@
+2025-10-05 14:07:44,485 - __main__ - INFO - === DIVERSION DETECTION VISUALIZATION GENERATION ===
+2025-10-05 14:07:44,486 - __main__ - INFO - Step 1: Loading provider risk assessments...
+2025-10-05 14:07:44,487 - __main__ - INFO - Loading existing results from final_comprehensive_provider_results.csv
+2025-10-05 14:07:44,515 - __main__ - INFO - Loaded 500 provider assessments
+2025-10-05 14:07:44,515 - __main__ - INFO - Flagged providers: 50
+2025-10-05 14:07:44,516 - __main__ - INFO - Step 2: Initializing visualization system...
+2025-10-05 14:07:44,556 - __main__ - INFO - Step 3: Creating comprehensive visualizations...
+2025-10-05 14:07:44,559 - __main__ - INFO - Using features file: provider_diversion_features.csv
+2025-10-05 14:07:44,559 - visualization_system - INFO - Creating all visualization outputs...
+2025-10-05 14:07:44,560 - visualization_system - INFO - Creating anomaly detection result plots...
+2025-10-05 14:07:47,838 - visualization_system - INFO - Created 2 anomaly detection plots
+2025-10-05 14:07:47,839 - visualization_system - INFO - Creating feature contribution analysis...
+2025-10-05 14:07:51,345 - visualization_system - INFO - Created 3 feature contribution visualizations
+2025-10-05 14:07:51,345 - visualization_system - INFO - Creating provider behavior pattern visualizations...
+2025-10-05 14:07:57,016 - visualization_system - INFO - Created 3 behavior pattern visualizations
+2025-10-05 14:07:57,017 - visualization_system - INFO - Exporting final CSV with 500 provider assessments...
+2025-10-05 14:07:57,063 - visualization_system - INFO - Final CSV exported to ./final_provider_risk_assessment.csv
+2025-10-05 14:07:57,064 - visualization_system - INFO - Total providers: 500
+2025-10-05 14:07:57,064 - visualization_system - INFO - Flagged providers: 50
+2025-10-05 14:07:57,065 - visualization_system - INFO - Highest risk score: 100.00
+2025-10-05 14:07:57,065 - visualization_system - INFO - Lowest risk score: 0.00
+2025-10-05 14:07:57,065 - visualization_system - INFO - Generating comprehensive diversion detection report...
+2025-10-05 14:07:57,079 - visualization_system - ERROR - Error generating comprehensive report: 'charmap' codec can't encode character '\u2265' in position 11: character maps to <undefined>
+2025-10-05 14:07:57,079 - visualization_system - ERROR - Error creating visualizations: 'charmap' codec can't encode character '\u2265' in position 11: character maps to <undefined>
+2025-10-05 14:07:57,080 - __main__ - ERROR - Error in visualization generation: 'charmap' codec can't encode character '\u2265' in position 11: character maps to <undefined>
+2025-10-05 14:08:33,600 - __main__ - INFO - === DIVERSION DETECTION VISUALIZATION GENERATION ===
+2025-10-05 14:08:33,601 - __main__ - INFO - Step 1: Loading provider risk assessments...
+2025-10-05 14:08:33,601 - __main__ - INFO - Loading existing results from final_comprehensive_provider_results.csv
+2025-10-05 14:08:33,628 - __main__ - INFO - Loaded 500 provider assessments
+2025-10-05 14:08:33,629 - __main__ - INFO - Flagged providers: 50
+2025-10-05 14:08:33,629 - __main__ - INFO - Step 2: Initializing visualization system...
+2025-10-05 14:08:33,631 - __main__ - INFO - Step 3: Creating comprehensive visualizations...
+2025-10-05 14:08:33,634 - __main__ - INFO - Using features file: provider_diversion_features.csv
+2025-10-05 14:08:33,635 - visualization_system - INFO - Creating all visualization outputs...
+2025-10-05 14:08:33,635 - visualization_system - INFO - Creating anomaly detection result plots...
+2025-10-05 14:08:36,408 - visualization_system - INFO - Created 2 anomaly detection plots
+2025-10-05 14:08:36,409 - visualization_system - INFO - Creating feature contribution analysis...
+2025-10-05 14:08:39,802 - visualization_system - INFO - Created 3 feature contribution visualizations
+2025-10-05 14:08:39,803 - visualization_system - INFO - Creating provider behavior pattern visualizations...
+2025-10-05 14:08:44,588 - visualization_system - INFO - Created 3 behavior pattern visualizations
+2025-10-05 14:08:44,589 - visualization_system - INFO - Exporting final CSV with 500 provider assessments...
+2025-10-05 14:08:44,598 - visualization_system - INFO - Final CSV exported to ./final_provider_risk_assessment.csv
+2025-10-05 14:08:44,599 - visualization_system - INFO - Total providers: 500
+2025-10-05 14:08:44,599 - visualization_system - INFO - Flagged providers: 50
+2025-10-05 14:08:44,599 - visualization_system - INFO - Highest risk score: 100.00
+2025-10-05 14:08:44,600 - visualization_system - INFO - Lowest risk score: 0.00
+2025-10-05 14:08:44,600 - visualization_system - INFO - Generating comprehensive diversion detection report...
+2025-10-05 14:08:44,620 - visualization_system - INFO - Comprehensive report generated: ./diversion_detection_report.txt
+2025-10-05 14:08:44,620 - visualization_system - INFO - Successfully created 10 output files
+2025-10-05 14:08:44,621 - visualization_system - INFO -   anomaly_plots: 2 files
+2025-10-05 14:08:44,621 - visualization_system - INFO -   feature_analysis: 3 files
+2025-10-05 14:08:44,621 - visualization_system - INFO -   behavior_patterns: 3 files
+2025-10-05 14:08:44,621 - visualization_system - INFO -   csv_export: 1 files
+2025-10-05 14:08:44,621 - visualization_system - INFO -   report: 1 files
+2025-10-05 14:08:44,622 - __main__ - INFO - === VISUALIZATION GENERATION COMPLETE ===
+2025-10-05 14:08:44,622 - __main__ - INFO - Created outputs:
+2025-10-05 14:08:44,622 - __main__ - INFO - 
+ANOMALY_PLOTS:
+2025-10-05 14:08:44,622 - __main__ - INFO -   - ./anomaly_detection_results.png
+2025-10-05 14:08:44,622 - __main__ - INFO -   - ./provider_risk_rankings.png
+2025-10-05 14:08:44,623 - __main__ - INFO - 
+FEATURE_ANALYSIS:
+2025-10-05 14:08:44,623 - __main__ - INFO -   - ./feature_contribution_heatmap.png
+2025-10-05 14:08:44,623 - __main__ - INFO -   - ./feature_importance_analysis.png
+2025-10-05 14:08:44,623 - __main__ - INFO -   - ./flagged_provider_profiles.png
+2025-10-05 14:08:44,623 - __main__ - INFO - 
+BEHAVIOR_PATTERNS:
+2025-10-05 14:08:44,624 - __main__ - INFO -   - ./feature_correlation_heatmap.png
+2025-10-05 14:08:44,624 - __main__ - INFO -   - ./provider_behavior_scatter_plots.png
+2025-10-05 14:08:44,624 - __main__ - INFO -   - ./feature_distribution_comparisons.png
+2025-10-05 14:08:44,624 - __main__ - INFO - 
+CSV_EXPORT:
+2025-10-05 14:08:44,624 - __main__ - INFO -   - ./final_provider_risk_assessment.csv
+2025-10-05 14:08:44,625 - __main__ - INFO - 
+REPORT:
+2025-10-05 14:08:44,625 - __main__ - INFO -   - ./diversion_detection_report.txt
+2025-10-05 14:08:44,625 - __main__ - INFO - 
+Total files created: 10
+2025-10-05 14:08:44,626 - __main__ - INFO - 
+=== VERIFICATION ===
+2025-10-05 14:08:44,656 - __main__ - INFO - 
+=== TASK 6 IMPLEMENTATION COMPLETE ===
+2025-10-05 14:08:44,656 - __main__ - INFO - All requirements satisfied:
