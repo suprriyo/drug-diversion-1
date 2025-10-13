@@ -64,10 +64,10 @@ class NoWitnessDetector(PatternDetector):
                 break
 
         if not witness_field:
-            logger.warning("No witness field found in ADC transactions.")
-            cs_waste_df['no_witness'] = np.nan
+           cs_waste_df = cs_waste_df.assign(no_witness=np.nan)
         else:
-            cs_waste_df['no_witness'] = cs_waste_df[witness_field].isna()
+           cs_waste_df = cs_waste_df.assign(no_witness=cs_waste_df[witness_field].isna())
+
 
         # Step 4: Provider-level aggregation
         provider_stats = []
@@ -127,13 +127,13 @@ if __name__ == "__main__":
     print("PATTERN 6: MISSING CO-SIGNATURE ON CONTROLLED SUBSTANCE WASTE ")
     print("=" * 80)
 
-    # Initialize detector
+    
     detector = NoWitnessDetector()
     data_loader = DataLoader("output")
     data = data_loader.load_data()
     controlled_substances = data_loader.get_controlled_substances()
 
-    # Run detection
+    
     results = detector.detect_pattern(data, controlled_substances)
 
     if not results.empty:
@@ -141,14 +141,14 @@ if __name__ == "__main__":
         output_file = "results/no_witness_1.csv"
         results.to_csv(output_file, index=False)
 
-        #
+        
         total_cs_waste = results['total_cs_waste'].sum()
         total_no_witness = results['no_witness_count'].sum()
         print(f"\nCS waste events: {total_cs_waste}")
         print(f"CS waste without witness: {total_no_witness}")
         print(f"  Missing witness 95th percentile: {detector.results['p95_threshold']:.2f}%")
 
-        # Flagged providers
+        
         flagged_count = detector.results['flagged_providers']
         print(f"\nProviders flagged (>95th percentile AND ≥{detector.min_cs_waste_events} CS waste events): {flagged_count}")
 

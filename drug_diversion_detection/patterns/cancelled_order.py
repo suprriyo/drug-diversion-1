@@ -43,7 +43,7 @@ class CancelledOrderDetector(PatternDetector):
         self.percentile_threshold = self.config.get('cancelled_order_percentile', 95)  # flag providers whose % of canceeled activity is in top 5% (95th percentile)
         self.min_count_threshold = self.config.get('min_cancelled_count', 15) # ignore providers with very few events(<15)
     
-    def detect_pattern(self, data: Dict[str, pd.DataFrame]) -> pd.DataFrame:
+    def detect_pattern(self, data: Dict[str, pd.DataFrame],controlled_substances: Set[str] = None) -> pd.DataFrame:
        
         logger.info(f"Running {self.name} pattern detection")
         

@@ -84,12 +84,22 @@ class NoAdmin60MinDetector(PatternDetector):
         
         if not first_admin.empty:
             first_admin['no_admin_within_60'] = (first_admin['delay_minutes'] > 60).astype(int)
-            delay_df = pd.concat([
-                first_admin[['user_id', 'order_id', 'adc_time', 'next_admin_time', 'delay_minutes', 'no_admin_within_60']],
-                no_admin_adc[['user_id', 'order_id', 'xact_dati', 'next_admin_time', 'delay_minutes', 'no_admin_within_60']].rename(columns={'xact_dati': 'adc_time'})
-            ], ignore_index=True, sort=False)
+            
+            # Prepare DataFrames for concatenation
+            first_admin_subset = first_admin[['user_id', 'order_id', 'adc_time', 'next_admin_time', 'delay_minutes', 'no_admin_within_60']]
+            no_admin_subset = no_admin_adc[['user_id', 'order_id', 'xact_dati', 'next_admin_time', 'delay_minutes', 'no_admin_within_60']].rename(columns={'xact_dati': 'adc_time'})
+            
+            # Only concatenate if we have data to concatenate
+            if not no_admin_subset.empty:
+                delay_df = pd.concat([first_admin_subset, no_admin_subset], ignore_index=True, sort=False)
+            else:
+                delay_df = first_admin_subset
         else:
-            delay_df = no_admin_adc.rename(columns={'xact_dati': 'adc_time'})
+            if not no_admin_adc.empty:
+                delay_df = no_admin_adc.rename(columns={'xact_dati': 'adc_time'})
+            else:
+                # Create empty DataFrame with required columns
+                delay_df = pd.DataFrame(columns=['user_id', 'order_id', 'adc_time', 'next_admin_time', 'delay_minutes', 'no_admin_within_60'])
 
         logger.info(f"Total ADC pulls analyzed: {len(delay_df)}")
         logger.info(f"ADC pulls WITHOUT admin within 60 minutes: {delay_df['no_admin_within_60'].sum()}")

@@ -28,7 +28,7 @@ class LargerPullDetector(PatternDetector):
         self.percentile_threshold = self.config.get('larger_pull_percentile', 95)
         self.min_pulls = self.config.get('min_pulls', 10)
 
-    def detect_pattern(self, data: Dict[str, pd.DataFrame], provider_roles: Dict[int, str] = None) -> pd.DataFrame:
+    def detect_pattern(self, data: Dict[str, pd.DataFrame], controlled_substances: Set[str] = None) -> pd.DataFrame:
         logger.info(f"Running {self.name} pattern detection")
 
         if 'adc_transactions' not in data or 'med_admin' not in data:
@@ -83,7 +83,7 @@ class LargerPullDetector(PatternDetector):
             total = provider_total.get(pid, 0)
             larger = provider_larger.get(pid, 0)
             pct = provider_pct.get(pid, 0)
-            role = provider_roles.get(pid, 'Unknown') if provider_roles else 'Unknown'
+            role = 'Unknown'  # Role information not available in this context
             flagged = int((total >= self.min_pulls) and (pct > p95))
 
             results_rows.append({

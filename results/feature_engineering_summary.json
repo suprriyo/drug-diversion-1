@@ -1,16 +1,13 @@
 {
   "total_providers": 500,
-  "total_features": 43,
+  "total_features": 40,
   "feature_names": [
     "high_volume_cs_admin_count",
     "high_volume_cs_admin_rate_per_day",
     "high_volume_cs_z_score",
     "high_volume_high_volume_flag",
-    "late_night_total_cs_transactions",
-    "late_night_late_night_transactions",
     "late_night_late_night_ratio",
     "late_night_late_night_flag",
-    "cancelled_order_total_cs_admin",
     "cancelled_order_cancelled_order_admin",
     "cancelled_order_cancelled_order_pct",
     "cancelled_order_cancelled_order_flag",
@@ -19,17 +16,16 @@
     "excessive_waste_excessive_waste_pct",
     "excessive_waste_excessive_waste_flag",
     "dose_escalation_dose_escalation_pct",
-    "dose_escalation_dose_escalation_flag",
+    "no_witness_total_cs_waste",
+    "no_witness_no_witness_count",
     "no_witness_no_witness_pct",
-    "no_witness_no_witness_flag",
-    "adc_no_admin_adc_pulls",
-    "adc_no_admin_unmatched_pulls",
-    "adc_no_admin_no_admin_pct",
-    "adc_no_admin_adc_no_admin_flag",
-    "pain_not_decreased_pain_admin_count",
-    "pain_not_decreased_no_improvement_count",
-    "pain_not_decreased_no_improvement_pct",
-    "pain_not_decreased_pain_not_decreased_flag",
+    "adc_no_admin_adc_no_admin_pct",
+    "adc_no_admin_adc_no_admin_count",
+    "adc_no_admin_flag",
+    "pain_not_decreased_pattern8_pain_not_decreased_pct",
+    "pain_not_decreased_pattern8_pain_not_decreased_count",
+    "pain_not_decreased_pattern8_pain_total_assessments",
+    "pain_not_decreased_pattern8_above_p95",
     "larger_pull_total_pulls",
     "larger_pull_larger_pulls",
     "larger_pull_larger_pull_pct",
@@ -37,8 +33,9 @@
     "no_admin_60min_delayed_admin_count",
     "no_admin_60min_delayed_admin_pct",
     "no_admin_60min_no_admin_60min_flag",
-    "post_discharge_post_discharge_admin",
-    "post_discharge_post_discharge_flag",
+    "post_discharge_post_discharge_count",
+    "post_discharge_post_discharge_pct",
+    "post_discharge_has_post_discharge",
     "total_pattern_flags",
     "pattern_diversity",
     "total_activity_score",
@@ -51,11 +48,8 @@
     "high_volume_cs_admin_rate_per_day": 0,
     "high_volume_cs_z_score": 0,
     "high_volume_high_volume_flag": 0,
-    "late_night_total_cs_transactions": 0,
-    "late_night_late_night_transactions": 0,
     "late_night_late_night_ratio": 0,
     "late_night_late_night_flag": 0,
-    "cancelled_order_total_cs_admin": 0,
     "cancelled_order_cancelled_order_admin": 0,
     "cancelled_order_cancelled_order_pct": 0,
     "cancelled_order_cancelled_order_flag": 0,
@@ -64,17 +58,16 @@
     "excessive_waste_excessive_waste_pct": 0,
     "excessive_waste_excessive_waste_flag": 0,
     "dose_escalation_dose_escalation_pct": 0,
-    "dose_escalation_dose_escalation_flag": 0,
+    "no_witness_total_cs_waste": 0,
+    "no_witness_no_witness_count": 0,
     "no_witness_no_witness_pct": 0,
-    "no_witness_no_witness_flag": 0,
-    "adc_no_admin_adc_pulls": 0,
-    "adc_no_admin_unmatched_pulls": 0,
-    "adc_no_admin_no_admin_pct": 0,
-    "adc_no_admin_adc_no_admin_flag": 0,
-    "pain_not_decreased_pain_admin_count": 0,
-    "pain_not_decreased_no_improvement_count": 0,
-    "pain_not_decreased_no_improvement_pct": 0,
-    "pain_not_decreased_pain_not_decreased_flag": 0,
+    "adc_no_admin_adc_no_admin_pct": 0,
+    "adc_no_admin_adc_no_admin_count": 0,
+    "adc_no_admin_flag": 0,
+    "pain_not_decreased_pattern8_pain_not_decreased_pct": 0,
+    "pain_not_decreased_pattern8_pain_not_decreased_count": 0,
+    "pain_not_decreased_pattern8_pain_total_assessments": 0,
+    "pain_not_decreased_pattern8_above_p95": 0,
     "larger_pull_total_pulls": 0,
     "larger_pull_larger_pulls": 0,
     "larger_pull_larger_pull_pct": 0,
@@ -82,8 +75,9 @@
     "no_admin_60min_delayed_admin_count": 0,
     "no_admin_60min_delayed_admin_pct": 0,
     "no_admin_60min_no_admin_60min_flag": 0,
-    "post_discharge_post_discharge_admin": 0,
-    "post_discharge_post_discharge_flag": 0,
+    "post_discharge_post_discharge_count": 0,
+    "post_discharge_post_discharge_pct": 0,
+    "post_discharge_has_post_discharge": 0,
     "total_pattern_flags": 0,
     "pattern_diversity": 0,
     "total_activity_score": 0,
@@ -93,120 +87,177 @@
   },
   "feature_statistics": {
     "high_volume_cs_admin_count": {
-      "mean": 75.014,
-      "median": 68.0,
-      "std": 42.7352595501377,
-      "min": 4.0,
-      "max": 243.0,
+      "mean": 172.668,
+      "median": 156.0,
+      "std": 100.66853572079181,
+      "min": 10.0,
+      "max": 526.0,
       "non_zero_count": 500
     },
     "high_volume_cs_admin_rate_per_day": {
-      "mean": 0.04852622963848191,
-      "median": 0.041538641516397766,
-      "std": 0.029884825841714212,
-      "min": 0.0051325919589392645,
-      "max": 0.22544642857142858,
+      "mean": 0.08526814814814815,
+      "median": 0.07703703703703704,
+      "std": 0.04971285714607003,
+      "min": 0.0049382716049382715,
+      "max": 0.2597530864197531,
       "non_zero_count": 500
     },
     "high_volume_cs_z_score": {
-      "mean": 1.0658141036401502e-16,
-      "median": -0.16412676730724093,
-      "std": 0.9999999999999999,
-      "min": -1.6617191693122917,
-      "max": 3.9308524569253196,
+      "mean": -5.684341886080802e-17,
+      "median": -0.16573890664327054,
+      "std": 1.0010015025043828,
+      "min": -1.617495588303787,
+      "max": 3.5133704920854356,
       "non_zero_count": 500
     },
-    "late_night_total_cs_transactions": {
-      "mean": 149.43,
-      "median": 136.0,
-      "std": 84.9083503308822,
-      "min": 8.0,
-      "max": 451.0,
-      "non_zero_count": 500
-    },
-    "late_night_late_night_transactions": {
-      "mean": 55.88,
-      "median": 52.0,
-      "std": 34.710910310580715,
+    "high_volume_high_volume_flag": {
+      "mean": 0.014,
+      "median": 0.0,
+      "std": 0.11760809209681665,
       "min": 0.0,
-      "max": 182.0,
-      "non_zero_count": 498
+      "max": 1.0,
+      "non_zero_count": 7,
+      "flag_rate": 0.014
     },
     "late_night_late_night_ratio": {
-      "mean": 0.37116403491127237,
+      "mean": 0.37168211700314246,
       "median": 0.375,
-      "std": 0.10418136027668175,
+      "std": 0.10419424836118976,
       "min": 0.0,
       "max": 0.875,
       "non_zero_count": 498
     },
-    "cancelled_order_total_cs_admin": {
-      "mean": 74.416,
-      "median": 68.0,
-      "std": 42.245429298247004,
-      "min": 4.0,
-      "max": 208.0,
-      "non_zero_count": 500
-    },
     "cancelled_order_cancelled_order_admin": {
-      "mean": 0.0,
+      "mean": 1.992,
       "median": 0.0,
-      "std": 0.0,
+      "std": 10.62533441652195,
       "min": 0.0,
-      "max": 0.0,
-      "non_zero_count": 0
+      "max": 128.0,
+      "non_zero_count": 45
     },
     "cancelled_order_cancelled_order_pct": {
-      "mean": 0.0,
+      "mean": 1.162726852683374,
       "median": 0.0,
-      "std": 0.0,
+      "std": 5.425216857345508,
       "min": 0.0,
-      "max": 0.0,
-      "non_zero_count": 0
-    },
-    "cancelled_order_cancelled_order_flag": {
-      "mean": 0.0,
-      "median": 0.0,
-      "std": 0.0,
-      "min": 0.0,
-      "max": 0.0,
-      "non_zero_count": 0,
-      "flag_rate": 0.0
+      "max": 64.51612903225806,
+      "non_zero_count": 45
     },
     "excessive_waste_total_waste_events": {
-      "mean": 14.258,
-      "median": 10.0,
-      "std": 13.651819672143398,
-      "min": 1.0,
-      "max": 90.0,
+      "mean": 27.952,
+      "median": 20.0,
+      "std": 26.193087861178316,
+      "min": 2.0,
+      "max": 156.0,
       "non_zero_count": 500
     },
     "excessive_waste_excessive_waste_events": {
-      "mean": 14.258,
-      "median": 10.0,
-      "std": 13.651819672143398,
-      "min": 1.0,
-      "max": 90.0,
-      "non_zero_count": 500
+      "mean": 1.62,
+      "median": 0.0,
+      "std": 3.229932650978921,
+      "min": 0.0,
+      "max": 40.0,
+      "non_zero_count": 219
     },
     "excessive_waste_excessive_waste_pct": {
-      "mean": 96.0,
-      "median": 100.0,
-      "std": 19.615543303160283,
+      "mean": 5.678130750808147,
+      "median": 0.0,
+      "std": 9.712422398197713,
       "min": 0.0,
-      "max": 100.0,
-      "non_zero_count": 480
+      "max": 60.0,
+      "non_zero_count": 219
     },
     "excessive_waste_excessive_waste_flag": {
-      "mean": 0.0,
+      "mean": 0.014,
       "median": 0.0,
-      "std": 0.0,
+      "std": 0.11760809209681665,
       "min": 0.0,
-      "max": 0.0,
-      "non_zero_count": 0,
-      "flag_rate": 0.0
+      "max": 1.0,
+      "non_zero_count": 7,
+      "flag_rate": 0.014
     },
     "dose_escalation_dose_escalation_pct": {
+      "mean": 1.253995461950131,
+      "median": 0.0,
+      "std": 3.923565017200201,
+      "min": 0.0,
+      "max": 33.33333333333333,
+      "non_zero_count": 57
+    },
+    "no_witness_total_cs_waste": {
+      "mean": 27.952,
+      "median": 20.0,
+      "std": 26.193087861178316,
+      "min": 2.0,
+      "max": 156.0,
+      "non_zero_count": 500
+    },
+    "no_witness_no_witness_count": {
+      "mean": 1.214,
+      "median": 0.0,
+      "std": 1.979910121236909,
+      "min": 0.0,
+      "max": 16.0,
+      "non_zero_count": 191
+    },
+    "no_witness_no_witness_pct": {
+      "mean": 3.8192716180730097,
+      "median": 0.0,
+      "std": 7.888981967708305,
+      "min": 0.0,
+      "max": 100.0,
+      "non_zero_count": 191
+    },
+    "adc_no_admin_adc_no_admin_pct": {
+      "mean": 0.01664537434120608,
+      "median": 0.0,
+      "std": 0.18276968944205138,
+      "min": 0.0,
+      "max": 3.0303030303030303,
+      "non_zero_count": 5
+    },
+    "adc_no_admin_adc_no_admin_count": {
+      "mean": 0.01,
+      "median": 0.0,
+      "std": 0.09959839195167117,
+      "min": 0.0,
+      "max": 1.0,
+      "non_zero_count": 5
+    },
+    "adc_no_admin_flag": {
+      "mean": 0.002,
+      "median": 0.0,
+      "std": 0.044721359549995794,
+      "min": 0.0,
+      "max": 1.0,
+      "non_zero_count": 1,
+      "flag_rate": 0.002
+    },
+    "pain_not_decreased_pattern8_pain_not_decreased_pct": {
+      "mean": 33.35139200683027,
+      "median": 33.33333333333333,
+      "std": 10.793828793671924,
+      "min": 0.0,
+      "max": 72.72727272727273,
+      "non_zero_count": 496
+    },
+    "pain_not_decreased_pattern8_pain_not_decreased_count": {
+      "mean": 21.216,
+      "median": 18.0,
+      "std": 14.212012757284818,
+      "min": 0.0,
+      "max": 86.0,
+      "non_zero_count": 496
+    },
+    "pain_not_decreased_pattern8_pain_total_assessments": {
+      "mean": 61.496,
+      "median": 57.0,
+      "std": 34.066567864875736,
+      "min": 2.0,
+      "max": 194.0,
+      "non_zero_count": 500
+    },
+    "pain_not_decreased_pattern8_above_p95": {
       "mean": 0.0,
       "median": 0.0,
       "std": 0.0,
@@ -214,85 +265,38 @@
       "max": 0.0,
       "non_zero_count": 0
     },
-    "no_witness_no_witness_pct": {
-      "mean": 100.0,
-      "median": 100.0,
-      "std": 0.0,
-      "min": 100.0,
-      "max": 100.0,
-      "non_zero_count": 500
-    },
-    "adc_no_admin_adc_pulls": {
-      "mean": 75.014,
-      "median": 68.0,
-      "std": 42.7352595501377,
-      "min": 4.0,
-      "max": 243.0,
-      "non_zero_count": 500
-    },
-    "adc_no_admin_unmatched_pulls": {
-      "mean": 0.598,
-      "median": 0.0,
-      "std": 3.5396970081942944,
-      "min": 0.0,
-      "max": 45.0,
-      "non_zero_count": 56
-    },
-    "adc_no_admin_no_admin_pct": {
-      "mean": 0.6745148347917559,
-      "median": 0.0,
-      "std": 3.265358585053419,
-      "min": 0.0,
-      "max": 33.33333333333333,
-      "non_zero_count": 56
-    },
-    "pain_not_decreased_pain_admin_count": {
-      "mean": 74.416,
-      "median": 68.0,
-      "std": 42.245429298247004,
-      "min": 4.0,
-      "max": 208.0,
-      "non_zero_count": 500
-    },
-    "pain_not_decreased_no_improvement_count": {
-      "mean": 26.112,
-      "median": 22.0,
-      "std": 18.055011017600943,
-      "min": 0.0,
-      "max": 104.0,
-      "non_zero_count": 496
-    },
-    "pain_not_decreased_no_improvement_pct": {
-      "mean": 34.0272652691541,
-      "median": 34.094447327452,
-      "std": 12.040851323110035,
-      "min": 0.0,
-      "max": 66.66666666666666,
-      "non_zero_count": 496
-    },
     "larger_pull_total_pulls": {
-      "mean": 75.014,
-      "median": 68.0,
-      "std": 42.7352595501377,
+      "mean": 1113.376,
+      "median": 476.0,
+      "std": 1622.7051298683327,
       "min": 4.0,
-      "max": 243.0,
+      "max": 10048.0,
       "non_zero_count": 500
     },
     "larger_pull_larger_pulls": {
-      "mean": 0.0,
+      "mean": 0.068,
       "median": 0.0,
-      "std": 0.0,
+      "std": 1.195924944528666,
       "min": 0.0,
-      "max": 0.0,
-      "non_zero_count": 0
+      "max": 26.0,
+      "non_zero_count": 3
     },
     "larger_pull_larger_pull_pct": {
-      "mean": 0.0,
+      "mean": 0.04856880748090072,
       "median": 0.0,
-      "std": 0.0,
+      "std": 0.93533569237209,
       "min": 0.0,
-      "max": 0.0,
-      "non_zero_count": 0
+      "max": 20.634920634920633,
+      "non_zero_count": 3
+    },
+    "larger_pull_larger_pull_flag": {
+      "mean": 0.002,
+      "median": 0.0,
+      "std": 0.044721359549995794,
+      "min": 0.0,
+      "max": 1.0,
+      "non_zero_count": 1,
+      "flag_rate": 0.002
     },
     "no_admin_60min_delayed_admin_count": {
       "mean": 0.076,
@@ -310,68 +314,75 @@
       "max": 8.333333333333332,
       "non_zero_count": 36
     },
-    "post_discharge_post_discharge_admin": {
-      "mean": 2.076,
+    "post_discharge_post_discharge_count": {
+      "mean": 2.276,
       "median": 2.0,
-      "std": 2.002559484504257,
+      "std": 2.0948988525474945,
       "min": 0.0,
       "max": 12.0,
-      "non_zero_count": 327
+      "non_zero_count": 342
     },
-    "post_discharge_post_discharge_flag": {
-      "mean": 0.654,
+    "post_discharge_post_discharge_pct": {
+      "mean": 3.1205014252855228,
+      "median": 2.564102564102564,
+      "std": 3.251185535547032,
+      "min": 0.0,
+      "max": 20.0,
+      "non_zero_count": 342
+    },
+    "post_discharge_has_post_discharge": {
+      "mean": 0.684,
       "median": 1.0,
-      "std": 0.47616958633442746,
+      "std": 0.46537850649618234,
       "min": 0.0,
       "max": 1.0,
-      "non_zero_count": 327,
-      "flag_rate": 0.654
+      "non_zero_count": 342
     },
     "total_pattern_flags": {
-      "mean": 0.79,
-      "median": 1.0,
-      "std": 0.585307756945593,
+      "mean": 0.06,
+      "median": 0.0,
+      "std": 0.2460102479250983,
       "min": 0.0,
-      "max": 3.0,
-      "non_zero_count": 354
+      "max": 2.0,
+      "non_zero_count": 29
     },
     "pattern_diversity": {
-      "mean": 0.79,
-      "median": 1.0,
-      "std": 0.585307756945593,
+      "mean": 0.06,
+      "median": 0.0,
+      "std": 0.2460102479250983,
       "min": 0.0,
-      "max": 3.0,
-      "non_zero_count": 354
+      "max": 2.0,
+      "non_zero_count": 29
     },
     "total_activity_score": {
-      "mean": 431.3444967702429,
-      "median": 387.0376410021895,
-      "std": 248.3796870272308,
-      "min": 24.005961251862892,
-      "max": 1413.5332387051342,
+      "mean": 1340.955369228302,
+      "median": 705.1012345679012,
+      "std": 1706.608309048344,
+      "min": 20.00493827160494,
+      "max": 10790.20049382716,
       "non_zero_count": 500
     },
     "avg_activity_score": {
-      "mean": 24.445926236960158,
-      "median": 21.997341939239703,
-      "std": 13.93574789991664,
-      "min": 1.4121153677566407,
-      "max": 78.52962437250746,
+      "mean": 84.4379964649433,
+      "median": 44.78966049382716,
+      "std": 107.57621603014502,
+      "min": 1.2503086419753087,
+      "max": 674.3875308641975,
       "non_zero_count": 500
     },
     "avg_risk_percentage": {
-      "mean": 25.767284609983427,
-      "median": 26.04317425972673,
-      "std": 2.2044455837642998,
-      "min": 13.7875,
-      "max": 31.521885521885523,
+      "mean": 4.936786527739343,
+      "median": 4.887715476607395,
+      "std": 1.7879690707852678,
+      "min": 0.05,
+      "max": 12.408119658119658,
       "non_zero_count": 500
     },
     "max_risk_percentage": {
-      "mean": 100.0,
-      "median": 100.0,
-      "std": 0.0,
-      "min": 100.0,
+      "mean": 34.123214183392,
+      "median": 33.33333333333333,
+      "std": 11.16080531243647,
+      "min": 0.5,
       "max": 100.0,
       "non_zero_count": 500
     }

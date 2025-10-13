@@ -65,8 +65,10 @@ class NoWitnessDetector(PatternDetector):
 
         if not witness_field:
             logger.warning("No witness field found in ADC transactions.")
+            cs_waste_df = cs_waste_df.copy()
             cs_waste_df['no_witness'] = np.nan
         else:
+            cs_waste_df = cs_waste_df.copy()
             cs_waste_df['no_witness'] = cs_waste_df[witness_field].isna()
 
         

@@ -126,13 +126,17 @@ class FeatureEngineer:
             logger.warning("No pattern results to aggregate")
             return pd.DataFrame(columns=['provider_id'])
         
-        # Start with all unique provider IDs
+        # Start with all unique provider IDs, filtering out NA values
         all_providers = set()
         for result_df in pattern_results.values():
             if 'provider_id' in result_df.columns:
-                all_providers.update(result_df['provider_id'].unique())
+                # Filter out NA/null provider IDs before adding to set
+                valid_providers = result_df['provider_id'].dropna().unique()
+                all_providers.update(valid_providers)
         
-        feature_matrix = pd.DataFrame({'provider_id': sorted(list(all_providers))})
+        # Remove any remaining NA values and convert to sorted list
+        clean_providers = [p for p in all_providers if pd.notna(p)]
+        feature_matrix = pd.DataFrame({'provider_id': sorted(clean_providers)})
         
         # Merge each pattern's results
         for pattern_name, result_df in pattern_results.items():
@@ -166,7 +170,7 @@ class FeatureEngineer:
             'cancelled_order': ['total_cs_admin', 'cancelled_order_admin', 'cancelled_order_pct', 'cancelled_order_flag'],
             'excessive_waste': ['total_waste_events', 'excessive_waste_events', 'excessive_waste_pct', 'excessive_waste_flag'],
             'dose_escalation': ['dose_escalation_count', 'dose_escalation_pct', 'dose_escalation_flag'],
-            'no_witness': ['no_witness_count', 'no_witness_pct', 'no_witness_flag'],
+            'no_witness_1': ['no_witness_count', 'no_witness_pct', 'no_witness_flag'],
             'adc_no_admin': ['adc_pulls', 'unmatched_pulls', 'no_admin_pct', 'adc_no_admin_flag'],
             'pain_not_decreased': ['pain_admin_count', 'no_improvement_count', 'no_improvement_pct', 'pain_not_decreased_flag'],
             'larger_pull': ['total_pulls', 'larger_pulls', 'larger_pull_pct', 'larger_pull_flag'],
@@ -289,7 +293,7 @@ class FeatureEngineer:
         # Separate provider_id and flag columns from continuous features
         provider_ids = feature_matrix['provider_id']
         
-        # Identify columns to normalize (exclude flags and IDs)
+        
         normalize_cols = []
         preserve_cols = []
         
@@ -315,7 +319,7 @@ class FeatureEngineer:
             normalized_features = self.scaler.transform(continuous_features)
             logger.info("Applied existing RobustScaler to feature matrix")
         
-        # Create normalized DataFrame
+        
         normalized_df = pd.DataFrame(
             normalized_features, 
             columns=normalize_cols,
@@ -512,7 +516,7 @@ if __name__ == "__main__":
         summary_output_file = "results/feature_engineering_summary.json"
         with open(summary_output_file, 'w') as f:
             json.dump(summary, f, indent=2)
-        print(f"✓ Feature summary saved to: {summary_output_file}")
+        print(f" Feature summary saved to: {summary_output_file}")
         
         
         print(f"\n" + "=" * 70)
