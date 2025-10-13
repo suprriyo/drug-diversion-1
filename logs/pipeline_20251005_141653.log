@@ -1,0 +1,99 @@
+2025-10-05 14:16:53,139 - anomaly_detector - INFO - Initialized DiversionDetector with contamination=0.1, n_estimators=100, random_state=42
+2025-10-05 14:16:53,141 - __main__ - INFO - Diversion Detection Pipeline initialized
+2025-10-05 14:16:53,141 - __main__ - INFO - ================================================================================
+2025-10-05 14:16:53,142 - __main__ - INFO - STARTING COMPLETE DIVERSION DETECTION PIPELINE
+2025-10-05 14:16:53,142 - __main__ - INFO - ================================================================================
+2025-10-05 14:16:53,142 - __main__ - INFO - STEP 1: Loading healthcare datasets...
+2025-10-05 14:16:53,143 - __main__ - INFO - Loading healthcare datasets...
+2025-10-05 14:16:53,402 - data_loader - INFO - Loaded adc_transactions_injected_full: 40645 records
+2025-10-05 14:16:53,530 - data_loader - INFO - Loaded med_admin_injected_full: 40314 records
+2025-10-05 14:16:53,561 - data_loader - INFO - Loaded med_order_acute_injected_full: 4882 records
+2025-10-05 14:16:53,609 - data_loader - INFO - Loaded med_dispense_injected_full: 20156 records
+2025-10-05 14:16:53,690 - data_loader - INFO - Loaded pain_doc_injected_full: 40312 records
+2025-10-05 14:16:53,694 - data_loader - INFO - Loaded personnel: 500 records
+2025-10-05 14:16:53,696 - data_loader - INFO - Loaded med_catalog: 96 records
+2025-10-05 14:16:53,697 - __main__ - INFO -   - adc_transactions_injected_full: 40,645 records, 38 columns
+2025-10-05 14:16:53,697 - __main__ - INFO -   - med_admin_injected_full: 40,314 records, 17 columns
+2025-10-05 14:16:53,697 - __main__ - INFO -   - med_order_acute_injected_full: 4,882 records, 29 columns
+2025-10-05 14:16:53,697 - __main__ - INFO -   - med_dispense_injected_full: 20,156 records, 12 columns
+2025-10-05 14:16:53,698 - __main__ - INFO -   - pain_doc_injected_full: 40,312 records, 11 columns
+2025-10-05 14:16:53,698 - __main__ - INFO -   - personnel: 500 records, 10 columns
+2025-10-05 14:16:53,698 - __main__ - INFO -   - med_catalog: 96 records, 5 columns
+2025-10-05 14:16:53,698 - __main__ - INFO - Total records loaded: 146,905
+2025-10-05 14:16:53,699 - __main__ - INFO - STEP 2: Engineering diversion pattern features...
+2025-10-05 14:16:53,699 - __main__ - INFO - Engineering diversion pattern features...
+2025-10-05 14:16:53,699 - feature_engineering - INFO - Starting provider feature computation...
+2025-10-05 14:16:59,990 - feature_engineering - INFO - Computed features for 500 providers
+2025-10-05 14:17:00,000 - __main__ - INFO - Provider features saved to ./provider_diversion_features.csv
+2025-10-05 14:17:00,001 - __main__ - INFO - Generated features for 500 providers:
+2025-10-05 14:17:00,002 - __main__ - INFO -   - cs_total_admins: mean=76.468, std=42.157
+2025-10-05 14:17:00,003 - __main__ - INFO -   - late_night_ratio: mean=0.373, std=0.101
+2025-10-05 14:17:00,003 - __main__ - INFO -   - cancelled_admin_pct: mean=0.000, std=0.000
+2025-10-05 14:17:00,004 - __main__ - INFO -   - waste_ratio: mean=0.352, std=0.236
+2025-10-05 14:17:00,004 - __main__ - INFO -   - dose_escalation_pct: mean=0.012, std=0.033
+2025-10-05 14:17:00,005 - __main__ - INFO -   - missing_cosign_pct: mean=0.663, std=0.228
+2025-10-05 14:17:00,005 - __main__ - INFO -   - adc_only_pull_pct: mean=0.007, std=0.032
+2025-10-05 14:17:00,006 - __main__ - INFO -   - pain_not_decreased_pct: mean=0.197, std=0.322
+2025-10-05 14:17:00,006 - __main__ - INFO -   - qty_excess_ratio: mean=0.007, std=0.039
+2025-10-05 14:17:00,006 - __main__ - INFO -   - delay_mean: mean=28.863, std=13.848
+2025-10-05 14:17:00,007 - __main__ - INFO -   - post_discharge_pull_pct: mean=0.001, std=0.004
+2025-10-05 14:17:00,007 - __main__ - INFO -   - waste_volume_total: mean=564.813, std=1252.922
+2025-10-05 14:17:00,007 - __main__ - INFO - STEP 3: Preprocessing and scaling features...
+2025-10-05 14:17:00,009 - __main__ - INFO - Preprocessing features...
+2025-10-05 14:17:00,011 - data_preprocessor - INFO - Starting complete preprocessing pipeline...
+2025-10-05 14:17:00,012 - data_preprocessor - INFO - Handling missing values in provider features...
+2025-10-05 14:17:00,023 - data_preprocessor - INFO - All missing values handled successfully
+2025-10-05 14:17:00,025 - data_preprocessor - INFO - Encoding categorical features...
+2025-10-05 14:17:00,026 - data_preprocessor - INFO - No categorical features found to encode
+2025-10-05 14:17:00,032 - data_preprocessor - INFO - Removing 1 constant features: ['cancelled_admin_pct']
+2025-10-05 14:17:00,034 - data_preprocessor - INFO - Validating features before scaling...
+2025-10-05 14:17:00,041 - data_preprocessor - INFO - Feature validation passed: 500 providers, 11 features
+2025-10-05 14:17:00,041 - data_preprocessor - INFO - Scaling features using StandardScaler...
+2025-10-05 14:17:00,045 - data_preprocessor - INFO - Fitted StandardScaler on 11 features
+2025-10-05 14:17:00,045 - data_preprocessor - INFO - Scaled feature matrix shape: (500, 11)
+2025-10-05 14:17:00,046 - data_preprocessor - INFO - Scaled features - mean: -0.000000, std: 1.000000
+2025-10-05 14:17:00,046 - data_preprocessor - INFO - Preprocessing complete: 500 providers, 11 features
+2025-10-05 14:17:00,047 - __main__ - INFO - Preprocessing completed:
+2025-10-05 14:17:00,047 - __main__ - INFO -   - Providers: 500
+2025-10-05 14:17:00,047 - __main__ - INFO -   - Features: 11
+2025-10-05 14:17:00,047 - __main__ - INFO -   - Feature names: ['cs_total_admins', 'late_night_ratio', 'waste_ratio', 'dose_escalation_pct', 'missing_cosign_pct', 'adc_only_pull_pct', 'pain_not_decreased_pct', 'qty_excess_ratio', 'delay_mean', 'post_discharge_pull_pct', 'waste_volume_total']
+2025-10-05 14:17:00,048 - __main__ - INFO - STEP 4: Training Isolation Forest model...
+2025-10-05 14:17:00,048 - __main__ - INFO - Training Isolation Forest model...
+2025-10-05 14:17:00,048 - anomaly_detector - INFO - Starting complete anomaly detection pipeline...
+2025-10-05 14:17:00,048 - anomaly_detector - INFO - Training Isolation Forest model...
+2025-10-05 14:17:00,282 - anomaly_detector - INFO - Successfully trained Isolation Forest on 500 providers with 11 features
+2025-10-05 14:17:00,282 - anomaly_detector - INFO - Generating anomaly predictions for 500 providers...
+2025-10-05 14:17:00,292 - anomaly_detector - INFO - Anomaly detection results:
+2025-10-05 14:17:00,293 - anomaly_detector - INFO -   - Total providers: 500
+2025-10-05 14:17:00,293 - anomaly_detector - INFO -   - Detected anomalies: 50
+2025-10-05 14:17:00,293 - anomaly_detector - INFO -   - Anomaly rate: 10.0%
+2025-10-05 14:17:00,294 - anomaly_detector - INFO -   - Score range: [-0.705, -0.342]
+2025-10-05 14:17:00,294 - anomaly_detector - INFO - Converting anomaly scores to risk scores...
+2025-10-05 14:17:00,294 - anomaly_detector - INFO - Risk score statistics:
+2025-10-05 14:17:00,295 - anomaly_detector - INFO -   - Mean: 19.8
+2025-10-05 14:17:00,295 - anomaly_detector - INFO -   - Std: 17.2
+2025-10-05 14:17:00,295 - anomaly_detector - INFO -   - Range: [0.0, 100.0]
+2025-10-05 14:17:00,296 - anomaly_detector - INFO - Completed anomaly detection for 500 providers
+2025-10-05 14:17:00,340 - anomaly_detector - INFO - Model saved to ./diversion_isolation_forest_model.pkl
+2025-10-05 14:17:00,340 - __main__ - INFO - Model saved to ./diversion_isolation_forest_model.pkl
+2025-10-05 14:17:00,340 - __main__ - INFO - Anomaly detection results:
+2025-10-05 14:17:00,340 - __main__ - INFO -   - Total providers: 500
+2025-10-05 14:17:00,340 - __main__ - INFO -   - Flagged providers: 50
+2025-10-05 14:17:00,341 - __main__ - INFO -   - Flagged rate: 10.0%
+2025-10-05 14:17:00,341 - __main__ - INFO - Top 10 highest risk providers:
+2025-10-05 14:17:00,341 - __main__ - INFO -    1. Provider 10372: Risk=100.0, Anomaly=True
+2025-10-05 14:17:00,342 - __main__ - INFO -    2. Provider 10123: Risk=88.9, Anomaly=True
+2025-10-05 14:17:00,342 - __main__ - INFO -    3. Provider 10338: Risk=87.2, Anomaly=True
+2025-10-05 14:17:00,342 - __main__ - INFO -    4. Provider 10060: Risk=83.8, Anomaly=True
+2025-10-05 14:17:00,342 - __main__ - INFO -    5. Provider 10397: Risk=80.3, Anomaly=True
+2025-10-05 14:17:00,343 - __main__ - INFO -    6. Provider 10074: Risk=79.1, Anomaly=True
+2025-10-05 14:17:00,343 - __main__ - INFO -    7. Provider 10075: Risk=76.6, Anomaly=True
+2025-10-05 14:17:00,343 - __main__ - INFO -    8. Provider 10271: Risk=76.0, Anomaly=True
+2025-10-05 14:17:00,343 - __main__ - INFO -    9. Provider 10467: Risk=74.0, Anomaly=True
+2025-10-05 14:17:00,344 - __main__ - INFO -   10. Provider 10196: Risk=70.8, Anomaly=True
+2025-10-05 14:17:00,344 - __main__ - INFO - STEP 5: Evaluating model performance...
+2025-10-05 14:17:00,344 - __main__ - INFO - Evaluating model performance...
+2025-10-05 14:17:00,344 - evaluation_system - INFO - === EVALUATING MODEL PERFORMANCE ===
+2025-10-05 14:17:00,344 - evaluation_system - INFO - Loading ground truth data from ./provider_diversion_features.csv
+2025-10-05 14:17:00,361 - evaluation_system - ERROR - Error loading ground truth data: Missing required columns: ['injected_high_waste', 'injected_larger_pull', 'injected_post_discharge', 'injected_delayed_admin']
+2025-10-05 14:17:00,362 - __main__ - ERROR - Pipeline failed with error: Missing required columns: ['injected_high_waste', 'injected_larger_pull', 'injected_post_discharge', 'injected_delayed_admin']
