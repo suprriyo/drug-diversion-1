@@ -1,0 +1,34 @@
+{
+  "v20251008_212607_96c75e34": {
+    "version_id": "v20251008_212607_96c75e34",
+    "timestamp": "2025-10-08T21:26:07.858610",
+    "description": "High sensitivity - minimize false negatives",
+    "tags": [
+      "high-sensitivity",
+      "comprehensive"
+    ],
+    "config_hash": "96c75e3458769f9a3ce29d73a6887eff",
+    "files": {
+      "results": "versions\\results\\v20251008_212607_96c75e34_results.csv",
+      "config": "versions\\configs\\v20251008_212607_96c75e34_config.json",
+      "importance": "versions\\configs\\v20251008_212607_96c75e34_importance.json"
+    },
+    "performance": {
+      "total_providers": 500,
+      "high_risk_count": 75,
+      "medium_risk_count": 75,
+      "low_risk_count": 350,
+      "mean_risk_score": 5.499173802149815,
+      "median_risk_score": 2.768789823662009,
+      "max_risk_score": 52.0,
+      "min_risk_score": 0.0,
+      "std_risk_score": 7.899854454107159,
+      "anomalies_detected": 75,
+      "anomaly_rate": 0.15,
+      "providers_with_patterns": 40,
+      "mean_patterns_per_provider": 0.086,
+      "max_patterns_per_provider": 2
+    },
+    "provider_count": 500
+  }
+}

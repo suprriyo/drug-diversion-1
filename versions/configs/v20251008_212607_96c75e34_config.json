@@ -1,0 +1,25 @@
+{
+  "data_paths": {
+    "data_directory": "output"
+  },
+  "pattern_thresholds": {
+    "high_volume_percentile": 98,
+    "late_night_percentile": 98,
+    "cancelled_order_percentile": 95,
+    "excessive_waste_percentile": 95
+  },
+  "model_params": {
+    "n_estimators": 100,
+    "contamination": 0.15,
+    "random_state": 42
+  },
+  "output_settings": {
+    "results_directory": "results",
+    "top_providers_count": 20
+  },
+  "risk_scoring": {
+    "model_weight": 0.3,
+    "pattern_weight": 0.7,
+    "high_risk_percentile": 85
+  }
+}
